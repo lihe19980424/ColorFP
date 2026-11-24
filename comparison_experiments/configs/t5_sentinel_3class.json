@@ -1,0 +1,32 @@
+{
+  "version": "t5-sentinel-poger-v1",
+  "dataset_dir": "${DATA_ROOT}/POGER/data/multiclass",
+  "ood_dir": "${DATA_ROOT}/POGER/data/OOD",
+  "labels": [
+    "gpt2-xl",
+    "Llama-2-13b-chat-hf",
+    "vicuna-13b-v1.5"
+  ],
+  "models": {
+    "t5-small": {
+      "path": "${MODEL_ROOT}/t5-small",
+      "repo": "google-t5/t5-small",
+      "revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4"
+    }
+  },
+  "seed": 2026,
+  "epochs": 15,
+  "max_length": 512,
+  "micro_batch_size": 16,
+  "effective_batch_size": 128,
+  "learning_rate": 0.0001,
+  "weight_decay": 5e-05,
+  "dtype": "float32",
+  "selection": "highest validation accuracy; ties keep earlier epoch (official criterion)",
+  "scenarios": [
+    "in_distribution",
+    "QA2W",
+    "W2QA"
+  ],
+  "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+}

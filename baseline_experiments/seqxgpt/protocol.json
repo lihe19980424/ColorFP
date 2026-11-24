@@ -1,0 +1,38 @@
+{
+  "version": "seqxgpt-poger-v1",
+  "cache_run": "${REPO_ROOT}/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026",
+  "labels": [
+    "human",
+    "gpt2-xl",
+    "gpt-j-6b",
+    "Llama-2-13b-chat-hf",
+    "vicuna-13b-v1.5",
+    "alpaca-7b",
+    "gpt-3.5-turbo",
+    "gpt-4-1106-preview"
+  ],
+  "seed": 2026,
+  "epochs": 20,
+  "batch_size": 32,
+  "max_length": 1024,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.1,
+  "warmup_ratio": 0.1,
+  "betas": [
+    0.9,
+    0.98
+  ],
+  "scenarios": [
+    "in_distribution",
+    "QA2W",
+    "W2QA"
+  ],
+  "selection": "validation document macro-F1; tie lower validation sequence loss; then earlier epoch",
+  "model": "shared CNN + 2-layer Transformer + BMES constraints",
+  "proxy_count": 2,
+  "embedding_size": 128,
+  "attention_heads": 16,
+  "feedforward": 512,
+  "dropout": 0.1,
+  "feature_normalization": "none"
+}

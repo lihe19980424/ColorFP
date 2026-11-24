@@ -1,0 +1,47 @@
+{
+  "verified_utc": "2026-11-23T02:26:14.177972+00:00",
+  "models": [
+    {
+      "model_id": "gpt2-xl",
+      "native_tokens": 128,
+      "displayed_tokens": 36,
+      "partition_verified": true,
+      "all_token_colors_and_bias_flags_verified": true
+    },
+    {
+      "model_id": "gpt-j-6b",
+      "native_tokens": 128,
+      "displayed_tokens": 36,
+      "partition_verified": true,
+      "all_token_colors_and_bias_flags_verified": true
+    },
+    {
+      "model_id": "Llama-2-13b-chat-hf",
+      "native_tokens": 128,
+      "displayed_tokens": 36,
+      "partition_verified": true,
+      "all_token_colors_and_bias_flags_verified": true
+    },
+    {
+      "model_id": "vicuna-13b-v1.5",
+      "native_tokens": 128,
+      "displayed_tokens": 36,
+      "partition_verified": true,
+      "all_token_colors_and_bias_flags_verified": true
+    },
+    {
+      "model_id": "alpaca-7b",
+      "native_tokens": 106,
+      "displayed_tokens": 36,
+      "partition_verified": true,
+      "all_token_colors_and_bias_flags_verified": true
+    }
+  ],
+  "paper_source_unchanged": true,
+  "original_generation_source_snapshot_hash_verified": true,
+  "real_generated_text_and_all_native_tokens_verified": true,
+  "source_not_predicted_model_labels": true,
+  "latex_environments_braces_and_row_count_verified": true,
+  "latex_compiled": false,
+  "reason_not_compiled": "No local LaTeX compiler installed."
+}

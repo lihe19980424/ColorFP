@@ -1,0 +1,89 @@
+{
+  "run_id": "dd978abd5dc33d58f919479753c1997fda3c7312600418b6fdded46c61052bf9",
+  "scenario": "in_distribution",
+  "test": {
+    "macro_f1": 0.660571390590704,
+    "accuracy": 0.6606060606060606,
+    "num_samples": 660,
+    "labels": [
+      "gpt2-xl",
+      "gpt-j-6b",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5",
+      "alpaca-7b"
+    ],
+    "classes": {
+      "gpt2-xl": {
+        "precision": 0.7910447761194029,
+        "recall": 0.803030303030303,
+        "f1": 0.7969924812030075,
+        "support": 132
+      },
+      "gpt-j-6b": {
+        "precision": 0.8943089430894309,
+        "recall": 0.8333333333333334,
+        "f1": 0.8627450980392157,
+        "support": 132
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 0.64,
+        "recall": 0.48484848484848486,
+        "f1": 0.5517241379310345,
+        "support": 132
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 0.44155844155844154,
+        "recall": 0.7727272727272727,
+        "f1": 0.5619834710743802,
+        "support": 132
+      },
+      "alpaca-7b": {
+        "precision": 0.75,
+        "recall": 0.4090909090909091,
+        "f1": 0.5294117647058824,
+        "support": 132
+      }
+    },
+    "confusion_matrix": [
+      [
+        106,
+        13,
+        1,
+        9,
+        3
+      ],
+      [
+        21,
+        110,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        64,
+        61,
+        6
+      ],
+      [
+        2,
+        0,
+        19,
+        102,
+        9
+      ],
+      [
+        4,
+        0,
+        15,
+        59,
+        54
+      ]
+    ]
+  },
+  "best_epoch": 15,
+  "train_n": 4645,
+  "val_n": 1325,
+  "selection": "validation accuracy"
+}

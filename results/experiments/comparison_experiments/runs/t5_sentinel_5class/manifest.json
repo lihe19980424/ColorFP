@@ -1,0 +1,181 @@
+{
+  "config": {
+    "version": "t5-sentinel-poger-v1",
+    "dataset_dir": "/home/lihe/dataset/POGER/data/multiclass",
+    "ood_dir": "/home/lihe/dataset/POGER/data/OOD",
+    "labels": [
+      "gpt2-xl",
+      "gpt-j-6b",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5",
+      "alpaca-7b"
+    ],
+    "models": {
+      "t5-small": {
+        "path": "/home/lihe/models/t5-small",
+        "repo": "google-t5/t5-small",
+        "revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4"
+      }
+    },
+    "seed": 2026,
+    "epochs": 15,
+    "max_length": 512,
+    "micro_batch_size": 16,
+    "effective_batch_size": 128,
+    "learning_rate": 0.0001,
+    "weight_decay": 5e-05,
+    "dtype": "float32",
+    "selection": "highest validation accuracy; ties keep earlier epoch (official criterion)",
+    "scenarios": [
+      "in_distribution",
+      "QA2W",
+      "W2QA"
+    ],
+    "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+  },
+  "code_sha256": {
+    "/home/lihe/MarkLLM/baseline_experiments/t5_sentinel/run.py": "71b31478425c19b996297fae491b753329fc09489a74483861b1f0e7bbb85d5d",
+    "shared_sniffer_run": "8bb65f4c9b7d929ad23ced61408eb1c7fb1b161c48cc84759f5a2e9d0f44ebc5",
+    "shared_data": "82a97d0d9067bd12dfb792823df445377814ab6aab690fe616168f22a92992a7"
+  },
+  "dataset_sha256": {
+    "train": "8072cf7439bb4464857839eedac6b1edab70a45c5c410b938ebf73b52a6f04f0",
+    "val": "1e4a99f251aae32a523785d0e4e9dffd7869578d709f4bae0d21fa95365bf275",
+    "test": "e7230f491443aa25eb1a80a4a1895123bdefa5f38291b347c58c33f0c4a8142f"
+  },
+  "upstream": {
+    "repository": "https://github.com/MarkChenYutian/T5-Sentinel-public",
+    "commit": "cd600a0c577fb73592eacedd7cd5aae2e0950e5e",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "e28f993300a88326fb70d27a8f1e0e87a28bd766133c449059ca23e5c28f7456"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "3bd8203b3a1cfcfbf117ef4cf50f6ca81e0f63815b7a6b7ea866e8dfa62f09ce"
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "204e68a46572278b830ccfc47406d4adcf285ae6f3b89f4f8bba2fdfe026ac5d"
+      },
+      {
+        "path": "detector/t5_sentinel/__init__.py",
+        "sha256": "c66464686a4b5107cb1990cb0d85d74f9b8241fe0fdb3bf016b6d9c9a34a2c23"
+      },
+      {
+        "path": "detector/t5_sentinel/__main__.py",
+        "sha256": "1396b22bad8b441a1bda8a6b2fc27e10563b515758d160e8da8488c4db0970e3"
+      },
+      {
+        "path": "detector/t5_sentinel/dataset.py",
+        "sha256": "7664fb622e893a90da23d427ca7d621cc35322f40496b69d770de021d624d0d2"
+      },
+      {
+        "path": "detector/t5_sentinel/model.py",
+        "sha256": "eedeb14e638f2716bfee461d7cd3cc04bbc64b362b049d2da0b8762dc4aef586"
+      },
+      {
+        "path": "detector/t5_sentinel/settings.yaml",
+        "sha256": "5c90ae48ff9565e77b9dc321406aa1331a9db0ea07f7815271ea8929572efaab"
+      },
+      {
+        "path": "detector/t5_sentinel/settings_0613_full.yaml",
+        "sha256": "09bc185239f2ab6a226903bf0f61e71cea88a6af93493b7a7945afdeee34a3ee"
+      },
+      {
+        "path": "detector/t5_sentinel/types.py",
+        "sha256": "ff34ef2d943903e7848f6606bc700b72dddc77f04aa52625fed80c022bd41b96"
+      },
+      {
+        "path": "detector/t5_sentinel/utilities.py",
+        "sha256": "8750a309f088dabfceb23115d8a84480cd2bfd490c16bd4ac4e37205ff3423ea"
+      }
+    ]
+  },
+  "backbone": {
+    "repo": "google-t5/t5-small",
+    "revision": "df1b051c49625cf57a3d0d8d3863ed4d13564fe4",
+    "status": "complete",
+    "expected_files": [
+      {
+        "rfilename": "README.md",
+        "blobId": "ec7fe4d8539a6aa166b27598bd402329eedc4305",
+        "size": 8473
+      },
+      {
+        "rfilename": "config.json",
+        "blobId": "378f74060b20f6a9a1ea41b03fc0504466206255",
+        "size": 1206
+      },
+      {
+        "rfilename": "generation_config.json",
+        "blobId": "d52815623b46b7db1c4b957b5a83a8ad30b0146a",
+        "size": 147
+      },
+      {
+        "rfilename": "model.safetensors",
+        "blobId": "bdd2c321076aae50172656713637c3380548c525",
+        "size": 242043056,
+        "lfs": {
+          "sha256": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc",
+          "size": 242043056,
+          "pointerSize": 134
+        }
+      },
+      {
+        "rfilename": "tokenizer.json",
+        "blobId": "41911369be79611d82d152725113e66206bd7b79",
+        "size": 1389353
+      },
+      {
+        "rfilename": "tokenizer_config.json",
+        "blobId": "4fd6c49c32ecf41886dba213d40030f063c72b07",
+        "size": 2324
+      }
+    ],
+    "verified_files": [
+      {
+        "file": "config.json",
+        "bytes": 1206,
+        "sha256": "530e25060e3a8d5f7b0fcf53bfea9f3601165161f3b1914676e98d97cf07bcf1"
+      },
+      {
+        "file": "generation_config.json",
+        "bytes": 147,
+        "sha256": "f5a1c7e2be8092018d8835128987edf0111637dd98e90599cc80310fef75d95a"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 2324,
+        "sha256": "d1e7146101aa96282057f374aa9c3b260fba2109e5990edb1775d6efc70ffa3c"
+      },
+      {
+        "file": "README.md",
+        "bytes": 8473,
+        "sha256": "6559de584e57caf42cd2c77a23bb31d5bd28c5aa9995ee1d967b510acd88d410"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 1389353,
+        "sha256": "d2acde0d8d71dd30a711834b07781b9c89feaac33fd332f60507699282740066"
+      },
+      {
+        "file": "model.safetensors",
+        "bytes": 242043056,
+        "sha256": "bd944e5f1b3ad9b70dd9d00010a517059e19265671076b8b0a4a58d9491842bc"
+      }
+    ]
+  },
+  "class_sentinel_ids": {
+    "gpt2-xl": 32099,
+    "gpt-j-6b": 32098,
+    "Llama-2-13b-chat-hf": 32097,
+    "vicuna-13b-v1.5": 32096,
+    "alpaca-7b": 32095
+  },
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "exact_poger_reproduction": false,
+  "run_id": "dd978abd5dc33d58f919479753c1997fda3c7312600418b6fdded46c61052bf9"
+}

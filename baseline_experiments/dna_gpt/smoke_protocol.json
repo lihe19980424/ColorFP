@@ -1,0 +1,46 @@
+{
+  "version": "dna-gpt-poger-local-v1",
+  "dataset": "${DATA_ROOT}/POGER/data/multiclass/test.jsonl",
+  "seed": 2026,
+  "truncate_ratio": 0.5,
+  "regenerations": 2,
+  "temperature": 0.7,
+  "top_k": 50,
+  "top_p": 1.0,
+  "max_new_tokens": 16,
+  "score_batch_size": 2,
+  "models": {
+    "gpt2-xl": {
+      "path": "${MODEL_ROOT}/gpt2-xl",
+      "repo": "openai-community/gpt2-xl",
+      "revision": "local",
+      "tokenizer": "auto"
+    },
+    "gpt-j-6b": {
+      "path": "${MODEL_ROOT}/gpt-j-6b",
+      "repo": "EleutherAI/gpt-j-6b",
+      "revision": "float16",
+      "tokenizer": "auto"
+    },
+    "Llama-2-13b-chat-hf": {
+      "path": "${MODEL_ROOT}/Llama-2-13b-chat-hf",
+      "repo": "NousResearch/Llama-2-13b-chat-hf",
+      "revision": "main",
+      "tokenizer": "llama",
+      "note": "Public mirror of the Llama-2-13b-chat weights; POGER names meta-llama/Llama-2-13b-chat-hf."
+    },
+    "vicuna-13b-v1.5": {
+      "path": "${MODEL_ROOT}/vicuna-13b-v1.5",
+      "repo": "lmsys/vicuna-13b-v1.5",
+      "revision": "main",
+      "tokenizer": "llama"
+    },
+    "alpaca-7b": {
+      "path": "${MODEL_ROOT}/alpaca-native",
+      "repo": "chavinlo/alpaca-native",
+      "revision": "main",
+      "tokenizer": "llama",
+      "note": "Public Alpaca checkpoint candidate; POGER only specifies /path/to/alpaca-7b and does not identify its exact checkpoint."
+    }
+  }
+}

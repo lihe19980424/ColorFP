@@ -1,0 +1,65 @@
+{
+  "verified_utc": "2026-11-19T11:33:54.987498+00:00",
+  "code_hashes_match": true,
+  "candidate_sample_records": 3300,
+  "regenerations_per_candidate_sample": 3,
+  "reused_gpt2_records": 524,
+  "samples": 660,
+  "subsets": {
+    "all": {
+      "wscore": {
+        "n": 660,
+        "macro_f1_recomputed": 0.5731977951468668
+      },
+      "wscore_sum": {
+        "n": 660,
+        "macro_f1_recomputed": 0.14501216156307037
+      },
+      "bscore": {
+        "n": 660,
+        "macro_f1_recomputed": 0.35749350667225066
+      },
+      "bscore_multiset": {
+        "n": 660,
+        "macro_f1_recomputed": 0.35766386879438794
+      }
+    },
+    "QA": {
+      "wscore": {
+        "n": 405,
+        "macro_f1_recomputed": 0.5867368753241282
+      },
+      "wscore_sum": {
+        "n": 405,
+        "macro_f1_recomputed": 0.14920265678097006
+      },
+      "bscore": {
+        "n": 405,
+        "macro_f1_recomputed": 0.35479410145456614
+      },
+      "bscore_multiset": {
+        "n": 405,
+        "macro_f1_recomputed": 0.35479410145456614
+      }
+    },
+    "Writing": {
+      "wscore": {
+        "n": 255,
+        "macro_f1_recomputed": 0.5474760808164787
+      },
+      "wscore_sum": {
+        "n": 255,
+        "macro_f1_recomputed": 0.1370529508403892
+      },
+      "bscore": {
+        "n": 255,
+        "macro_f1_recomputed": 0.35945587167084386
+      },
+      "bscore_multiset": {
+        "n": 255,
+        "macro_f1_recomputed": 0.35978214738413367
+      }
+    }
+  },
+  "scores_predictions_and_confusion_matrices_verified": true
+}

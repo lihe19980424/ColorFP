@@ -1,0 +1,19 @@
+{
+  "verified_utc": "2026-11-23T09:48:37.904953+00:00",
+  "clean_runs": [
+    {
+      "variant": "prefix_onebit",
+      "generated": 3176,
+      "main_and_ood_recomputed": true
+    },
+    {
+      "variant": "prefix_half",
+      "generated": 3176,
+      "main_and_ood_recomputed": true
+    }
+  ],
+  "paired_attack_f1_accuracy_and_failures_recomputed": true,
+  "latex_entries_and_structure_verified": true,
+  "total_prefix_generations": 6352,
+  "completed_attack_attempts": 6336
+}

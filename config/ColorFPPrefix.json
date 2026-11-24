@@ -1,0 +1,20 @@
+{
+  "algorithm_name": "ColorFPPrefix",
+  "num_bits": 3,
+  "num_models": 3,
+  "fingerprint": "100",
+  "fingerprint_registry": {
+    "model_a": "100",
+    "model_b": "010",
+    "model_c": "001"
+  },
+  "delta": 2,
+  "hash_key": 15485863,
+  "z_threshold": 4,
+  "min_tokens": 20,
+  "temperature_inner": 1,
+  "exclude_special_tokens": true,
+  "effective_bits": 1,
+  "context_width": 1,
+  "partition_cache_size": 32
+}

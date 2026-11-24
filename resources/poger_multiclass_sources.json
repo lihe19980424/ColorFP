@@ -1,0 +1,40 @@
+{
+  "downloaded_at_utc": "2026-11-16T09:13:21.323429+00:00",
+  "official_repository": "https://github.com/ICTMCG/POGER",
+  "repository_commit": "1ce3eebf5ef254c38680fd06cb9e38a3fc6503a6",
+  "official_drive_root": "https://drive.google.com/drive/folders/1xxdjZedn7le_P1HunCDF_WCuoFYI0-pz",
+  "multiclass_folder": "https://drive.google.com/drive/folders/1g3LOU2r3b3tk27VeLPAEzDi9po22c89R",
+  "paper_target": "IJCAI 2024 POGER Table 2 (dataset statistics in Table 1)",
+  "paper_expected_human": 1326,
+  "paper_expected_generated": 9282,
+  "paper_expected_total": 10608,
+  "files": [
+    {
+      "id": "1QhrZJYk1IgmlvRa-1cqSEj4YQPQuCXRn",
+      "name": "test.jsonl",
+      "mime_type": "application/octet-stream",
+      "relative_path": "data/multiclass/test.jsonl",
+      "bytes": 4625693,
+      "sha256": "e7230f491443aa25eb1a80a4a1895123bdefa5f38291b347c58c33f0c4a8142f",
+      "source_url": "https://drive.google.com/file/d/1QhrZJYk1IgmlvRa-1cqSEj4YQPQuCXRn/view"
+    },
+    {
+      "id": "1mldgHm8o6K9nBj1E8FBFgFiV0myLy0qD",
+      "name": "train.jsonl",
+      "mime_type": "application/octet-stream",
+      "relative_path": "data/multiclass/train.jsonl",
+      "bytes": 33734130,
+      "sha256": "8072cf7439bb4464857839eedac6b1edab70a45c5c410b938ebf73b52a6f04f0",
+      "source_url": "https://drive.google.com/file/d/1mldgHm8o6K9nBj1E8FBFgFiV0myLy0qD/view"
+    },
+    {
+      "id": "1X5mAVNuHupgbrMbR8GhmUNQAvS2nek4E",
+      "name": "val.jsonl",
+      "mime_type": "application/octet-stream",
+      "relative_path": "data/multiclass/val.jsonl",
+      "bytes": 9550502,
+      "sha256": "1e4a99f251aae32a523785d0e4e9dffd7869578d709f4bae0d21fa95365bf275",
+      "source_url": "https://drive.google.com/file/d/1X5mAVNuHupgbrMbR8GhmUNQAvS2nek4E/view"
+    }
+  ]
+}

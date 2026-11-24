@@ -1,0 +1,42 @@
+{
+  "repository": "https://github.com/OpenLMLab/Sniffer",
+  "commit": "002659bf15ace5b8db0c77c2bc48fc12947ccd64",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7aca6e3c707d30ba2e3724ad8fdf2149eb9f5e2b4ffa54121e79d467ec4618a8"
+    },
+    {
+      "path": "sniffer/train.py",
+      "sha256": "926ffd10994e67829e9ef030cd49838b4a39aa7591a958396614377cf85940c9"
+    },
+    {
+      "path": "sniffer/train_white_box.py",
+      "sha256": "40cd4370b42fc8d69a414163905d9b62ec4ef61c8397fff97cc67ba4d2097213"
+    },
+    {
+      "path": "sniffer/train_j_neo_divided.py",
+      "sha256": "61b6c57c96e5f3311cc0d2bb6427d40e4a49c90b6a4c08d3f1036ec48557f711"
+    },
+    {
+      "path": "sniffer_ppl_calculation.py",
+      "sha256": "6c841cf183e446e4462b377e14aeefadb3c99b1fe1f6bd2f5238c80b7550dcd4"
+    },
+    {
+      "path": "sniffer_model.py",
+      "sha256": "4ad3232e467dfecf5019c00ae4a8bada4415250933fffcad534f372697fd4405"
+    },
+    {
+      "path": "sniffer_model_info.py",
+      "sha256": "eb3c5f710d7dc3f6af13d144a80e83651c4ff95d1cf48349c07dff96ca91f1b7"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "e64ecb6d0d3760e1d6495114c39cb27e097a0ad0e367def45371a8ee62da94fd"
+    }
+  ]
+}

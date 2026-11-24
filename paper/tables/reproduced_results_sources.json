@@ -1,0 +1,204 @@
+{
+  "metric": "F1 percentage; stored source values are fractions",
+  "rows": [
+    {
+      "method": "Sniffer",
+      "classes": 8,
+      "per_class": {
+        "human": 0.844106463878327,
+        "gpt2-xl": 0.8518518518518519,
+        "gpt-j-6b": 0.7896678966789668,
+        "Llama-2-13b-chat-hf": 0.2971887550200803,
+        "vicuna-13b-v1.5": 0.38267148014440433,
+        "alpaca-7b": 0.33454545454545453,
+        "gpt-3.5-turbo": 0.3291139240506329,
+        "gpt-4-1106-preview": 0.48148148148148145
+      },
+      "macro_f1": 0.5388284134563999,
+      "QA2W": 0.54689837090622,
+      "W2QA": 0.46932974618031226,
+      "test_n": 1056
+    },
+    {
+      "method": "T5-Sentinel",
+      "classes": 8,
+      "per_class": {
+        "human": 0.783410138248848,
+        "gpt2-xl": 0.7524752475247525,
+        "gpt-j-6b": 0.8319327731092437,
+        "Llama-2-13b-chat-hf": 0.45918367346938777,
+        "vicuna-13b-v1.5": 0.43109540636042404,
+        "alpaca-7b": 0.6226415094339622,
+        "gpt-3.5-turbo": 0.611764705882353,
+        "gpt-4-1106-preview": 0.7004608294930875
+      },
+      "macro_f1": 0.6491205354402574,
+      "QA2W": 0.2830271244475009,
+      "W2QA": 0.37027642526395976,
+      "test_n": 1056
+    },
+    {
+      "method": "SeqXGPT",
+      "classes": 8,
+      "per_class": {
+        "human": 0.9172932330827067,
+        "gpt2-xl": 0.9076923076923077,
+        "gpt-j-6b": 0.8823529411764706,
+        "Llama-2-13b-chat-hf": 0.23963133640552994,
+        "vicuna-13b-v1.5": 0.4429530201342282,
+        "alpaca-7b": 0.4290657439446367,
+        "gpt-3.5-turbo": 0.43846153846153846,
+        "gpt-4-1106-preview": 0.624
+      },
+      "macro_f1": 0.6101812651121773,
+      "QA2W": 0.5869487725934968,
+      "W2QA": 0.5558833825292921,
+      "test_n": 1056
+    },
+    {
+      "method": "DNA-GPT White$^{a}$",
+      "classes": 5,
+      "per_class": {
+        "gpt2-xl": 0.6764705882352942,
+        "gpt-j-6b": 0.5820433436532507,
+        "Llama-2-13b-chat-hf": 0.4830917874396135,
+        "vicuna-13b-v1.5": 0.48360655737704916,
+        "alpaca-7b": 0.6407766990291263
+      },
+      "macro_f1": 0.5731977951468668,
+      "QA2W": null,
+      "W2QA": null,
+      "test_n": 660
+    },
+    {
+      "method": "DNA-GPT Black$^{a,b}$",
+      "classes": 5,
+      "per_class": {
+        "gpt2-xl": 0.3443223443223443,
+        "gpt-j-6b": 0.13043478260869565,
+        "Llama-2-13b-chat-hf": 0.5282051282051282,
+        "vicuna-13b-v1.5": 0.3565217391304348,
+        "alpaca-7b": 0.4279835390946502
+      },
+      "macro_f1": 0.35749350667225066,
+      "QA2W": null,
+      "W2QA": null,
+      "test_n": 660
+    },
+    {
+      "method": "POGER$^{c}$",
+      "classes": 8,
+      "per_class": {
+        "human": 0.9212598425196851,
+        "gpt2-xl": 0.9034749034749034,
+        "gpt-j-6b": 0.8805970149253731,
+        "Llama-2-13b-chat-hf": 0.9051094890510949,
+        "vicuna-13b-v1.5": 0.9111111111111111,
+        "alpaca-7b": 0.946969696969697,
+        "gpt-3.5-turbo": 0.8888888888888888,
+        "gpt-4-1106-preview": 0.9007633587786259
+      },
+      "macro_f1": 0.9072717882149224,
+      "QA2W": 0.8243995527147803,
+      "W2QA": 0.8135471152124338,
+      "test_n": 1056
+    },
+    {
+      "method": "ColorFP(fixed)$^{d}$",
+      "classes": 3,
+      "per_class": {
+        "gpt2-xl": 0.9311740890688259,
+        "Llama-2-13b-chat-hf": 0.8717948717948718,
+        "vicuna-13b-v1.5": 0.8571428571428571
+      },
+      "macro_f1": 0.8867039393355182,
+      "QA2W": 0.8557416267942584,
+      "W2QA": 0.8952323783150851,
+      "test_n": 396
+    },
+    {
+      "method": "ColorFP(fixed)$^{d}$",
+      "classes": 5,
+      "per_class": {
+        "gpt2-xl": 0.895397489539749,
+        "gpt-j-6b": 0.9112903225806451,
+        "Llama-2-13b-chat-hf": 0.7087378640776699,
+        "vicuna-13b-v1.5": 0.8615384615384616,
+        "alpaca-7b": 0.68
+      },
+      "macro_f1": 0.8113928275473052,
+      "QA2W": 0.7483739194602572,
+      "W2QA": 0.8325799300441238,
+      "test_n": 660
+    },
+    {
+      "method": "ColorFP(prefix)$^{e}$",
+      "classes": 3,
+      "per_class": {
+        "gpt2-xl": 0.9649805447470817,
+        "Llama-2-13b-chat-hf": 0.9767441860465116,
+        "vicuna-13b-v1.5": 0.9045643153526971
+      },
+      "macro_f1": 0.9487630153820968,
+      "QA2W": 0.9196865562844945,
+      "W2QA": 0.9632174392935982,
+      "test_n": 396
+    },
+    {
+      "method": "ColorFP(prefix)$^{e}$",
+      "classes": 5,
+      "per_class": {
+        "gpt2-xl": 0.9649805447470817,
+        "gpt-j-6b": 0.9767441860465116,
+        "Llama-2-13b-chat-hf": 0.8728813559322034,
+        "vicuna-13b-v1.5": 0.7777777777777778,
+        "alpaca-7b": 0.8823529411764706
+      },
+      "macro_f1": 0.894947361136009,
+      "QA2W": 0.8298490432092415,
+      "W2QA": 0.9297776303165174,
+      "test_n": 660
+    },
+    {
+      "method": "ColorFP(prefix, matched)$^{f}$",
+      "classes": 3,
+      "per_class": {
+        "gpt2-xl": 0.9885057471264368,
+        "Llama-2-13b-chat-hf": 0.9402390438247012,
+        "vicuna-13b-v1.5": 0.9230769230769231
+      },
+      "macro_f1": 0.9506072380093538,
+      "QA2W": 0.9366638276730899,
+      "W2QA": 0.965501250667491,
+      "test_n": 396
+    },
+    {
+      "method": "ColorFP(prefix, matched)$^{f}$",
+      "classes": 5,
+      "per_class": {
+        "gpt2-xl": 0.9444444444444444,
+        "gpt-j-6b": 0.9808429118773946,
+        "Llama-2-13b-chat-hf": 0.853448275862069,
+        "vicuna-13b-v1.5": 0.8230088495575221,
+        "alpaca-7b": 0.8916666666666667
+      },
+      "macro_f1": 0.8986822296816193,
+      "QA2W": 0.8509653481092121,
+      "W2QA": 0.9248915692693493,
+      "test_n": 660
+    }
+  ],
+  "source_sha256": {
+    "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/summary.json": "d52196be273829c1f9d428a982b97575ecc08427719af97a0f71ae64ad6642cc",
+    "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/summary.json": "3d47985a3bfe96f14b83d70a5d7e58711b79ce735d34ec76fc09a74d5debe65f",
+    "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/summary.json": "6284e775b0f7259788a5e5236d2324dc6935e21b90d2e9d930941e3f792a765e",
+    "baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/metrics.json": "1c8d387c4705859989846adef65271f31678ed92308c7074a1d7de1d8a3121f7",
+    "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/summary.json": "f4e8140d23a12aa541b7c7ab7c0a691e46eacbbbc40e596585eef94b28d2f17d",
+    "colorfp_experiments/runs/poger_prefix50_seed2026/results/summary.json": "cdfd1f2ca21d1210c4b7db1d7f6591a0ead9dd5382329c22a3ee7efe17f12880",
+    "colorfp_experiments/runs/poger_ood_prefix50_seed2026/summary.json": "652b5560898c9dce1d7c07d31e48bf1d38207713a67c828b9c577aa35bcd2059",
+    "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/summary.json": "4df0c85de7992e2c799f36f68bb45f0bb99dc0cc60ea498246e562dc536e3a3a",
+    "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/summary.json": "ad1b127f206d8aebac571260554b3193d260a794e623a25eb5c029eb9fb69e50",
+    "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/summary.json": "38555493ac6ec94120d3e4d5b3ca33633c03569f7ad87b7654e756b0b8cf10a3",
+    "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/summary.json": "246de27143b458efdf60ce224d095ed36ecac71d8349cfd59a46b68fd3f7473f"
+  }
+}

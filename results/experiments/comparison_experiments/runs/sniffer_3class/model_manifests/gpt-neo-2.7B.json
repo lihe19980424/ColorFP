@@ -1,0 +1,47 @@
+{
+  "run_id": "c9c6c2c2178183f7eba5a58aaff9cdf82be737886ecea1d0da7f8aa99eb315c5",
+  "model": "gpt-neo-2.7B",
+  "revision": "e24fa291132763e59f4a5422741b424fb5d59056",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 5008,
+      "sha256": "e7c68493368dd5b9773790f7c84a210b499bc6b06c1ecb0216d59d0a00973017"
+    },
+    {
+      "file": "config.json",
+      "bytes": 1455,
+      "sha256": "dfdbaa26ba0351210a2f3b72a1d475ebc989a29c43aa5792aec1466ed1e8ee68"
+    },
+    {
+      "file": "merges.txt",
+      "bytes": 456356,
+      "sha256": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862"
+    },
+    {
+      "file": "model.safetensors",
+      "bytes": 10672390984,
+      "sha256": "ac75c6bf3e242ed5df22c1d9eb4a5fa563d201c0beab16711bd3fbb7448b1699"
+    },
+    {
+      "file": "special_tokens_map.json",
+      "bytes": 90,
+      "sha256": "c0b3c279b6ecdb71996a86ffb4d4ab94dfdb5df95f00bac9515688faef2ff5dd"
+    },
+    {
+      "file": "tokenizer_config.json",
+      "bytes": 200,
+      "sha256": "99ad558db2a2e29ab36a12df517e856472029dcdd1bd82f270181a9da034eee0"
+    },
+    {
+      "file": "vocab.json",
+      "bytes": 798156,
+      "sha256": "3ba3c3109ff33976c4bd966589c11ee14fcaa1f4c9e5e154c2ed7f99d80709e7"
+    }
+  ],
+  "torch": "2.5.1+cu124",
+  "dtype": "float16",
+  "batch_size": 4,
+  "device": "NVIDIA A800 80GB PCIe",
+  "identity_sha256": "8e80d0bb669e4f8711e970fd04a2bc525d48f602aaa9eed983f18f9b33aebc4d"
+}

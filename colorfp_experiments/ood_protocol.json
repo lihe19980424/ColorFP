@@ -1,0 +1,20 @@
+{
+  "version": "colorfp-ood-v1",
+  "protocol_label": "续写协议复现",
+  "official_data": "${DATA_ROOT}/POGER/data/OOD",
+  "settings": ["5", "3"],
+  "domains": {
+    "QA": ["Quora-SAID", "ELI5"],
+    "Writing": ["IELTS", "BBC-News"]
+  },
+  "directions": {
+    "QA2W": {"source": "QA", "target": "Writing", "expected_groups": {"train": 574, "val": 165, "test": 51}},
+    "W2QA": {"source": "Writing", "target": "QA", "expected_groups": {"train": 355, "val": 100, "test": 81}}
+  },
+  "threshold_policy": "inherit grid and tie break; calibrate exclusively on source-domain validation; lock before target test evaluation",
+  "in_distribution_reference": "pooled QA+Writing validation calibration and pooled QA+Writing test Macro-F1 from the parent experiment",
+  "relative_change_formula": "100 * (OOD_F1 - InDist_F1) / InDist_F1",
+  "fixed_threshold_control": 4.0,
+  "primary_setting": "5",
+  "supplementary_setting": "3"
+}

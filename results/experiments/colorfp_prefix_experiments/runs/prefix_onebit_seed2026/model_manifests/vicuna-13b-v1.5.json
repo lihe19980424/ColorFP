@@ -1,0 +1,65 @@
+{
+  "run_id": "4f594083dff101e04a41ab75f7253ac715c3d672fdb7f00cd1c42a9c5d24eaf4",
+  "model_id": "vicuna-13b-v1.5",
+  "dtype": "float16",
+  "batch_size": 8,
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "weights": {
+    "repo": "lmsys/vicuna-13b-v1.5",
+    "revision": "c8327bf999adbd2efe2e75f6509fa01436100dc2",
+    "files": [
+      {
+        "file": "pytorch_model.bin.index.json",
+        "bytes": 33444,
+        "sha256": "7f6e735d80e3a51b1f270fd60599edad3bdf4c306f7f23a8b41172ceecfcebc5"
+      },
+      {
+        "file": "README.md",
+        "bytes": 1965,
+        "sha256": "85ad8c42579b1f14c60ae46ec324f42a4da748d23b47dab837c7b8e5636abd85"
+      },
+      {
+        "file": "config.json",
+        "bytes": 638,
+        "sha256": "ff01ad505c4699a6be3bfc9365dce9e4205d35cb3a2a1df10a79ceb52ab5d2ed"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 749,
+        "sha256": "1cbc84c8a5b41e0ec24e0da66677773569fb0ccfa753d5d184e343e2ec3815a0"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "bytes": 438,
+        "sha256": "719833ff26ac897a3ec8ed946028a135de2a351470af59b4008744ab1f0ee9b7"
+      },
+      {
+        "file": "generation_config.json",
+        "bytes": 192,
+        "sha256": "684451ef5b02bb2883d15bff0aef7be79726bdd936ea45e599248e073d5b4d2f"
+      },
+      {
+        "file": "tokenizer.model",
+        "bytes": 499723,
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+      },
+      {
+        "file": "pytorch_model-00003-of-00003.bin",
+        "bytes": 6178983625,
+        "sha256": "b4bd8cf2ab7e7bf22aaaf9b35ec5d41602d83f5a97bb82e17662ffe0a20ab215"
+      },
+      {
+        "file": "pytorch_model-00001-of-00003.bin",
+        "bytes": 9948728430,
+        "sha256": "e9b54ba4bf8f87c6129f1e35c63d1ed248971d827ee5559f1a3bb48b39e43187"
+      },
+      {
+        "file": "pytorch_model-00002-of-00003.bin",
+        "bytes": 9904165024,
+        "sha256": "ade40ae3180cbe5553278edb8e61ff4f2059f62be12b06f253b373838c199221"
+      }
+    ]
+  },
+  "identity_sha256": "7590a90ab5db2950a9f1eda6971b8e2c59b0f3dc1daa47683e1483c3e6fc2188"
+}

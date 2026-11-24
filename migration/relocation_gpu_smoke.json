@@ -1,0 +1,29 @@
+{
+  "root": "/home/lihe/Model_Provenance",
+  "device": "NVIDIA A800 80GB PCIe",
+  "model": "gpt2-xl",
+  "new_tokens_per_algorithm": 40,
+  "results": [
+    {
+      "algorithm": "ColorFP",
+      "generated_text_chars": 180,
+      "detection_tokens": 40,
+      "status": "unattributed",
+      "sufficient_evidence": true
+    },
+    {
+      "algorithm": "ColorFPPrefix",
+      "generated_text_chars": 222,
+      "detection_tokens": 39,
+      "status": "matched",
+      "sufficient_evidence": true
+    },
+    {
+      "algorithm": "ColorFPFlexible",
+      "generated_text_chars": 180,
+      "detection_tokens": 40,
+      "status": "unattributed",
+      "sufficient_evidence": true
+    }
+  ]
+}

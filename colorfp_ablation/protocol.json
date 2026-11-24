@@ -1,0 +1,99 @@
+{
+  "version": "colorfp-effective-bits-v1",
+  "dataset_dir": "${DATA_ROOT}/POGER/data/multiclass",
+  "models": {
+    "gpt2-xl": {
+      "path": "${MODEL_ROOT}/gpt2-xl",
+      "repo": "openai-community/gpt2-xl",
+      "revision": "local",
+      "tokenizer": "auto"
+    },
+    "gpt-j-6b": {
+      "path": "${MODEL_ROOT}/gpt-j-6b",
+      "repo": "EleutherAI/gpt-j-6b",
+      "revision": "float16",
+      "tokenizer": "auto"
+    },
+    "Llama-2-13b-chat-hf": {
+      "path": "${MODEL_ROOT}/Llama-2-13b-chat-hf",
+      "repo": "NousResearch/Llama-2-13b-chat-hf",
+      "revision": "main",
+      "tokenizer": "llama",
+      "note": "Public mirror of the Llama-2-13b-chat weights; POGER names meta-llama/Llama-2-13b-chat-hf."
+    },
+    "vicuna-13b-v1.5": {
+      "path": "${MODEL_ROOT}/vicuna-13b-v1.5",
+      "repo": "lmsys/vicuna-13b-v1.5",
+      "revision": "main",
+      "tokenizer": "llama"
+    },
+    "alpaca-7b": {
+      "path": "${MODEL_ROOT}/alpaca-native",
+      "repo": "chavinlo/alpaca-native",
+      "revision": "main",
+      "tokenizer": "llama",
+      "note": "Public Alpaca checkpoint candidate; POGER only specifies /path/to/alpaca-7b and does not identify its exact checkpoint."
+    }
+  },
+  "num_bits": 8,
+  "active_bits": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "seed": 2026,
+  "hash_key": 15485863,
+  "delta": 2.0,
+  "temperature": 1.0,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 256,
+  "batch_size": 8,
+  "min_detection_tokens": 20,
+  "prefix_words": 50,
+  "context_width": 1,
+  "partition_cache_size": 128,
+  "validation_groups_per_source": 5,
+  "test_groups_per_source": 10,
+  "threshold_grid": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0,
+    1.25,
+    1.5,
+    1.75,
+    2.0,
+    2.25,
+    2.5,
+    2.75,
+    3.0,
+    3.25,
+    3.5,
+    3.75,
+    4.0,
+    4.25,
+    4.5,
+    4.75,
+    5.0,
+    5.25,
+    5.5,
+    5.75,
+    6.0,
+    6.25,
+    6.5,
+    6.75,
+    7.0,
+    7.25,
+    7.5,
+    7.75,
+    8.0
+  ],
+  "max_prompt_tokens": 512,
+  "bootstrap_replicates": 500
+}

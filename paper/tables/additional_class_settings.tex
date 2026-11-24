@@ -1,0 +1,37 @@
+% Requires booktabs,graphicx. Auto-generated local results; no paper values.
+\begin{table*}[t]
+\centering\small
+\caption{Additional class settings. F1 and accuracy in percent. Class definitions and text protocols differ across methods.}
+\label{tab:additional_class_settings}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrr}
+\toprule
+Method & Classes & ID Macro-F1 & ID Accuracy & QA$\to$Writing F1 & Writing$\to$QA F1 \\
+\midrule
+Sniffer & 3 & 65.42 & 65.91 & 64.06 & 61.43 \\
+Sniffer & 5 & 58.95 & 59.24 & 62.83 & 55.17 \\
+Sniffer & 8 & 53.88 & 54.26 & 54.69 & 46.93 \\
+T5-Sentinel & 3 & 72.61 & 72.73 & 62.82 & 61.88 \\
+T5-Sentinel & 5 & 66.06 & 66.06 & 43.84 & 41.35 \\
+T5-Sentinel & 8 & 64.91 & 64.68 & 28.30 & 37.03 \\
+SeqXGPT & 3 & 67.34 & 67.68 & 62.60 & 65.42 \\
+SeqXGPT & 5 & 61.26 & 61.21 & 62.79 & 53.89 \\
+SeqXGPT & 8 & 61.02 & 61.46 & 58.69 & 55.59 \\
+DNA-GPT White & 3 & 66.47 & 67.93 & -- & -- \\
+DNA-GPT White & 5 & 57.32 & 58.18 & -- & -- \\
+DNA-GPT White & 8 & -- & -- & -- & -- \\
+DNA-GPT Black & 3 & 56.30 & 57.32 & -- & -- \\
+DNA-GPT Black & 5 & 35.75 & 38.64 & -- & -- \\
+DNA-GPT Black & 8 & -- & -- & -- & -- \\
+POGER & 3 & 95.48 & 95.45 & 93.46 & 92.16 \\
+POGER & 5 & 93.46 & 93.48 & 89.97 & 93.09 \\
+POGER & 8 & 90.73 & 90.72 & 82.44 & 81.35 \\
+ColorFP(fixed) & 3 & 88.67 & 79.80 & 85.57 & 89.52 \\
+ColorFP(fixed) & 5 & 81.14 & 71.67 & 74.84 & 83.26 \\
+ColorFP(fixed) & 8 & -- & -- & -- & -- \\
+ColorFP(prefix, 1-bit) & 3 & 94.88 & 90.66 & 91.97 & 96.32 \\
+ColorFP(prefix, 1-bit) & 5 & 89.49 & 82.12 & 82.98 & 92.98 \\
+ColorFP(prefix, matched) & 3 & 95.06 & 91.16 & 93.67 & 96.55 \\
+ColorFP(prefix, matched) & 5 & 89.87 & 82.73 & 85.10 & 92.49 \\
+\bottomrule\end{tabular}}
+\par\footnotesize --: pending or unsupported; see the machine-readable summary for cell status. DNA-GPT uses $K=3$. DNA-GPT eight-class human attribution and generation-time watermarks for the original closed-source models are unavailable. ColorFP is a watermarked continuation protocol; baselines use original unwatermarked text. Prefix 1-bit uses $h=1$; matched prefix uses the same fingerprints and $h=\lceil k/2\rceil$ as fixed. POGER uses the authors' fixed seven-channel features.
+\end{table*}

@@ -1,0 +1,60 @@
+{
+  "run_id": "fe1e5c63e523df273387f9b18eeb11a10a9ddc1a941221360bdb96d3bb18a120",
+  "model_id": "gpt-j-6b",
+  "dtype": "float16",
+  "batch_size": 8,
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "weights": {
+    "repo": "EleutherAI/gpt-j-6b",
+    "revision": "b71ae8bc86cac13154e03e92b5855203086b722e",
+    "files": [
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 611,
+        "sha256": "84f8379dfa61c25eb624143ce9f034729b0ffd35dae7701bf03491155bbf04b4"
+      },
+      {
+        "file": "merges.txt",
+        "bytes": 456356,
+        "sha256": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "bytes": 357,
+        "sha256": "a00e1f660c842693e7f667898759c24eb538c2dbb09b91c22dbde1b45d4cdee8"
+      },
+      {
+        "file": "config.json",
+        "bytes": 836,
+        "sha256": "a08cca9e3b6ebda85b822c150e52b3f2d95ef33bfe2359ee3e0704e43ce4fd17"
+      },
+      {
+        "file": "vocab.json",
+        "bytes": 798156,
+        "sha256": "3ba3c3109ff33976c4bd966589c11ee14fcaa1f4c9e5e154c2ed7f99d80709e7"
+      },
+      {
+        "file": "added_tokens.json",
+        "bytes": 4039,
+        "sha256": "34ce7cfad41e3d84f4396561d1ff42219324a2a2622d34d06adf65b39c75aa3b"
+      },
+      {
+        "file": "README.md",
+        "bytes": 10041,
+        "sha256": "c97a0b71bdd6fca77c390b149d3d789e3a6483d917ac9567b85f094677ad1e88"
+      },
+      {
+        "file": "tokenizer.json",
+        "bytes": 1373465,
+        "sha256": "f758fc1ee05a0775387ad8fa3983fab0c40e4a05cf6b7aea00a29e696cd6205c"
+      },
+      {
+        "file": "pytorch_model.bin",
+        "bytes": 12106053103,
+        "sha256": "319b73584bcdd552fec914980a406cc2ee4f84affaf34bd8ed87fbe14bbba28e"
+      }
+    ]
+  },
+  "identity_sha256": "92793c401d92486833ea7bfdd0b52f2f78a871c5ee181067cf05fb79458ecba3"
+}

@@ -1,0 +1,167 @@
+{
+  "method": "prefix",
+  "active_bits": 5,
+  "threshold": 0.25,
+  "test": {
+    "classes": {
+      "gpt2-xl": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "support": 40,
+        "tp": 38,
+        "fp": 0,
+        "fn": 2
+      },
+      "gpt-j-6b": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 40,
+        "tp": 40,
+        "fp": 0,
+        "fn": 0
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 1.0,
+        "recall": 0.45,
+        "f1": 0.6206896551724138,
+        "support": 40,
+        "tp": 18,
+        "fp": 0,
+        "fn": 22
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 1.0,
+        "recall": 0.55,
+        "f1": 0.7096774193548387,
+        "support": 40,
+        "tp": 22,
+        "fp": 0,
+        "fn": 18
+      },
+      "alpaca-7b": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 40,
+        "tp": 20,
+        "fp": 0,
+        "fn": 20
+      }
+    },
+    "macro_f1": 0.7942785431105788,
+    "accuracy": 0.69,
+    "coverage": 0.69,
+    "num_samples": 200,
+    "rejections": {
+      "__unattributed__": 61,
+      "__ambiguous__": 1
+    },
+    "confusion_matrix": {
+      "gpt2-xl": {
+        "gpt2-xl": 38,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 0,
+        "__unattributed__": 2,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      },
+      "gpt-j-6b": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 40,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 0,
+        "__unattributed__": 0,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      },
+      "Llama-2-13b-chat-hf": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 18,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 0,
+        "__unattributed__": 21,
+        "__ambiguous__": 1,
+        "__insufficient_evidence__": 0
+      },
+      "vicuna-13b-v1.5": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 22,
+        "alpaca-7b": 0,
+        "__unattributed__": 18,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      },
+      "alpaca-7b": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 20,
+        "__unattributed__": 20,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      }
+    }
+  },
+  "ppl": {
+    "macro_geometric_ppl": 11.074314765171144,
+    "per_model": {
+      "gpt2-xl": {
+        "nll_sum": 37148.19239807129,
+        "tokens": 9943,
+        "mean_nll": 3.736115095853494,
+        "ppl": 41.93476077899921,
+        "texts": 40,
+        "mean_generated_tokens": 248.575
+      },
+      "gpt-j-6b": {
+        "nll_sum": 35225.383239746094,
+        "tokens": 9946,
+        "mean_nll": 3.54166330582607,
+        "ppl": 34.52429592265222,
+        "texts": 40,
+        "mean_generated_tokens": 248.65
+      },
+      "Llama-2-13b-chat-hf": {
+        "nll_sum": 15885.084239959717,
+        "tokens": 8830,
+        "mean_nll": 1.798990287651157,
+        "ppl": 6.043542143489654,
+        "texts": 40,
+        "mean_generated_tokens": 220.75
+      },
+      "vicuna-13b-v1.5": {
+        "nll_sum": 11840.616539001465,
+        "tokens": 7376,
+        "mean_nll": 1.6052896609275304,
+        "ppl": 4.9793017030193,
+        "texts": 40,
+        "mean_generated_tokens": 184.4
+      },
+      "alpaca-7b": {
+        "nll_sum": 12045.615219116211,
+        "tokens": 8982,
+        "mean_nll": 1.341083858730373,
+        "ppl": 3.8231850530321587,
+        "texts": 40,
+        "mean_generated_tokens": 224.55
+      }
+    },
+    "definition": "exp(mean over models of each model token-weighted test NLL)"
+  },
+  "codebook": {
+    "gpt2-xl": "10011101",
+    "gpt-j-6b": "01111010",
+    "Llama-2-13b-chat-hf": "11000111",
+    "vicuna-13b-v1.5": "01101101",
+    "alpaca-7b": "10110110"
+  }
+}

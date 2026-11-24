@@ -1,0 +1,17 @@
+\begin{table*}[t]
+\centering\small
+\caption{Full ColorFP continuation-protocol main and OOD results (F1 in \%). Prefix 1-bit is the paper variant; matched prefix is a separate equal-weight partition control.}
+\label{tab:colorfp_prefix_full}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Method & Classes & $h$ & GPT2-XL & GPT-J & LLaMA2 & Vicuna & Alpaca & Macro-F1 & QA$\to$Writing & Writing$\to$QA & Test $N$ \\
+\midrule
+ColorFP(fixed) & 3 & 2 & 93.12 & -- & 87.18 & 85.71 & -- & 88.67 & 85.57 & 89.52 & 396 \\
+ColorFP(fixed) & 5 & 3 & 89.54 & 91.13 & 70.87 & 86.15 & 68.00 & 81.14 & 74.84 & 83.26 & 660 \\
+ColorFP(prefix, 1-bit) & 3 & 1 & 96.50 & -- & 97.67 & 90.46 & -- & 94.88 & 91.97 & 96.32 & 396 \\
+ColorFP(prefix, 1-bit) & 5 & 1 & 96.50 & 97.67 & 87.29 & 77.78 & 88.24 & 89.49 & 82.98 & 92.98 & 660 \\
+ColorFP(prefix, matched) & 3 & 2 & 98.85 & -- & 94.02 & 92.31 & -- & 95.06 & 93.67 & 96.55 & 396 \\
+ColorFP(prefix, matched) & 5 & 3 & 94.44 & 98.08 & 85.34 & 82.30 & 89.17 & 89.87 & 85.10 & 92.49 & 660 \\
+\bottomrule\end{tabular}}
+\par\footnotesize -- denotes pending or excluded classes. Each threshold is selected on clean validation data, on source-domain validation only for OOD. Complete official groups are used subject to the predeclared generation filter. Rejections count as failures. Prefix detection skips only the first continuation token with unknown preceding prompt context.
+\end{table*}

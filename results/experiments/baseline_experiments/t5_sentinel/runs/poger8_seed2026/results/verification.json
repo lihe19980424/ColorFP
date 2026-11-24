@@ -1,0 +1,34 @@
+{
+  "checked_at": "2026-11-17T08:43:43.891519+00:00",
+  "prediction_metrics_match": true,
+  "checkpoint_selection_matches": true,
+  "disjoint_validation_test_ids": true,
+  "target_domain_matches": true,
+  "current_code_hashes_match": true,
+  "checks": [
+    {
+      "scenario": "in_distribution",
+      "macro_f1": 0.6491205354402574,
+      "samples": 1056,
+      "best_epoch": 13,
+      "val_macro_f1_at_best_accuracy": 0.6424449502516778,
+      "final_val_macro_f1": 0.6443875470496658
+    },
+    {
+      "scenario": "QA2W",
+      "macro_f1": 0.2830271244475009,
+      "samples": 408,
+      "best_epoch": 15,
+      "val_macro_f1_at_best_accuracy": 0.5974914857744265,
+      "final_val_macro_f1": 0.5974914857744265
+    },
+    {
+      "scenario": "W2QA",
+      "macro_f1": 0.37027642526395976,
+      "samples": 648,
+      "best_epoch": 15,
+      "val_macro_f1_at_best_accuracy": 0.5046543550923303,
+      "final_val_macro_f1": 0.5046543550923303
+    }
+  ]
+}

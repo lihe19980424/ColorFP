@@ -1,0 +1,29 @@
+\begin{table*}[t]
+\centering\small
+\caption{Paired pilot attacks: attribution accuracy and Macro-F1 (\%). Two test groups; not full-test estimates.}
+\label{tab:attack_pilot}
+\resizebox{\textwidth}{!}{\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Classes & $N$ & Clean Acc. & Clean F1 & Sub. Acc. & Sub. F1 & Para. Acc. & Para. F1 \\
+\midrule
+Sniffer & 3 & 6 & 83.33 & 82.22 & 66.67 & 55.56 & 66.67 & 53.33 \\
+Sniffer & 5 & 10 & 80.00 & 79.33 & 40.00 & 32.38 & 50.00 & 36.67 \\
+Sniffer & 8 & 16 & 68.75 & 69.58 & 12.50 & 2.94 & 25.00 & 22.50 \\
+T5-Sentinel & 3 & 6 & 66.67 & 55.56 & 33.33 & 33.33 & 66.67 & 66.67 \\
+T5-Sentinel & 5 & 10 & 40.00 & 35.05 & 30.00 & 25.71 & 30.00 & 25.00 \\
+T5-Sentinel & 8 & 16 & 62.50 & 63.75 & 62.50 & 63.99 & 43.75 & 40.48 \\
+SeqXGPT & 3 & 6 & 66.67 & 66.67 & 33.33 & 19.05 & 50.00 & 38.89 \\
+SeqXGPT & 5 & 10 & 70.00 & 63.33 & 20.00 & 6.67 & 40.00 & 30.00 \\
+SeqXGPT & 8 & 16 & 62.50 & 61.67 & 12.50 & 2.78 & 18.75 & 11.90 \\
+DNA-GPT White & 3 & 6 & 66.67 & 66.67 & 33.33 & 26.67 & 50.00 & 38.89 \\
+DNA-GPT White & 5 & 10 & 50.00 & 46.10 & 30.00 & 22.67 & 10.00 & 10.00 \\
+DNA-GPT Black & 3 & 6 & 33.33 & 27.78 & 50.00 & 46.67 & 50.00 & 41.27 \\
+DNA-GPT Black & 5 & 10 & 30.00 & 25.00 & 30.00 & 19.43 & 40.00 & 33.33 \\
+ColorFP(fixed) & 3 & 6 & 83.33 & 88.89 & 66.67 & 77.78 & 50.00 & 66.67 \\
+ColorFP(fixed) & 5 & 10 & 70.00 & 69.33 & 40.00 & 43.33 & 10.00 & 13.33 \\
+\bottomrule\end{tabular}}
+\par\footnotesize Substitution changes 30\% of original RoBERTa token positions, rounded down. Paraphrase uses local DIPPER. ColorFP has separate watermarked input. Full POGER attack evaluation requires freshly extracted attacked-text seven-model features and is not reported from stale clean features.
+\end{table*}
+
+% Full-cohort paired ColorFP results are a separate table, not pilot estimates.
+\input{tables/prefix_fixed_paired_attacks.tex}

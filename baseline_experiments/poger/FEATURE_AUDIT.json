@@ -1,0 +1,84 @@
+{
+  "train": {
+    "rows": 7432,
+    "nfeat": 7,
+    "columns": [
+      {
+        "column": 0,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 9924
+      },
+      {
+        "column": 1,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 17163
+      },
+      {
+        "column": 2,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 33026
+      },
+      {
+        "column": 3,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 34359
+      },
+      {
+        "column": 4,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 34193
+      },
+      {
+        "column": 5,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 56168
+      },
+      {
+        "column": 6,
+        "values": 74320,
+        "outside_exact_N100_frequency_grid": 57617
+      }
+    ]
+  },
+  "test": {
+    "rows": 1056,
+    "nfeat": 7,
+    "columns": [
+      {
+        "column": 0,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 1412
+      },
+      {
+        "column": 1,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 2456
+      },
+      {
+        "column": 2,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 4782
+      },
+      {
+        "column": 3,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 4954
+      },
+      {
+        "column": 4,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 4891
+      },
+      {
+        "column": 5,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 7997
+      },
+      {
+        "column": 6,
+        "values": 10560,
+        "outside_exact_N100_frequency_grid": 8212
+      }
+    ]
+  }
+}

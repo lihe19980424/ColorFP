@@ -1,0 +1,55 @@
+{
+  "run_id": "cd6def6c48a5e64a2708183603b6cc7b55a9501dc3fdb9b9780b9b21625cace3",
+  "scenario": "W2QA",
+  "train_n": 1065,
+  "validation_n": 0,
+  "checkpoint_epoch": 20,
+  "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+  "test": {
+    "num_samples": 243,
+    "accuracy": 0.9218106995884774,
+    "macro_f1": 0.9215675922992995,
+    "classes": {
+      "gpt2-xl": {
+        "precision": 0.9195402298850575,
+        "recall": 0.9876543209876543,
+        "f1": 0.9523809523809523,
+        "support": 81
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 0.9726027397260274,
+        "recall": 0.8765432098765432,
+        "f1": 0.922077922077922,
+        "support": 81
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 0.8795180722891566,
+        "recall": 0.9012345679012346,
+        "f1": 0.8902439024390244,
+        "support": 81
+      }
+    },
+    "confusion_labels": [
+      "gpt2-xl",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5"
+    ],
+    "confusion_matrix": [
+      [
+        80,
+        0,
+        1
+      ],
+      [
+        1,
+        71,
+        9
+      ],
+      [
+        6,
+        2,
+        73
+      ]
+    ]
+  }
+}

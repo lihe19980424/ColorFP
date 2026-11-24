@@ -1,0 +1,36 @@
+{
+  "version": "seqxgpt-poger-v1",
+  "cache_run": "${REPO_ROOT}/comparison_experiments/runs/sniffer_5class",
+  "labels": [
+    "gpt2-xl",
+    "gpt-j-6b",
+    "Llama-2-13b-chat-hf",
+    "vicuna-13b-v1.5",
+    "alpaca-7b"
+  ],
+  "seed": 2026,
+  "epochs": 20,
+  "batch_size": 32,
+  "max_length": 1024,
+  "learning_rate": 5e-05,
+  "weight_decay": 0.1,
+  "warmup_ratio": 0.1,
+  "betas": [
+    0.9,
+    0.98
+  ],
+  "scenarios": [
+    "in_distribution",
+    "QA2W",
+    "W2QA"
+  ],
+  "selection": "validation document macro-F1; tie lower validation sequence loss; then earlier epoch",
+  "model": "shared CNN + 2-layer Transformer + BMES constraints",
+  "proxy_count": 2,
+  "embedding_size": 128,
+  "attention_heads": 16,
+  "feedforward": 512,
+  "dropout": 0.1,
+  "feature_normalization": "none",
+  "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+}

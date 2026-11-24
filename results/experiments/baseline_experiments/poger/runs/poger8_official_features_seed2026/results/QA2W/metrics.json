@@ -1,0 +1,155 @@
+{
+  "run_id": "7556e6389df543bce07d0d519109f8075aa6a2051e190605c7e19c8a0875f333",
+  "scenario": "QA2W",
+  "train_n": 4592,
+  "validation_n": 0,
+  "checkpoint_epoch": 20,
+  "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+  "test": {
+    "num_samples": 408,
+    "accuracy": 0.8235294117647058,
+    "macro_f1": 0.8243995527147803,
+    "classes": {
+      "human": {
+        "precision": 0.7058823529411765,
+        "recall": 0.9411764705882353,
+        "f1": 0.8067226890756303,
+        "support": 51
+      },
+      "gpt2-xl": {
+        "precision": 0.9444444444444444,
+        "recall": 0.6666666666666666,
+        "f1": 0.7816091954022989,
+        "support": 51
+      },
+      "gpt-j-6b": {
+        "precision": 0.6557377049180327,
+        "recall": 0.7843137254901961,
+        "f1": 0.7142857142857143,
+        "support": 51
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 0.92,
+        "recall": 0.9019607843137255,
+        "f1": 0.9108910891089109,
+        "support": 51
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 1.0,
+        "recall": 0.7254901960784313,
+        "f1": 0.8409090909090909,
+        "support": 51
+      },
+      "alpaca-7b": {
+        "precision": 0.7692307692307693,
+        "recall": 0.9803921568627451,
+        "f1": 0.8620689655172413,
+        "support": 51
+      },
+      "gpt-3.5-turbo": {
+        "precision": 0.8571428571428571,
+        "recall": 0.8235294117647058,
+        "f1": 0.84,
+        "support": 51
+      },
+      "gpt-4-1106-preview": {
+        "precision": 0.9285714285714286,
+        "recall": 0.7647058823529411,
+        "f1": 0.8387096774193549,
+        "support": 51
+      }
+    },
+    "confusion_labels": [
+      "human",
+      "gpt2-xl",
+      "gpt-j-6b",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5",
+      "alpaca-7b",
+      "gpt-3.5-turbo",
+      "gpt-4-1106-preview"
+    ],
+    "confusion_matrix": [
+      [
+        48,
+        0,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        4,
+        34,
+        12,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        40,
+        0,
+        0,
+        6,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        46,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        5,
+        2,
+        37,
+        2,
+        3,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        50,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        2,
+        1,
+        0,
+        3,
+        42,
+        1
+      ],
+      [
+        9,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1,
+        39
+      ]
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "run_id": "51a2874d8077a005b99e3ef98dc43a9de1d9c0b352f58cf749cd58e4d923486b",
+  "scenario": "in_distribution",
+  "test": {
+    "macro_f1": 0.726085382932855,
+    "accuracy": 0.7272727272727273,
+    "num_samples": 396,
+    "labels": [
+      "gpt2-xl",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5"
+    ],
+    "classes": {
+      "gpt2-xl": {
+        "precision": 0.967479674796748,
+        "recall": 0.9015151515151515,
+        "f1": 0.9333333333333333,
+        "support": 132
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 0.673469387755102,
+        "recall": 0.5,
+        "f1": 0.5739130434782609,
+        "support": 132
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 0.5885714285714285,
+        "recall": 0.7803030303030303,
+        "f1": 0.6710097719869706,
+        "support": 132
+      }
+    },
+    "confusion_matrix": [
+      [
+        119,
+        5,
+        8
+      ],
+      [
+        2,
+        66,
+        64
+      ],
+      [
+        2,
+        27,
+        103
+      ]
+    ]
+  },
+  "best_epoch": 14,
+  "train_n": 2787,
+  "val_n": 795,
+  "selection": "validation accuracy"
+}

@@ -1,0 +1,38 @@
+{
+  "checked_at": "2026-11-17T02:43:32.700989+00:00",
+  "unit_tests_passed": 5,
+  "independent_sklearn_metrics_match": true,
+  "official_group_coverage_matches": true,
+  "source_only_calibration_group_ids_match": true,
+  "relative_changes_match": true,
+  "checks": [
+    {
+      "setting": "5",
+      "direction": "QA2W",
+      "sklearn_macro_f1": 0.7483739194602573,
+      "test_samples": 255,
+      "source_validation_groups": 165
+    },
+    {
+      "setting": "5",
+      "direction": "W2QA",
+      "sklearn_macro_f1": 0.832579930044124,
+      "test_samples": 405,
+      "source_validation_groups": 100
+    },
+    {
+      "setting": "3",
+      "direction": "QA2W",
+      "sklearn_macro_f1": 0.8557416267942584,
+      "test_samples": 153,
+      "source_validation_groups": 165
+    },
+    {
+      "setting": "3",
+      "direction": "W2QA",
+      "sklearn_macro_f1": 0.8952323783150851,
+      "test_samples": 243,
+      "source_validation_groups": 100
+    }
+  ]
+}

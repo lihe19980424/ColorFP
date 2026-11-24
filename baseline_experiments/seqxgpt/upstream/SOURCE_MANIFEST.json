@@ -1,0 +1,38 @@
+{
+  "repository": "https://github.com/Jihuai-wpy/SeqXGPT",
+  "commit": "da2f264160c12a95c9573c4820fefaa75a68a0f9",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "090e5573a3441ac7d81b5fa9b4ec3136126356fdf2f661a573ae8311329e919a"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "SeqXGPT/README.md",
+      "sha256": "adafe7dad40dbe60b570247791a08507f9b5a6e560367354f44812ea13d3384a"
+    },
+    {
+      "path": "SeqXGPT/backend_utils.py",
+      "sha256": "6c841cf183e446e4462b377e14aeefadb3c99b1fe1f6bd2f5238c80b7550dcd4"
+    },
+    {
+      "path": "SeqXGPT/dataset/gen_features.py",
+      "sha256": "21f824e7860da45b3cc998c7d9c1a018343a1228cd1d061d6049a2994358b074"
+    },
+    {
+      "path": "SeqXGPT/SeqXGPT/dataloader.py",
+      "sha256": "6232c1069ff4869dcb1a89d26f1f02244d50a969d6950618eb91e4396dcfcd0b"
+    },
+    {
+      "path": "SeqXGPT/SeqXGPT/model.py",
+      "sha256": "e5c971e4c1df1ffbee9712ce0952c59052b14d1b1f4d07e7afecdf3aa94182fe"
+    },
+    {
+      "path": "SeqXGPT/SeqXGPT/train.py",
+      "sha256": "9ee5ab37e104d57eb28efeba1e2cfcb76f8eef8e39b6b84a257686e4c74d82d5"
+    }
+  ]
+}

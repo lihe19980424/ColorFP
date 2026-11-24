@@ -1,0 +1,125 @@
+{
+  "variant": "prefix_onebit",
+  "parameters": {
+    "version": "full-paired-batched-dipper-v1",
+    "substitution_ratio": 0.3,
+    "reference_tokenizer": "roberta-base BPE",
+    "lexical_diversity": 60,
+    "order_diversity": 0,
+    "top_p": 0.75,
+    "top_k": 0,
+    "temperature": 1.0,
+    "max_new_tokens_per_window": 256,
+    "context_tokens": 128,
+    "window_words": 120,
+    "paraphrase_batch_size": 4,
+    "paraphrase_dtype": "bfloat16",
+    "seed": 2026,
+    "failure_policy": "Keep failed rows; force insufficient evidence, not clean-text substitution."
+  },
+  "source_run": "/home/lihe/MarkLLM/colorfp_prefix_experiments/runs/prefix_onebit_seed2026",
+  "source_run_id": "4f594083dff101e04a41ab75f7253ac715c3d672fdb7f00cd1c42a9c5d24eaf4",
+  "source_samples_sha256": "6aa90591402d7685263d397cbca6f6e34b305dfdfe151232c13d2673a3af1dd5",
+  "filter_audits": {
+    "3": {
+      "input_groups": 132,
+      "accepted_groups": 132,
+      "rejected_groups": [],
+      "accepted_samples": 396
+    },
+    "5": {
+      "input_groups": 132,
+      "accepted_groups": 132,
+      "rejected_groups": [],
+      "accepted_samples": 660
+    }
+  },
+  "code_sha256": "4fd032f85ad5b0eb206a89b4e9cbb8c815ba5c5e0031d1ae5cb1367de1c622cd",
+  "pilot_attack_code_sha256": "1534ae648ceb2dabc0d631efe951f0abd57ab46879d02d14dd4a8efbfb6492a1",
+  "models": {
+    "roberta-base": {
+      "config.json": {
+        "bytes": 481,
+        "sha256": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9"
+      },
+      "dict.txt": {
+        "bytes": 603290,
+        "sha256": "2c31c5b236661067fe8626775eb995ef5fe808ac87d2ad4a6ddbef68550f5cc6"
+      },
+      "merges.txt": {
+        "bytes": 456318,
+        "sha256": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5"
+      },
+      "model.safetensors": {
+        "bytes": 498818054,
+        "sha256": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81"
+      },
+      "tokenizer.json": {
+        "bytes": 1355863,
+        "sha256": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e"
+      },
+      "tokenizer_config.json": {
+        "bytes": 25,
+        "sha256": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+      },
+      "vocab.json": {
+        "bytes": 898823,
+        "sha256": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+      }
+    },
+    "dipper-paraphraser-xxl": {
+      "config.json": {
+        "bytes": 764,
+        "sha256": "4ca8b00925507693063c5fbdb85b8681159ec6e850ee97c6cf6527dbaa661196"
+      },
+      "model-00001-of-00005.safetensors": {
+        "bytes": 9452262328,
+        "sha256": "cab17479f4b72774e9611831e18042d357a83a98eb9e805fe862d43759f92bdf"
+      },
+      "model-00002-of-00005.safetensors": {
+        "bytes": 9597007440,
+        "sha256": "67838dd1b5c440455fb8be6a4adb737ed52fa3281da449c04a1b9429a3f08dfb"
+      },
+      "model-00003-of-00005.safetensors": {
+        "bytes": 9955647024,
+        "sha256": "04a5e5b4753bd20df5d28226d99ceb0275a2baca1ad9c73a6de2eadac82da709"
+      },
+      "model-00004-of-00005.safetensors": {
+        "bytes": 9999712776,
+        "sha256": "af6f52908d164c3bd2a81c5aebadf200b71f89fea8b5216d21269273cda3993a"
+      },
+      "model-00005-of-00005.safetensors": {
+        "bytes": 6063154240,
+        "sha256": "7ad8f4816bb39248cdf333fa66352a2bf61b8c82921abbaaf943acc1fa72c530"
+      },
+      "model.safetensors.index.json": {
+        "bytes": 53032,
+        "sha256": "bab7fd6107b34412f8575908370f29f44f433617a93d557e57b299d6ee688efe"
+      }
+    },
+    "t5-tokenizer": {
+      "config.json": {
+        "bytes": 593,
+        "sha256": "a58c2192a7166501ad2382c3d7ca3d694a1259b71a23a1925887e5afe7adcbd8"
+      },
+      "generation_config.json": {
+        "bytes": 147,
+        "sha256": "f5a1c7e2be8092018d8835128987edf0111637dd98e90599cc80310fef75d95a"
+      },
+      "special_tokens_map.json": {
+        "bytes": 1786,
+        "sha256": "4720c0fddbe4c5991334f85ad7073d9bd0a294a8ba4641a2f8dab614ca825949"
+      },
+      "spiece.model": {
+        "bytes": 791656,
+        "sha256": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86"
+      },
+      "tokenizer_config.json": {
+        "bytes": 1857,
+        "sha256": "b971dce1d2805c2a66da8657156e7114a30501c6ba602fc947c8bf607a3ead2d"
+      }
+    }
+  },
+  "torch": "2.5.1+cu124",
+  "run_id": "de6d2139bf5d2b462ae9019cfc55956d448ea72bfebd4f5a30b3750b581f22e0"
+}

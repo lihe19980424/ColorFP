@@ -1,0 +1,467 @@
+{
+  "in_distribution": {
+    "run_id": "7556e6389df543bce07d0d519109f8075aa6a2051e190605c7e19c8a0875f333",
+    "scenario": "in_distribution",
+    "train_n": 7432,
+    "validation_n": 0,
+    "checkpoint_epoch": 20,
+    "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+    "test": {
+      "num_samples": 1056,
+      "accuracy": 0.9071969696969697,
+      "macro_f1": 0.9072717882149224,
+      "classes": {
+        "human": {
+          "precision": 0.9590163934426229,
+          "recall": 0.8863636363636364,
+          "f1": 0.9212598425196851,
+          "support": 132
+        },
+        "gpt2-xl": {
+          "precision": 0.9212598425196851,
+          "recall": 0.8863636363636364,
+          "f1": 0.9034749034749034,
+          "support": 132
+        },
+        "gpt-j-6b": {
+          "precision": 0.8676470588235294,
+          "recall": 0.8939393939393939,
+          "f1": 0.8805970149253731,
+          "support": 132
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.8732394366197183,
+          "recall": 0.9393939393939394,
+          "f1": 0.9051094890510949,
+          "support": 132
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.8913043478260869,
+          "recall": 0.9318181818181818,
+          "f1": 0.9111111111111111,
+          "support": 132
+        },
+        "alpaca-7b": {
+          "precision": 0.946969696969697,
+          "recall": 0.946969696969697,
+          "f1": 0.946969696969697,
+          "support": 132
+        },
+        "gpt-3.5-turbo": {
+          "precision": 0.8992248062015504,
+          "recall": 0.8787878787878788,
+          "f1": 0.8888888888888888,
+          "support": 132
+        },
+        "gpt-4-1106-preview": {
+          "precision": 0.9076923076923077,
+          "recall": 0.8939393939393939,
+          "f1": 0.9007633587786259,
+          "support": 132
+        }
+      },
+      "confusion_labels": [
+        "human",
+        "gpt2-xl",
+        "gpt-j-6b",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "alpaca-7b",
+        "gpt-3.5-turbo",
+        "gpt-4-1106-preview"
+      ],
+      "confusion_matrix": [
+        [
+          117,
+          0,
+          8,
+          0,
+          0,
+          0,
+          2,
+          5
+        ],
+        [
+          1,
+          117,
+          9,
+          0,
+          0,
+          2,
+          2,
+          1
+        ],
+        [
+          1,
+          7,
+          118,
+          0,
+          2,
+          2,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          124,
+          5,
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          123,
+          0,
+          4,
+          1
+        ],
+        [
+          0,
+          3,
+          0,
+          2,
+          1,
+          125,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1,
+          10,
+          2,
+          2,
+          116,
+          1
+        ],
+        [
+          3,
+          0,
+          0,
+          2,
+          5,
+          1,
+          3,
+          118
+        ]
+      ]
+    }
+  },
+  "QA2W": {
+    "run_id": "7556e6389df543bce07d0d519109f8075aa6a2051e190605c7e19c8a0875f333",
+    "scenario": "QA2W",
+    "train_n": 4592,
+    "validation_n": 0,
+    "checkpoint_epoch": 20,
+    "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+    "test": {
+      "num_samples": 408,
+      "accuracy": 0.8235294117647058,
+      "macro_f1": 0.8243995527147803,
+      "classes": {
+        "human": {
+          "precision": 0.7058823529411765,
+          "recall": 0.9411764705882353,
+          "f1": 0.8067226890756303,
+          "support": 51
+        },
+        "gpt2-xl": {
+          "precision": 0.9444444444444444,
+          "recall": 0.6666666666666666,
+          "f1": 0.7816091954022989,
+          "support": 51
+        },
+        "gpt-j-6b": {
+          "precision": 0.6557377049180327,
+          "recall": 0.7843137254901961,
+          "f1": 0.7142857142857143,
+          "support": 51
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.92,
+          "recall": 0.9019607843137255,
+          "f1": 0.9108910891089109,
+          "support": 51
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 1.0,
+          "recall": 0.7254901960784313,
+          "f1": 0.8409090909090909,
+          "support": 51
+        },
+        "alpaca-7b": {
+          "precision": 0.7692307692307693,
+          "recall": 0.9803921568627451,
+          "f1": 0.8620689655172413,
+          "support": 51
+        },
+        "gpt-3.5-turbo": {
+          "precision": 0.8571428571428571,
+          "recall": 0.8235294117647058,
+          "f1": 0.84,
+          "support": 51
+        },
+        "gpt-4-1106-preview": {
+          "precision": 0.9285714285714286,
+          "recall": 0.7647058823529411,
+          "f1": 0.8387096774193549,
+          "support": 51
+        }
+      },
+      "confusion_labels": [
+        "human",
+        "gpt2-xl",
+        "gpt-j-6b",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "alpaca-7b",
+        "gpt-3.5-turbo",
+        "gpt-4-1106-preview"
+      ],
+      "confusion_matrix": [
+        [
+          48,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          4,
+          34,
+          12,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          40,
+          0,
+          0,
+          6,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          46,
+          0,
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          0,
+          5,
+          2,
+          37,
+          2,
+          3,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          50,
+          0,
+          0
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          0,
+          3,
+          42,
+          1
+        ],
+        [
+          9,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          39
+        ]
+      ]
+    }
+  },
+  "W2QA": {
+    "run_id": "7556e6389df543bce07d0d519109f8075aa6a2051e190605c7e19c8a0875f333",
+    "scenario": "W2QA",
+    "train_n": 2840,
+    "validation_n": 0,
+    "checkpoint_epoch": 20,
+    "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+    "test": {
+      "num_samples": 648,
+      "accuracy": 0.8148148148148148,
+      "macro_f1": 0.8135471152124338,
+      "classes": {
+        "human": {
+          "precision": 0.7397260273972602,
+          "recall": 0.6666666666666666,
+          "f1": 0.7012987012987013,
+          "support": 81
+        },
+        "gpt2-xl": {
+          "precision": 0.8554216867469879,
+          "recall": 0.8765432098765432,
+          "f1": 0.8658536585365854,
+          "support": 81
+        },
+        "gpt-j-6b": {
+          "precision": 0.6371681415929203,
+          "recall": 0.8888888888888888,
+          "f1": 0.7422680412371134,
+          "support": 81
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.8604651162790697,
+          "recall": 0.9135802469135802,
+          "f1": 0.8862275449101796,
+          "support": 81
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.8043478260869565,
+          "recall": 0.9135802469135802,
+          "f1": 0.8554913294797688,
+          "support": 81
+        },
+        "alpaca-7b": {
+          "precision": 0.8823529411764706,
+          "recall": 0.9259259259259259,
+          "f1": 0.9036144578313253,
+          "support": 81
+        },
+        "gpt-3.5-turbo": {
+          "precision": 0.9491525423728814,
+          "recall": 0.691358024691358,
+          "f1": 0.8,
+          "support": 81
+        },
+        "gpt-4-1106-preview": {
+          "precision": 0.9122807017543859,
+          "recall": 0.6419753086419753,
+          "f1": 0.7536231884057971,
+          "support": 81
+        }
+      },
+      "confusion_labels": [
+        "human",
+        "gpt2-xl",
+        "gpt-j-6b",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "alpaca-7b",
+        "gpt-3.5-turbo",
+        "gpt-4-1106-preview"
+      ],
+      "confusion_matrix": [
+        [
+          54,
+          2,
+          24,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          71,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          4,
+          4,
+          72,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          1,
+          74,
+          4,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          1,
+          2,
+          74,
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          2,
+          1,
+          1,
+          1,
+          75,
+          0,
+          1
+        ],
+        [
+          0,
+          2,
+          3,
+          4,
+          7,
+          8,
+          56,
+          1
+        ],
+        [
+          14,
+          0,
+          2,
+          5,
+          6,
+          1,
+          1,
+          52
+        ]
+      ]
+    }
+  }
+}

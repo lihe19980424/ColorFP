@@ -1,0 +1,524 @@
+{
+  "all": {
+    "wscore": {
+      "n": 396,
+      "macro_f1": 0.6646990661330284,
+      "per_class_f1": {
+        "gpt2-xl": 0.7757575757575758,
+        "Llama-2-13b-chat-hf": 0.5943396226415094,
+        "vicuna-13b-v1.5": 0.624
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          128,
+          2,
+          2,
+          0
+        ],
+        [
+          31,
+          63,
+          38,
+          0
+        ],
+        [
+          39,
+          15,
+          78,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 0
+    },
+    "wscore_sum": {
+      "n": 396,
+      "macro_f1": 0.17988767269298567,
+      "per_class_f1": {
+        "gpt2-xl": 0.49710982658959535,
+        "Llama-2-13b-chat-hf": 0.0425531914893617,
+        "vicuna-13b-v1.5": 0.0
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          129,
+          3,
+          0,
+          0
+        ],
+        [
+          129,
+          3,
+          0,
+          0
+        ],
+        [
+          129,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 0
+    },
+    "bscore": {
+      "n": 396,
+      "macro_f1": 0.5629921967860415,
+      "per_class_f1": {
+        "gpt2-xl": 0.6636771300448431,
+        "Llama-2-13b-chat-hf": 0.6140845070422535,
+        "vicuna-13b-v1.5": 0.411214953271028
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          74,
+          36,
+          22,
+          0
+        ],
+        [
+          7,
+          109,
+          16,
+          0
+        ],
+        [
+          10,
+          78,
+          44,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 35
+    },
+    "bscore_multiset": {
+      "n": 396,
+      "macro_f1": 0.5629921967860415,
+      "per_class_f1": {
+        "gpt2-xl": 0.6636771300448431,
+        "Llama-2-13b-chat-hf": 0.6140845070422535,
+        "vicuna-13b-v1.5": 0.411214953271028
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          74,
+          36,
+          22,
+          0
+        ],
+        [
+          7,
+          109,
+          16,
+          0
+        ],
+        [
+          10,
+          78,
+          44,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 35
+    }
+  },
+  "QA": {
+    "wscore": {
+      "n": 243,
+      "macro_f1": 0.6554025019098548,
+      "per_class_f1": {
+        "gpt2-xl": 0.7647058823529411,
+        "Llama-2-13b-chat-hf": 0.578125,
+        "vicuna-13b-v1.5": 0.6233766233766234
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          78,
+          2,
+          1,
+          0
+        ],
+        [
+          20,
+          37,
+          24,
+          0
+        ],
+        [
+          25,
+          8,
+          48,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 0
+    },
+    "wscore_sum": {
+      "n": 243,
+      "macro_f1": 0.17242647058823532,
+      "per_class_f1": {
+        "gpt2-xl": 0.49375,
+        "Llama-2-13b-chat-hf": 0.023529411764705882,
+        "vicuna-13b-v1.5": 0.0
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          79,
+          2,
+          0,
+          0
+        ],
+        [
+          80,
+          1,
+          0,
+          0
+        ],
+        [
+          80,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 0
+    },
+    "bscore": {
+      "n": 243,
+      "macro_f1": 0.5621220450797141,
+      "per_class_f1": {
+        "gpt2-xl": 0.6764705882352942,
+        "Llama-2-13b-chat-hf": 0.5981308411214953,
+        "vicuna-13b-v1.5": 0.4117647058823529
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          46,
+          21,
+          14,
+          0
+        ],
+        [
+          4,
+          64,
+          13,
+          0
+        ],
+        [
+          5,
+          48,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 24
+    },
+    "bscore_multiset": {
+      "n": 243,
+      "macro_f1": 0.5621220450797141,
+      "per_class_f1": {
+        "gpt2-xl": 0.6764705882352942,
+        "Llama-2-13b-chat-hf": 0.5981308411214953,
+        "vicuna-13b-v1.5": 0.4117647058823529
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          46,
+          21,
+          14,
+          0
+        ],
+        [
+          4,
+          64,
+          13,
+          0
+        ],
+        [
+          5,
+          48,
+          28,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 24
+    }
+  },
+  "Writing": {
+    "wscore": {
+      "n": 153,
+      "macro_f1": 0.6792328042328042,
+      "per_class_f1": {
+        "gpt2-xl": 0.7936507936507936,
+        "Llama-2-13b-chat-hf": 0.6190476190476191,
+        "vicuna-13b-v1.5": 0.625
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          50,
+          0,
+          1,
+          0
+        ],
+        [
+          11,
+          26,
+          14,
+          0
+        ],
+        [
+          14,
+          7,
+          30,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 0
+    },
+    "wscore_sum": {
+      "n": 153,
+      "macro_f1": 0.1913137114142139,
+      "per_class_f1": {
+        "gpt2-xl": 0.5025125628140703,
+        "Llama-2-13b-chat-hf": 0.07142857142857142,
+        "vicuna-13b-v1.5": 0.0
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          50,
+          1,
+          0,
+          0
+        ],
+        [
+          49,
+          2,
+          0,
+          0
+        ],
+        [
+          49,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 0
+    },
+    "bscore": {
+      "n": 153,
+      "macro_f1": 0.5640774811721253,
+      "per_class_f1": {
+        "gpt2-xl": 0.6436781609195402,
+        "Llama-2-13b-chat-hf": 0.6382978723404256,
+        "vicuna-13b-v1.5": 0.41025641025641024
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          28,
+          15,
+          8,
+          0
+        ],
+        [
+          3,
+          45,
+          3,
+          0
+        ],
+        [
+          5,
+          30,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 11
+    },
+    "bscore_multiset": {
+      "n": 153,
+      "macro_f1": 0.5640774811721253,
+      "per_class_f1": {
+        "gpt2-xl": 0.6436781609195402,
+        "Llama-2-13b-chat-hf": 0.6382978723404256,
+        "vicuna-13b-v1.5": 0.41025641025641024
+      },
+      "confusion_labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "insufficient_evidence"
+      ],
+      "confusion_matrix": [
+        [
+          28,
+          15,
+          8,
+          0
+        ],
+        [
+          3,
+          45,
+          3,
+          0
+        ],
+        [
+          5,
+          30,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "insufficient_evidence": 0,
+      "ties": 11
+    }
+  }
+}

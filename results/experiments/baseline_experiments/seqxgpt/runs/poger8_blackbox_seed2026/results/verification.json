@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-11-17T09:10:51.941630+00:00",
+  "code_hashes_match": true,
+  "metrics_recomputed_match": true,
+  "validation_checkpoint_selection_match": true,
+  "sequence_vote_and_bmes_constraints_match": true,
+  "validation_test_disjoint": true,
+  "checks": [
+    {
+      "scenario": "in_distribution",
+      "sklearn_macro_f1": 0.6101812651121773,
+      "samples": 1056,
+      "best_epoch": 20
+    },
+    {
+      "scenario": "QA2W",
+      "sklearn_macro_f1": 0.5869487725934968,
+      "samples": 408,
+      "best_epoch": 18
+    },
+    {
+      "scenario": "W2QA",
+      "sklearn_macro_f1": 0.5558833825292921,
+      "samples": 648,
+      "best_epoch": 19
+    }
+  ]
+}

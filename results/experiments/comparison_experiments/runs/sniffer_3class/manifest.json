@@ -1,0 +1,126 @@
+{
+  "config": {
+    "version": "sniffer-poger-v1",
+    "dataset_dir": "/home/lihe/dataset/POGER/data/multiclass",
+    "ood_dir": "/home/lihe/dataset/POGER/data/OOD",
+    "labels": [
+      "gpt2-xl",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5"
+    ],
+    "access_setting": "POGER black-box; two white-box proxy probability providers",
+    "models": {
+      "gpt-neo-2.7B": {
+        "path": "/home/lihe/models/gpt-neo-2.7B",
+        "repo": "EleutherAI/gpt-neo-2.7B",
+        "revision": "e24fa291132763e59f4a5422741b424fb5d59056",
+        "tokenizer": "gpt"
+      },
+      "llama-7b": {
+        "path": "/home/lihe/models/llama-7b",
+        "repo": "huggyllama/llama-7b",
+        "revision": "4782ad278652c7c71b72204d462d6d01eaaf7549",
+        "tokenizer": "llama"
+      }
+    },
+    "max_tokens": 1024,
+    "dtype": "float16",
+    "seed": 2026,
+    "batch_size": 4,
+    "normalization": "train_dataset_mean_then_per_text_l1",
+    "feature_profile": "official_code_four_pair_features",
+    "classifier": "upstream_mlp",
+    "hidden_sizes": [
+      300,
+      300
+    ],
+    "dropout": 0.5,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "epochs": 10000,
+    "validation_interval": 100,
+    "selection": "highest validation macro-F1; then lower validation cross-entropy; then earlier epoch",
+    "scenarios": [
+      "in_distribution",
+      "QA2W",
+      "W2QA"
+    ],
+    "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+  },
+  "code_sha256": {
+    "run.py": "8bb65f4c9b7d929ad23ced61408eb1c7fb1b161c48cc84759f5a2e9d0f44ebc5",
+    "features.py": "4e63eff715ba9c7aa34f86957aaf0561d2f826946f9460416065bdc9a9c55ac2",
+    "upstream/sniffer_ppl_calculation.py": "6c841cf183e446e4462b377e14aeefadb3c99b1fe1f6bd2f5238c80b7550dcd4"
+  },
+  "dataset_sha256": {
+    "train": "8072cf7439bb4464857839eedac6b1edab70a45c5c410b938ebf73b52a6f04f0",
+    "val": "1e4a99f251aae32a523785d0e4e9dffd7869578d709f4bae0d21fa95365bf275",
+    "test": "e7230f491443aa25eb1a80a4a1895123bdefa5f38291b347c58c33f0c4a8142f"
+  },
+  "samples_sha256": {
+    "train": "41d3cc04692844621cbafb14937c982ee2cc8adc8c0c193f4894e506b04781b4",
+    "val": "13a6b9d6d1b20f0d0262d051bb8ffe9107035a512b80bd00fc254eb9c3ea578c",
+    "test": "40b722564d286471be5594ae28dc77fb608ed3e110df61c4d76ca2247431dcef"
+  },
+  "counts": {
+    "train": {
+      "gpt2-xl": 929,
+      "Llama-2-13b-chat-hf": 929,
+      "vicuna-13b-v1.5": 929
+    },
+    "val": {
+      "gpt2-xl": 265,
+      "Llama-2-13b-chat-hf": 265,
+      "vicuna-13b-v1.5": 265
+    },
+    "test": {
+      "gpt2-xl": 132,
+      "Llama-2-13b-chat-hf": 132,
+      "vicuna-13b-v1.5": 132
+    }
+  },
+  "upstream": {
+    "repository": "https://github.com/OpenLMLab/Sniffer",
+    "commit": "002659bf15ace5b8db0c77c2bc48fc12947ccd64",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "README.md",
+        "sha256": "7aca6e3c707d30ba2e3724ad8fdf2149eb9f5e2b4ffa54121e79d467ec4618a8"
+      },
+      {
+        "path": "sniffer/train.py",
+        "sha256": "926ffd10994e67829e9ef030cd49838b4a39aa7591a958396614377cf85940c9"
+      },
+      {
+        "path": "sniffer/train_white_box.py",
+        "sha256": "40cd4370b42fc8d69a414163905d9b62ec4ef61c8397fff97cc67ba4d2097213"
+      },
+      {
+        "path": "sniffer/train_j_neo_divided.py",
+        "sha256": "61b6c57c96e5f3311cc0d2bb6427d40e4a49c90b6a4c08d3f1036ec48557f711"
+      },
+      {
+        "path": "sniffer_ppl_calculation.py",
+        "sha256": "6c841cf183e446e4462b377e14aeefadb3c99b1fe1f6bd2f5238c80b7550dcd4"
+      },
+      {
+        "path": "sniffer_model.py",
+        "sha256": "4ad3232e467dfecf5019c00ae4a8bada4415250933fffcad534f372697fd4405"
+      },
+      {
+        "path": "sniffer_model_info.py",
+        "sha256": "eb3c5f710d7dc3f6af13d144a80e83651c4ff95d1cf48349c07dff96ca91f1b7"
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "e64ecb6d0d3760e1d6495114c39cb27e097a0ad0e367def45371a8ee62da94fd"
+      }
+    ]
+  },
+  "exact_paper_reproduction": false,
+  "run_id": "f24866ce4b5c5bbe6f16f71fb5a04df8034344e91b58cad0104ede90d1ef3e7c"
+}

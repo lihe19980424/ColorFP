@@ -1,0 +1,43 @@
+{
+  "config": {
+    "version": "poger-official-features-v1",
+    "dataset_dir": "/home/lihe/dataset/POGER/data/multiclass",
+    "ood_dir": "/home/lihe/dataset/POGER/data/OOD",
+    "feature_dir": "/home/lihe/dataset/POGER/features",
+    "roberta_path": "/home/lihe/models/roberta-base",
+    "labels": [
+      "gpt2-xl",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5"
+    ],
+    "nfeat": 7,
+    "k": 10,
+    "max_length": 512,
+    "semantic_batch_size": 16,
+    "semantic_mode": "frozen_eval_cached",
+    "seed": 2026,
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "weight_decay": 0.0,
+    "dropout": 0.2,
+    "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+    "gpu_memory_limit_gib": 6,
+    "scenarios": [
+      "in_distribution",
+      "QA2W",
+      "W2QA"
+    ],
+    "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+  },
+  "parent_run_id": "7556e6389df543bce07d0d519109f8075aa6a2051e190605c7e19c8a0875f333",
+  "labels": [
+    "gpt2-xl",
+    "Llama-2-13b-chat-hf",
+    "vicuna-13b-v1.5"
+  ],
+  "feature_policy": "All seven fixed author-provided channels retained; new 3/5-class head.",
+  "semantic_cache": "Frozen parent RoBERTa selected-state cache; no test-time fitting.",
+  "run_id": "cd6def6c48a5e64a2708183603b6cc7b55a9501dc3fdb9b9780b9b21625cace3"
+}

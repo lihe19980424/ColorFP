@@ -1,0 +1,252 @@
+{
+  "method": "t5_sentinel",
+  "classes": 5,
+  "checkpoint": "/home/lihe/MarkLLM/comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/best.pt",
+  "checkpoint_sha256": "5ba563e44cabc69580d8509ccdc0838f6eb94bd1a97549e10be099d319e65e9c",
+  "pilot_only": true,
+  "metrics": {
+    "clean": {
+      "macro_f1": 0.3504761904761905,
+      "accuracy": 0.4,
+      "num_samples": 10,
+      "labels": [
+        "gpt2-xl",
+        "gpt-j-6b",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "alpaca-7b"
+      ],
+      "classes": {
+        "gpt2-xl": {
+          "precision": 0.6666666666666666,
+          "recall": 1.0,
+          "f1": 0.8,
+          "support": 2
+        },
+        "gpt-j-6b": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "f1": 0.2857142857142857,
+          "support": 2
+        },
+        "alpaca-7b": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "substitution": {
+      "macro_f1": 0.2571428571428571,
+      "accuracy": 0.3,
+      "num_samples": 10,
+      "labels": [
+        "gpt2-xl",
+        "gpt-j-6b",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "alpaca-7b"
+      ],
+      "classes": {
+        "gpt2-xl": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "gpt-j-6b": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 2
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 2
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.2,
+          "recall": 0.5,
+          "f1": 0.2857142857142857,
+          "support": 2
+        },
+        "alpaca-7b": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    },
+    "paraphrase": {
+      "macro_f1": 0.25,
+      "accuracy": 0.3,
+      "num_samples": 10,
+      "labels": [
+        "gpt2-xl",
+        "gpt-j-6b",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5",
+        "alpaca-7b"
+      ],
+      "classes": {
+        "gpt2-xl": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 2
+        },
+        "gpt-j-6b": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1": 0.5,
+          "support": 2
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.16666666666666666,
+          "recall": 0.5,
+          "f1": 0.25,
+          "support": 2
+        },
+        "alpaca-7b": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        }
+      },
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ]
+      ]
+    }
+  }
+}

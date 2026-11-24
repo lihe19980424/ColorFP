@@ -1,0 +1,75 @@
+{
+  "run_id": "11dc4646db0233f1e846d8d351d2b757366bfee39a4e344f92d3877365751d43",
+  "model_id": "Llama-2-13b-chat-hf",
+  "dtype": "float16",
+  "batch_size": 8,
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "weights": {
+    "repo": "NousResearch/Llama-2-13b-chat-hf",
+    "revision": "d73f5fa9c4bc135502e04c27b39660747172d76b",
+    "files": [
+      {
+        "file": "LICENSE.txt",
+        "bytes": 7020,
+        "sha256": "8c17c2ebb0ea011be9981cc3922db8ca8fa61e828c5d3f44cb6ae342bf80460b"
+      },
+      {
+        "file": "generation_config.json",
+        "bytes": 196,
+        "sha256": "c14b644023fb0b0739d8aab082c276ad8bc81f425b0e4a81ef1604d0e77efc38"
+      },
+      {
+        "file": "config.json",
+        "bytes": 608,
+        "sha256": "b7eae36fa59815f3ea50d3ac80f780289106a112bed60e1a1feaea8e425f2245"
+      },
+      {
+        "file": "added_tokens.json",
+        "bytes": 21,
+        "sha256": "39c257654f85e478a9cb3bf34da53b3e4625e7b05ce15f193fe41724fae7b825"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "bytes": 435,
+        "sha256": "2ea88203b955648951a454e73a73967ff77ba4e79ae8ceb4400d4ab2cb040777"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 746,
+        "sha256": "37951d5a1e0c6a77f88c61f79972f17e889b62258aadff4c61eacd3fb567fe72"
+      },
+      {
+        "file": "README.md",
+        "bytes": 10149,
+        "sha256": "8754e787a75c9956e1635dd0f39e5346f1ea750a764b2f6c81d4040560867567"
+      },
+      {
+        "file": "model.safetensors.index.json",
+        "bytes": 33444,
+        "sha256": "0f225abcdf561918e05c9509b5e20cc1e5daf4d007e14aceae233481813d1929"
+      },
+      {
+        "file": "tokenizer.model",
+        "bytes": 499723,
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+      },
+      {
+        "file": "model-00003-of-00003.safetensors",
+        "bytes": 6178962272,
+        "sha256": "afb6dda87233098f9583c78a15814c61215833e10a41eda19223a30b5450565e"
+      },
+      {
+        "file": "model-00002-of-00003.safetensors",
+        "bytes": 9904129368,
+        "sha256": "c4f6f6623b6d2135f9bb62898f0d7a0a8effcb6b232a477201372301cbb8aae4"
+      },
+      {
+        "file": "model-00001-of-00003.safetensors",
+        "bytes": 9948693272,
+        "sha256": "091b64fcaeb36c6c1aaf8b5845881e2759bc69539a1a0203fa6b8fa79de89202"
+      }
+    ]
+  },
+  "identity_sha256": "da9649526eae6470e9d9984c792a0e3cbc4b171c891fc72e9fc372dbef19a29f"
+}

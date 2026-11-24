@@ -1,0 +1,89 @@
+{
+  "run_id": "a586d5d0039e8ac8a6b0ec7bb295db5f2e999e9fb4cf7d598f9088c6b61621a0",
+  "scenario": "W2QA",
+  "train_n": 1775,
+  "validation_n": 0,
+  "checkpoint_epoch": 20,
+  "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+  "test": {
+    "num_samples": 405,
+    "accuracy": 0.9308641975308642,
+    "macro_f1": 0.9308702737865104,
+    "classes": {
+      "gpt2-xl": {
+        "precision": 0.9210526315789473,
+        "recall": 0.8641975308641975,
+        "f1": 0.89171974522293,
+        "support": 81
+      },
+      "gpt-j-6b": {
+        "precision": 0.8764044943820225,
+        "recall": 0.9629629629629629,
+        "f1": 0.9176470588235294,
+        "support": 81
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 0.9390243902439024,
+        "recall": 0.9506172839506173,
+        "f1": 0.9447852760736196,
+        "support": 81
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 0.9390243902439024,
+        "recall": 0.9506172839506173,
+        "f1": 0.9447852760736196,
+        "support": 81
+      },
+      "alpaca-7b": {
+        "precision": 0.9868421052631579,
+        "recall": 0.9259259259259259,
+        "f1": 0.9554140127388535,
+        "support": 81
+      }
+    },
+    "confusion_labels": [
+      "gpt2-xl",
+      "gpt-j-6b",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5",
+      "alpaca-7b"
+    ],
+    "confusion_matrix": [
+      [
+        70,
+        11,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        78,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        77,
+        4,
+        0
+      ],
+      [
+        1,
+        0,
+        3,
+        77,
+        0
+      ],
+      [
+        4,
+        0,
+        2,
+        0,
+        75
+      ]
+    ]
+  }
+}

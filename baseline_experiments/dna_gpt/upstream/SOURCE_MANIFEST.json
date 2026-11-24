@@ -1,0 +1,46 @@
+{
+  "repository": "https://github.com/Xianjun-Yang/DNA-GPT",
+  "commit": "4130c939f1e302c8bf6fd0c9fea0d939a46fdd40",
+  "files": [
+    {
+      "path": "DNA-GPT-dist.py",
+      "sha256": "c565ffd6affdad7f0670f7f7169ae7f5d2f8d3c23c384d6889e91bfb80b2a686"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "db4246f05a012567044c735f7d92da809435b64088a61df98df70daae6d49142"
+    },
+    {
+      "path": "README.md",
+      "sha256": "48a580f01cd66fab5f9aa2a8116ce5b4d258f074524ec8ec2c66ad3bd848cd35"
+    },
+    {
+      "path": "open_source_models/regenerate_gptllama.py",
+      "sha256": "25aa339e8a1f53a43a089310915336f89f2ac5e41d239fe706f52ec62bc3d18b"
+    },
+    {
+      "path": "open_source_models/regenerate_gptneox.py",
+      "sha256": "81df1200a92e3a99a80afce914b93d4cd5d2a764765e5f50e4ef9b77684daae0"
+    },
+    {
+      "path": "openai_generate/my_detector_gpt3.ipynb",
+      "sha256": "b2e630ff3d2c8732451514543282394b25641cbb456357ea4cdc1a9baa0167db"
+    },
+    {
+      "path": "openai_generate/my_detector_gpt35or4.ipynb",
+      "sha256": "f2ecf4273a5e94d511a1527d4e6d26c512037949eedfc7725662da2301c5b371"
+    },
+    {
+      "path": "openai_generate/my_detector_whitebox.ipynb",
+      "sha256": "6cdbc8a12a4e6c95ad3ccbcc01995c1be627b1ad2930337e264f680a9720c5a6"
+    },
+    {
+      "path": "openai_generate/utils.py",
+      "sha256": "18f6da897d853055f15036bdc0d7d4ef472c15d9c68de360b95e47af7e2d48e4"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "47b82de5fc7027c7b657dbc5f19e8e2696759fc1c90ee0063cc309ee981dc116"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "method": "ColorFP(fixed)",
+  "classes": 3,
+  "pilot_only": true,
+  "corpus": "watermarked continuation; differs from baseline original responses",
+  "metrics": {
+    "clean": {
+      "classes": {
+        "gpt2-xl": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        }
+      },
+      "macro_f1": 0.8888888888888888,
+      "accuracy": 0.8333333333333334,
+      "coverage": 0.8333333333333334,
+      "num_samples": 6,
+      "rejections": {
+        "__unattributed__": 1
+      },
+      "confusion_matrix": {
+        "gpt2-xl": {
+          "gpt2-xl": 2,
+          "Llama-2-13b-chat-hf": 0,
+          "vicuna-13b-v1.5": 0,
+          "__unattributed__": 0,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        },
+        "Llama-2-13b-chat-hf": {
+          "gpt2-xl": 0,
+          "Llama-2-13b-chat-hf": 1,
+          "vicuna-13b-v1.5": 0,
+          "__unattributed__": 1,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        },
+        "vicuna-13b-v1.5": {
+          "gpt2-xl": 0,
+          "Llama-2-13b-chat-hf": 0,
+          "vicuna-13b-v1.5": 2,
+          "__unattributed__": 0,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        }
+      }
+    },
+    "substitution": {
+      "classes": {
+        "gpt2-xl": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 2,
+          "tp": 2,
+          "fp": 0,
+          "fn": 0
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "macro_f1": 0.7777777777777777,
+      "accuracy": 0.6666666666666666,
+      "coverage": 0.6666666666666666,
+      "num_samples": 6,
+      "rejections": {
+        "__unattributed__": 2
+      },
+      "confusion_matrix": {
+        "gpt2-xl": {
+          "gpt2-xl": 2,
+          "Llama-2-13b-chat-hf": 0,
+          "vicuna-13b-v1.5": 0,
+          "__unattributed__": 0,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        },
+        "Llama-2-13b-chat-hf": {
+          "gpt2-xl": 0,
+          "Llama-2-13b-chat-hf": 1,
+          "vicuna-13b-v1.5": 0,
+          "__unattributed__": 1,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        },
+        "vicuna-13b-v1.5": {
+          "gpt2-xl": 0,
+          "Llama-2-13b-chat-hf": 0,
+          "vicuna-13b-v1.5": 1,
+          "__unattributed__": 1,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        }
+      }
+    },
+    "paraphrase": {
+      "classes": {
+        "gpt2-xl": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2,
+          "tp": 1,
+          "fp": 0,
+          "fn": 1
+        }
+      },
+      "macro_f1": 0.6666666666666666,
+      "accuracy": 0.5,
+      "coverage": 0.5,
+      "num_samples": 6,
+      "rejections": {
+        "__unattributed__": 1,
+        "__ambiguous__": 1,
+        "__insufficient_evidence__": 1
+      },
+      "confusion_matrix": {
+        "gpt2-xl": {
+          "gpt2-xl": 1,
+          "Llama-2-13b-chat-hf": 0,
+          "vicuna-13b-v1.5": 0,
+          "__unattributed__": 0,
+          "__ambiguous__": 1,
+          "__insufficient_evidence__": 0
+        },
+        "Llama-2-13b-chat-hf": {
+          "gpt2-xl": 0,
+          "Llama-2-13b-chat-hf": 1,
+          "vicuna-13b-v1.5": 0,
+          "__unattributed__": 1,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 0
+        },
+        "vicuna-13b-v1.5": {
+          "gpt2-xl": 0,
+          "Llama-2-13b-chat-hf": 0,
+          "vicuna-13b-v1.5": 1,
+          "__unattributed__": 0,
+          "__ambiguous__": 0,
+          "__insufficient_evidence__": 1
+        }
+      }
+    }
+  }
+}

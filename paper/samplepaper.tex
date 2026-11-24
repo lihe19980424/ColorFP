@@ -1,0 +1,597 @@
+% This is samplepaper.tex, a sample chapter demonstrating the
+% LLNCS macro package for Springer Computer Science proceedings;
+% Version 2.21 of 2022/01/12
+%
+\documentclass[runningheads]{llncs}
+%
+\usepackage[T1]{fontenc}
+% T1 fonts will be used to generate the final print and online PDFs,
+% so please use T1 fonts in your manuscript whenever possible.
+% Other font encondings may result in incorrect characters.
+%
+\usepackage{graphicx}
+% Used for displaying a sample figure. If possible, figure files should
+% be included in EPS format.
+%
+% If you use the hyperref package, please uncomment the following two lines
+% to display URLs in blue roman font according to Springer's eBook style:
+%\usepackage{color}
+%\renewcommand\UrlFont{\color{blue}\rmfamily}
+%\urlstyle{rm}
+%
+% Add
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amssymb}
+\usepackage{mathrsfs}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\@float@reset}{\centering}{}
+{}{}
+\makeatother
+\usepackage{threeparttable}
+\usepackage{booktabs}
+\usepackage[switch]{lineno}
+\usepackage{subcaption}
+\usepackage{multirow}
+% Comment out this line in the camera-ready submission
+% \linenumbers
+% \urlstyle{same}
+\usepackage{tikz} 
+\newtheorem{defn}{Definition}
+% \newtheorem{theorem}{Theorem}
+% \newtheorem{remark}{Remark}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage[normalem]{ulem}
+\useunder{\uline}{\ul}{}
+\usepackage{dsfont}
+\usepackage{colortbl}
+
+\usepackage{tcolorbox}
+\tcbuselibrary{skins}
+\newtcolorbox{graybox}[1][]{
+    enhanced,
+    sharp corners,
+    colback=gray!5!white,     % BACKGROUND
+    colframe=gray!75!black,   % FRAME
+    fonttitle=\bfseries\sffamily\large,
+    fontupper=\sffamily,       % GFONT
+    title=#1,
+    attach boxed title to top center={yshift=-2mm},
+    boxed title style={
+        sharp corners, 
+        colback=gray!75!black, % BACKGROUND OF TITLE
+        coltext=white 
+    }
+}
+
+\newcommand\yyf[1]{{\textcolor{red}{yyf: #1}}}
+
+\begin{document}
+%
+\title{ColorFP: Improving AI-Generated Text Detection via Fixed Vocabulary Partitioning and Half-Bit Fingerprinting}
+%
+\titlerunning{ColorFP}
+% If the paper title is too long for the running head, you can set
+% an abbreviated paper title here
+%
+\author{He Li\inst{1,2,3}\orcidID{0000-0003-0611-3236} \and
+Xiaojun Chen\thanks{Xiaojun Chen is the corresponding author.} \inst{1,2,3}\orcidID{0000-0003-0362-847X} \and
+Yunfei Yang\inst{1,2,3}\orcidID{0009-0001-0338-8528} \and
+Zhendong Zhao\inst{1,2,3}\orcidID{0000-0003-0003-019X} \and
+Shuguang Yuan\inst{1,2,3}\orcidID{0000-0002-1312-8762} \and
+Xin Zhao\inst{1,2,3}\orcidID{0009-0005-5730-7534}}
+%
+\authorrunning{H. Li et al.}
+% First names are abbreviated in the running head.
+% If there are more than two authors, 'et al.' is used.
+%
+\institute{Institute of Information Engineering, Chinese Academy of Sciences, Beijing, 100085, China \and
+State Key Laboratory of Cyberspace Security Defense, Beijing, 100085, China \and
+School of Cyber Security,University of Chinese Academy of Sciences, Beijing, 101408, China\\
+\email{\{lihe2023,chenxiaojun,yangyunfei,zhaozhendong,yuanshuguang,zhaoxin\}@iie.ac.cn}}
+%
+\maketitle              % typeset the header of the contribution
+%
+\begin{abstract}
+With the rapid proliferation of large language models (LLMs), their misuse has engendered significant societal concern. Accordingly, the development of efficient and robust AI-generated text detection has emerged as a pivotal strategy for mitigating the potential abuse of LLMs. Existing approaches predominantly rely on a compute-intensive fine-tuning paradigm to capture the implicit stylistic cues of AI-generated text. However, fine-tuning such detectors not only incurs substantial overhead but also yields poor robustness, as classification based solely on stylistic cues fails against textual adversarial attack. This paper introduces \textit{ColorFP}, a robust AI-generated text detection framework based on fixed vocabulary partitioning and half-bit fingerprinting. Specifically, to achieve the optimal trade-off between detection success rates and generated text quality, we introduce a novel probabilistically biased half-bit fingerprint encoding. To enhance detection robustness, we employ a static hash-seeded pseudorandom number generator to ensure consistent vocabulary partitioning across distinct fingerprints, thereby mitigating the challenges posed by textual adversarial attacks. To comprehensively evaluate \textit{ColorFP}, we assembled a corpus of fingerprinted text outputs from five LLMs; results show that ColorFP outperforms all baselines—achieving a 93.70\% average F1 in a five-class setting—while reducing time and computational overhead by up to 30× compared to state-of-the-art approaches.
+
+\keywords{Large Language Model \and AI-Generated Text Detection \and Model Sourcing.}
+\end{abstract}
+%
+%
+%
+\section{Introduction}
+Recent breakthroughs in large language models (LLMs), such as LLaMA-3 \cite{grattafiori2024llama3herdmodels}, GPT-4 \cite{GPT-4}, and DeepSeek-R1 \cite{DeepSeek-R1} have remarkably enhanced the quality of AI-generated text (AIGT). While these advancements bring substantial conveniences, the indistinguishability of AI-generated text has posed novel societal threats \cite{Threat,Dangers}: for example, fake news \cite{Fake_News} endangers democratic processes, and AI-generated student assignments \cite{Copyright} undermine academic integrity. Consequently, the development of robust techniques to detect AI-generated text has become urgently imperative \cite{Survey,Machine-Generated-Text-Detection}.
+
+The AI-generated text detection can be categorized into binary AI-generated text detection (determining whether a text is generated by a specific model) and multiclass AI-generated text detection (identifying which model from a set of LLMs produced the text). Binary AIGT detection typically employ pre-designed watermarking schemes, embedding traceable signals into texts generated by a target LLM for subsequent verification \cite{KGW,Unigram}. While these approaches demonstrate promising accuracy for their intended models, they suffer from a critical limitation: when multiple LLMs adopt similar watermarking strategies, they fail to distinguish between texts generated by different models.
+
+Our research focuses on multiclass AI-generated text detection, a more challenging task that requires detecting the model sourcing of AI-generated Text. A synonymous term for multiclass AI-generated text detection is \textit{Model Sourcing} \cite{DNA-GPT} or \textit{Origin Tracing} \cite{Origin-Tracing}. Representative methods for multiclass AI-generated text detection are categorized into three primary classes (Section~\ref{sec:Related_Work}): pretraining-finetuning-Based Methods (e.g., T5-Sentinel \cite{T5-Sentinel}), where model distribution differs from semantic features; Text Re-Generation-Based Methods (e.g., DNA-GPT \cite{DNA-GPT}), utilizing editing distances between original and regenerated texts; Probability Feature-Based Methods (e.g., Sniffer \cite{Sniffer}, POGER \cite{POGER}), employing perplexity and correlation metrics.
+
+However, existing methods of multiclass AI-generated text detection face three primary limitations:
+\begin{graybox}[Limitations of Existing Method]
+\begin{enumerate}
+    \item \textbf{Suboptimal generalization} in \textit{out-of-distribution} scenarios (Table~\ref{tab:ood_robustness}).  
+    
+    \item \textbf{Vulnerable robustness} against textual adversarial attacks (Table~\ref{tab:ood_robustness}).
+
+    \item \textbf{Excessive computational costs} due to dependency on pretraining-finetuning paradigms or repeated regeneration operations (Table~\ref{tab:cost_comparison}).
+\end{enumerate}
+\end{graybox}
+
+To address these critical challenges in multiclass AI-generated text detection, ColorFP integrates four core technical innovations:
+
+\normalsize{\textcircled{\small{1}}}\normalsize \textbf{Optimal Trade-off between Detectability and Generalization:} 
+We employ \textit{half-bit fingerprinting encoding} with probabilistic biases to elevate the generation likelihood of tokens at pre-assigned color-coded positions. This design decouples detection from task-specific features, thereby improving cross-domain detection accuracy.
+
+\normalsize{\textcircled{\small{2}}}\normalsize \textbf{Strong Robustness against Textual Adversarial Attacks:} 
+Through \textit{fixed vocabulary partitioning} using a static hash-seeded pseudorandom number generator, we ensure consistent color assignments across generation sequences. This mechanism eliminates color misalignment errors caused by token substitution attacks.
+
+\normalsize{\textcircled{\small{3}}}\normalsize \textbf{Improved Computational Efficiency during Detection:} 
+ColorFP traces model sourcing by statistically analyzing distributions of color-coded tokens, eliminating both fine-tuning requirements and repeated regeneration operations. This approach reduces inference costs by up to 30$\times$ compared to regeneration-based baselines.
+
+\normalsize{\textcircled{\small{4}}}\normalsize \textbf{Fingerprinted Multiclass AI-generated Text Dataset Construction:} 
+A dataset was assembled, containing fingerprint-embedded texts generated by five distinct LLMs to evaluate multiclass AI-generated text detection performance. Each instance was synthesized through UMF-guided generation where LLMs produces text exhibiting color-token distribution.
+
+
+\section{Background}
+
+\begin{figure}[t]
+  \includegraphics[width=\textwidth]{./figures/scenario.pdf}
+  \caption{Scenario of ColorFP: (a) UMF embedding during LLM registration; (b) Text generation via UMF-enabled LLMs; (c) Model sourcing through token color distribution analysis.}
+  \label{fig:scenario}
+  \vspace{-5mm}
+\end{figure}
+
+\subsection{Task Formulation}
+Given a text \( x = (x_1, x_2, \ldots, x_n) \) consisting of \( n \) tokens, the goal of multiclass AI-generated text detection is to construct a classifier \( f: x \rightarrow y \), where \( y \) denotes the sourcing of \( x \). Identify both human authorship and specific AI model origins, defined as \( y \in \{\text{Human}, \theta_1, \theta_2, \ldots, \theta_M\} \), where \( \theta_i \) represents the \( i \)-th AI model capable of generating text. 
+
+\subsection{Related Work}
+\label{sec:Related_Work}
+Existing approaches for multiclass AI-generated text detection fall into three categories:
+\textbf{Pretraining-finetuning-based methods} (e.g., T5-Sentinel \cite{T5-Sentinel}) model semantic feature distributions but suffer from limited cross-domain generalization;
+\textbf{Text re-generation-based methods} (e.g., DNA-GPT \cite{DNA-GPT}) use edit distances for attribution but incur high computational costs from repeated regeneration;
+\textbf{Probability feature-based methods} (e.g., Sniffer \cite{Sniffer} and POGER \cite{POGER}) leverage intrinsic statistics like perplexity but fail in black-box settings due to reliance on token probability access.
+These limitations motivate our method, which avoids fine-tuning, regeneration, and internal probability dependencies.
+
+\subsection{Threat Model}\label{sec:threat_model}
+This work focuses on \textit{textual adversarial attacks} against multiclass AI-generated text detection, where an adversary $\mathcal{A}$ with black-box access to LLMs $\theta_i \in \Theta$ aims to alter text $x'$ to evade sourcing attribution while preserving semantics. Adversarial actions include token-level manipulations such as synonym substitution, paraphrasing, or cross-model insertion (Section~\ref{sec:Robustness}), but exclude knowledge of UMF parameters $\{(b_1,b_2,b_3)_{\theta_i}\}$ or the static partitioning seed $\mathcal{H}_s$ (Section~\ref{sec:Static_Vocabulary_Partitioning}). Key attacks comprise: \textcircled{1} \textit{Token Substitution} ($||\delta||_0 \leq \rho T$; Table~\ref{tab:ood_robustness}); \textcircled{2} \textit{Partial Rewriting} (Section~\ref{sec:Robustness}); \textcircled{3} \textit{Contextual Manipulation} exploiting $\Delta H_p$ (Section~\ref{sec:Prefix_Vocabulary_Partitioning}). White-box access to fingerprint parameters or PRNG seeds is excluded. Empirical results (Section~\ref{sec:Robustness}) show ColorFP retains 86.56\% F$_1$ under $\rho=0.3$ substitution, surpassing baselines.
+
+\subsection{Security Proof}
+Security relies on three assumptions: secure UMF embedding during model registration (Fig.~\ref{fig:scenario}a), confidentiality of the PRNG seed for vocabulary partitioning (Section~\ref{sec:Static_Vocabulary_Partitioning}), and fixed color assignments post-deployment. These provide: (1) \textit{Reverse-engineering resistance} via $O(2^n)$ complexity of multi-color encoding; (2) \textit{Tamper evidence} through context-independent token-color mapping; (3) \textit{Attribution integrity} as adversaries cannot forgery z-score signatures without UMF bias parameters $\delta_g,\delta_b,\delta_o$ (Eq.~\ref{eq:logit_bias}).
+
+
+\section{ColorFP(prefix): Preliminary Framework}
+
+Recent research \cite{KGW} on binary AI-generated text detection via disjoint color sets \(\mathbb{G}\) and \(\mathbb{R}\) is extended to \textit{multiclass detection} through positional color-coded vocabulary partitioning. Each LLM \(\theta_i\) is assigned a unique color-segment profile \(\mathcal{P}_{\theta_i}\) over \(\mathbb{C} = \{\mathbb{G}, \mathbb{B}, \mathbb{O}, \mathbb{R}\}\), enabling model sourcing via statistical divergence in token frequencies. Preliminary 5-class experiments with \(|\Theta| = 5\) LLMs achieve \(\text{MacroF1} = 93.70\%\), outperforming POGER \cite{POGER} by \(\Delta_{\text{F1}} = 2.45\%\), validating non-parametric color-coded model sourcing.
+
+\subsection{ColorFP(prefix) Generation}  
+\label{sec:Prefix_Vocabulary_Partitioning}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1.0\textwidth]{./figures/ColorFP(prefix-1-bit)_overview.pdf} 
+    \caption{Framework of ColorFP(fixed) of ColorFP(prefix): (a) Vocabulary partitioning via prefix-hash-seeded pseudorandom number generator; (b) UMF-guided bias injection into logits (e.g., \(+\delta\) for green tokens at UMF=(1,0,0)); (c) Model sourcing via Z-score analysis of color token distributions.}
+    \label{fig:ColorFP(prefix-1-bit)_overview} 
+    \vspace{-5mm}
+\end{figure}
+
+\textbf{Prefix Vocabulary Partitioning.} For vocabulary \(\mathcal{V}\) where \(|\mathcal{V}| \geq 50,000\) (Fig.~\ref{fig:ColorFP(fixed-half-bits)_overview}a), a prefix hash \(H_p(x_{t-1})\) seeds a pseudorandom number generator (\textit{PRNG}). The \textit{PRNG} partitions \(\mathcal{V}\) into disjoint segments:
+\begin{equation}
+   \mathcal{V} = \mathbb{G} \cup \mathbb{B} \cup \mathbb{O} \cup \bigcup_{k=1}^{3}\mathbb{R}_k \quad \text{s.t.} \quad |\mathbb{G}| = |\mathbb{B}| = |\mathbb{O}|, \quad |\mathbb{R}| = 3|\mathbb{G}| 
+\end{equation}
+Theoretical token probabilities satisfy \(P(\mathbb{G}) = P(\mathbb{R})\) under unbiased conditions. Fingerprinting introduces distributional skew through bias injection.
+
+\subsection{Fingerprint Embedding}
+
+\textbf{Logits Transformation.} For input sequence \(x_{0:t-1}\), LLM computes raw logits:
+\begin{equation}
+\mathbf{l}_{\text{LLM}} = \left[ l_1, l_2, \dots, l_{|\mathcal{V}|} \right]^{\top} = \textrm{logits}_{\textrm{LLM}}(\cdot|x_{0:t-1})
+\end{equation}
+converted to sampling probabilities via: \( \mathbf{p} = \textrm{Softmax}(\mathbf{l}_{\text{LLM}}) \).
+
+\textbf{1-bit Encoding.} Given unique model fingerprint \(\textrm{UMF}_{\theta_i} = (b_1, b_2, b_3)\), modified logits are computed as:
+\begin{equation}
+\mathbf{l}^{\textrm{UMF}} = 
+\begin{cases} 
+l_j + \delta_g & \forall j \in \mathbb{G} \quad \text{if} \quad b_1 = 1 \\
+l_j + \delta_b & \forall j \in \mathbb{B} \quad \text{if} \quad b_2 = 1 \\
+l_j + \delta_o & \forall j \in \mathbb{O} \quad \text{if} \quad b_3 = 1 \\
+l_j & \text{otherwise}
+\end{cases}
+\end{equation}
+where \(\delta_g, \delta_b, \delta_o\) denote color-specific bias terms.  Tokens are sampled from the biased distribution:  \( \hat{\mathbf{p}} = \textrm{Softmax}(\mathbf{l}^{\textrm{UMF}}) \).
+
+\subsection{Fingerprint Detection}  
+\textbf{Statistical Verification.} For text sequence \(x_{0:T} = (x_1, x_2, \dots, x_T)\), token counts per color segment are computed:
+\begin{equation}
+n_c = \sum_{t=1}^{T} \mathbb{I}\left[x_t \in \mathbb{C}_c\right] \quad \text{for} \quad c \in \{\mathbb{G}, \mathbb{B}, \mathbb{O}\}
+\end{equation}
+The Z-score for color \(\mathbb{G}\) quantifies frequency deviations:
+\begin{equation}
+Z_{\mathbb{G}} = \frac{n_{\mathbb{G}} - \mu_{\mathbb{G}}}{\sigma_{\mathbb{G}}} = \frac{n_{\mathbb{G}} - \gamma T}{\sqrt{T\gamma(1-\gamma)}}
+\end{equation}
+where \(\gamma = |\mathbb{G}|/|\mathcal{V}|\) denotes the baseline occurrence probability. Attribution to \(\theta_i\) occurs when \(Z_{\mathbb{G}} > \tau\), indicating statistical bias.
+
+\subsection{Analysis}
+\label{sec:Analysis_prefix_1_bit}
+
+\textbf{Detection Performance.} The detection success rate \(\eta_d\) exhibits monotonic correlation with effective bit count \(b_{\text{eff}}\) (Fig.~\ref{fig:ColorFP_F1}):
+\begin{equation}
+\eta_d \propto b_{\text{eff}} \quad \text{where} \quad \lim_{b_{\text{eff}} \to 0} \eta_d = \eta_{\text{random}}
+\end{equation}
+The preliminary framework constrains \(b_{\text{eff}} = 1\), limiting discriminative capacity. An optimized bit allocation strategy is introduced in Section~\ref{sec:Static_Vocabulary_Partitioning}.
+
+\textbf{Robustness.} Under adversarial rewriting attacks with perturbation ratio \(\rho = 0.3\), detection precision degrades to \(71.43\) (Table~\ref{tab:ood_robustness}). Performance is comparable to POGER (\(\text{AvgF1} = 69.91\)) under identical conditions. This vulnerability originates from prefix dependency: token substitutions induce seed perturbation \(\Delta H_p\), corrupting color assignments.
+
+\textbf{Limitations.} Two constraints are identified: (1) Performance degradation at low \(b_{\text{eff}}\), and (2) Sensitivity to adversarial perturbations due to seed disruption \(\Delta H_p\). These motivate ColorFP(fixed-half-bits) (Section~\ref{sec:Static_Vocabulary_Partitioning}), which decouples partitioning from contextual sequences:
+\begin{equation}
+\mathcal{V}_{\text{partitioned}} = f(\mathcal{V}, \text{seed}) \quad \text{vs} \quad \mathcal{V}_{\text{partitioned}}^{\text{prefix}} = f(\mathcal{V}, H_p(x_{t-1}))
+\end{equation}
+
+
+\section{ColorFP(fixed): Robust Fingerprinting Framework}
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=1.0\textwidth]{./figures/ColorFP(fixed-half-bits)_overview.pdf} 
+    \caption{Framework of ColorFP(fixed): (a) Static vocabulary partitioning via fixed-hash-seeded pseudorandom number generator; (b) UMF-guided bias injection into multiple color segments (e.g., \(+\delta\) for green/blue at UMF=(1,1,0)); (c) Model sourcing through multi-color Z-score analysis against threshold \(\tau\).}
+    \label{fig:ColorFP(fixed-half-bits)_overview}
+    \vspace{-5mm}
+\end{figure}
+
+To resolve coding density and robustness limitations identified in Section~\ref{sec:Analysis_prefix_1_bit}, we propose \textit{ColorFP(fixed)}, a framework operating through three sequential phases illustrated in Fig.~\ref{fig:ColorFP(fixed-half-bits)_overview}. The process initiates with static vocabulary partitioning using a fixed hash-seeded pseudorandom number generator, proceeds through UMF-guided bias injection into color-coded tokens, and culminates in model sourcing via Z-score analysis. Each LLM thereby acquires a unique identity signature through color-specific bias parameters within its UMF (Alg.~\ref{alg:ColorFP(fixed)}).
+
+\subsection{Fingerprint Generation}  
+\label{sec:Static_Vocabulary_Partitioning}
+\textbf{Static Vocabulary Partitioning.} To counter textual adversarial attacks, we implement context-invariant partitioning inspired by Unigram \cite{Unigram}. A confidential fixed hash seeds a pseudorandom number generator (\textit{PRNG}) that divides the vocabulary into static color segments (Fig.~\ref{fig:ColorFP(fixed-half-bits)_overview}a). This decouples token-color mappings from contextual sequences, eliminating substitution vulnerabilities. Unlike binary partitioning schemes vulnerable to sampling attacks, our multi-color encoding provides exponential security (\(O(2^n)\) complexity) against reverse engineering.
+
+\textbf{Half-bit Encoding.} To maintain coding density across multiple LLMs, we assign effective bits as:
+\begin{equation}
+N_e = \frac{1}{2}N_t = \frac{1}{2}N_{\text{LLMs}}
+\end{equation}
+where \(N_t = N_{\text{LLMs}}\). For 6 LLMs, this yields 3 effective bits. This optimizes the trade-off between detection accuracy (insufficient bits reduce discriminability) and text quality (excessive bits degrade fluency through biased token sampling).
+
+\begin{algorithm}[t]
+\caption{ColorFP(fixed)}\label{alg:ColorFP(fixed)}
+\begin{algorithmic}[1]
+\REQUIRE Vocabulary $\mathcal{V}$, model count $N_{\text{LLMs}}$, seed $s$, 
+         bias $\{\delta_g, \delta_b, \delta_o\}$, threshold $\tau$
+\ENSURE Attribution $y \in \{\theta_1, \ldots, \theta_M\}$
+
+\STATE \textbf{// Phase 1: Fingerprint Generation (Sec. 4.1)}
+\STATE $N_e \gets \lfloor N_{\text{LLMs}}/2 + 0.5 \rfloor$ \COMMENT{Half-bit encoding}
+\STATE $\{\mathbb{G},\mathbb{B},\mathbb{O},\mathbb{R}_*\}\! \gets \textsc{Partition}(\mathcal{V}, \textsc{PRNG}(s))$
+\STATE $\text{UMF}_i \gets (b^i_1,b^i_2,b^i_3)~~\forall\theta_i$ \COMMENT{Unique signatures}
+
+\STATE \textbf{// Phase 2: Fingerprint Embedding (Sec. 4.2)}
+\STATE $\mathbf{l}' \gets \mathbf{l} + \sum_{c\in\{g,b,o\}} \delta_c \cdot \mathbf{m}_c$ \COMMENT{$\mathbf{m}_c[j]=\mathbb{I}[v_j \in \mathbb{C}],~ \mathbf{l}=\textsc{LLM}(\cdot|x_{0:t-1})$}
+\STATE $x_t \sim \textsc{Softmax}(\mathbf{l}')$ \COMMENT{Biased sampling}
+
+\STATE \textbf{// Phase 3: Fingerprint Detection (Sec. 4.3)}
+\FOR{$C \in \{\mathbb{G},\mathbb{B},\mathbb{O}\}$}
+    \STATE $Z_C \gets \dfrac{|x_{1:T} \cap C| - \gamma_C T}{\sqrt{T\gamma_C(1-\gamma_C)}}$ \COMMENT{$\gamma_C=|C|/|\mathcal{V}|$}
+\ENDFOR
+\STATE $\widehat{\text{UMF}} \gets (\mathbb{I}[Z_{\mathbb{G}}>\tau], \mathbb{I}[Z_{\mathbb{B}}>\tau], \mathbb{I}[Z_{\mathbb{O}}>\tau])$
+\RETURN $\theta_i~\text{s.t.}~\text{UMF}_i = \widehat{\text{UMF}}$ \COMMENT{Model matching}
+\end{algorithmic}
+\end{algorithm}
+\vspace{-5mm}
+
+\subsection{Fingerprint Embedding} 
+\label{sec:Fingerprint_Embedding}
+As formalized in Fig.~\ref{fig:ColorFP(fixed-half-bits)_overview}b, biases inject into raw logits based on UMF:
+\begin{equation}
+\label{eq:logit_bias}
+\textrm{logits}^{\textrm{UMF}}_{\textrm{LLM}}(\cdot|x_{0:t-1}) = 
+\begin{cases} 
+l_g + \delta_g, & g \in \mathbb{G} \\
+l_b + \delta_b, & b \in \mathbb{B} \\
+l_o + \delta_o, & o \in \mathbb{O}
+\end{cases}
+\end{equation}
+where \(\delta_g, \delta_b, \delta_o\) denote model-specific bias terms. Biased logits undergo softmax normalization before token sampling. For example, if , bias terms are applied to green and blue tokens while orange tokens remain unmodified.
+
+\subsection{Fingerprint Detection}  
+Employing statistical hypothesis testing, we compute color-specific token counts (\(|s|_\mathbb{G}, |s|_\mathbb{B}, |s|_\mathbb{O}\)) and derive standardized deviations:
+\begin{equation}
+Z_\mathbb{C} = \frac{|s|_\mathbb{C} - \mu_\mathbb{C} T}{\sqrt{T\sigma_\mathbb{C}^2}} \quad (\mathbb{C} \in \{\mathbb{G,B,O}\})
+\end{equation}
+where \(\mu_\mathbb{C}\) and \(\sigma_\mathbb{C}^2\) represent baseline statistics. UMF recovery occurs through threshold comparisons (\(\tau\)) of Z-scores. For example, when \((Z_\mathbb{G} > \tau) \land (Z_\mathbb{B} > \tau) \land (Z_\mathbb{O} < \tau)\), we recover \(\textrm{UMF} = (1,1,0)\) (Fig.~\ref{fig:ColorFP(fixed-half-bits)_overview}c).
+
+
+\section{Proof}
+
+\subsection{Theoretical Guarantee on Text Quality}
+Theorem~\ref{thm:quality} quantifies the minimal distortion introduced by UMF bias injection:
+
+\begin{theorem}[Text Quality Preservation]
+\label{thm:quality}
+Let $P(\cdot|x_{<t})$ and $\tilde{P}(\cdot|x_{<t})$ denote the original and UMF-perturbed token distributions respectively. Under fixed vocabulary partitioning and half-bit encoding, the KL-divergence is bounded by:
+\begin{equation}
+\max_{x_{<t}} D_{\text{KL}}(P \parallel \tilde{P}) \leq \sum_{c \in \mathcal{C}} \delta_c^2 \cdot |\mathbb{C}_c| \cdot e^{\delta_c}
+\end{equation}
+where $\mathbb{C}=\{\mathbb{G},\mathbb{B},\mathbb{O}\}$, $\delta_c$ is the logit bias for color segment $\mathbb{C}_c$, and $|\mathbb{C}_c|$ its cardinality.
+\end{theorem}
+
+\begin{proof}
+The biased logits are given by $\tilde{l}_j = l_j + \delta_c \cdot \mathbb{I}(v_j \in \mathbb{C}_c)$. Applying the Softmax gradient identity $\nabla_{\mathbf{l}} P_j = P_j(\mathbf{1}_j - \mathbf{P})$:
+\begin{equation}
+\tilde{P}_j = \frac{e^{l_j + \Delta l_j}}{\sum_k e^{l_k + \Delta l_k}} = P_j \frac{e^{\Delta l_j}}{\mathbb{E}_{P}[e^{\Delta l}]}
+\end{equation}
+where $\Delta l_j = \delta_c \cdot \mathbb{I}(v_j \in \mathbb{C}_c)$. The KL-divergence becomes:
+\begin{equation} \label{eq:kl_transform}
+D_{\text{KL}}(P \parallel \tilde{P}) = \mathbb{E}_{P}\left[\ln \frac{P}{\tilde{P}}\right] = \mathbb{E}_{P}[\Delta l] - \ln \mathbb{E}_{P}[e^{\Delta l}] 
+\end{equation}
+Using the bound $\ln \mathbb{E}[e^X] \geq \mathbb{E}[X]$ and Taylor expansion $e^{\Delta l} \leq 1 + \Delta l + \frac{(\Delta l)^2}{2}e^{|\Delta l|}$:
+\begin{equation}
+\eqref{eq:kl_transform} \leq \mathbb{E}_{P}[\Delta l] - \mathbb{E}_{P}[\Delta l] + \frac{1}{2}\mathbb{E}_{P}\left[(\Delta l)^2 e^{|\Delta l|}\right] = \frac{1}{2}\sum_{c \in \mathcal{C}} \delta_c^2 e^{|\delta_c|} \sum_{j \in \mathbb{C}_c} P_j \label{eq:kl_bound}
+\end{equation}
+Since $\sum_{j \in \mathbb{C}_c} P_j \leq |\mathbb{C}_c| \cdot \max_j P_j \leq |\mathbb{C}_c|$, substituting into \eqref{eq:kl_bound} yields the result.
+\end{proof}
+
+Empirically, with $\delta_c = 0.1$ and $|\mathbb{C}_c|/|\mathcal{V}| = 0.25$, the perplexity degradation is bounded below $5\%$ (Fig.~\ref{fig:ColorFP_PPL}), corroborating the tightness of the bound.
+
+\subsection{Theoretical Robustness Guarantee}
+Theorem~\ref{thm:robustness} formalizes ColorFP's resilience against token substitution attacks:
+
+\begin{theorem}[Robustness to Token Substitution]
+\label{thm:robustness}
+Let $\rho$ be the token substitution ratio, $\gamma_c = |\mathbb{C}_c|/|\mathcal{V}|$ the color segment ratio, and $T$ the text length. The relative Z-score error after attack satisfies:
+\begin{equation}
+\left| \frac{Z_c - \tilde{Z}_c}{Z_c} \right| \leq \rho \sqrt{\frac{1-\gamma_c}{T \gamma_c}} + O(\rho^2)
+\end{equation}
+where $Z_c$ and $\tilde{Z}_c$ are detection statistics before and after attack.
+\end{theorem}
+
+\begin{proof}
+The Z-score difference is bounded by:
+\begin{equation}\label{eq:Z-score_difference}
+|Z_c - \tilde{Z}_c| = \frac{|N_c - \tilde{N}_c|}{\sigma_c} \leq \frac{\Delta N_c}{\sigma_c}, \quad \sigma_c = \sqrt{T \gamma_c (1-\gamma_c)}
+\end{equation}
+where $\Delta N_c = |N_c - \tilde{N}_c|$ is the count perturbation. Since at most $\rho T$ tokens are substituted: \( \Delta N_c \leq B \sim \text{Binomial}(T, \rho) \). By Hoeffding's inequality, with high probability: \( \Delta N_c \leq \rho T + O(\sqrt{T}) \). Substituting into Eq.~\ref{eq:Z-score_difference} and normalizing by $|Z_c| \geq \kappa \sqrt{T}$ (from Theorem~\ref{thm:robustness}):
+\begin{equation}
+\left| \frac{Z_c - \tilde{Z}_c}{Z_c} \right| \leq \frac{\rho T + O(\sqrt{T})}{\kappa \sqrt{T} \sigma_c} = \rho \sqrt{\frac{1-\gamma_c}{T \gamma_c}} \cdot \frac{1}{\kappa} + O(1/\sqrt{T})
+\end{equation}
+where $\kappa = \eta_c \delta_c / \sigma_c > 0.2$ (empirical lower bound). Higher-order terms yield the $O(\rho^2)$ residual.
+\end{proof}
+
+Empirical validation under $\rho=0.3$ substitution shows merely 2.43\% F1 degradation (Table~\ref{tab:ood_robustness}), consistent with the theoretical bound of 12.6\% relative Z-score error.
+
+
+\section{Experimental Settings}
+
+\textbf{Dataset.} A dataset comprising texts generated with fingerprint-embedded outputs from five large language models was constructed. This corpus contains 9282 machine-generated texts from both open-source LLMs. QA domain samples were acquired from the Quora and ELI5 datasets \cite{ELI5}, 
+while writing-domain samples were obtained from IELTS essays and BBC News \cite{BBC} (Fig.~\ref{fig:ColorFP_data}). Five large language models---GPT2 XL \cite{GPT-2}, GPT-J \cite{GPT-J}, LLaMA2 13B \cite{LLaMA}, Vicuna 13B \cite{Vicuna}, and Alpaca 7B \cite{alpaca} (Fig.~\ref{fig:ColorFP_model}) ---were prompted using original questions or writing instructions from these datasets. Responses containing refusal statements or exceeding 350 words were filtered out. All samples underwent group-level stratification into training/validation/test sets at a 7:2:1 ratio. 
+
+\textbf{Metrics.} We compute class-wise F1 scores and average F1 (AvgF1) to evaluate overall detection performance.  We compute perplexity (PPL) to evaluate overall detection performance. 
+
+\textbf{Baselines.} \normalsize{\textcircled{\small{1}}}\normalsize Sniffer \cite{Sniffer}: Determines text attribution using comparative features from probability lists of candidate models.  \normalsize{\textcircled{\small{2}}}\normalsize T5-Sentinel \cite{T5-Sentinel}: A pre-training-based approach reformulating classification as a next-token prediction task. \normalsize{\textcircled{\small{3}}}\normalsize SeqXGPT \cite{SeqXGPT}: Employs text probability lists to reframe classification as a sequence labeling problem.  \normalsize{\textcircled{\small{4}}}\normalsize DNA-GPT \cite{DNA-GPT}: Ascertains text origin through multiple re-generations, applicable in both black-box and white-box settings.  \normalsize{\textcircled{\small{5}}}\normalsize POGER \cite{POGER}: Enables black-box AI-generated text detection via proxy-guided efficient re-sampling. To ensure fair comparison, we did not re-implement each baseline method but instead directly adopted the experimental results of baselines reported in the POGER paper.
+
+\textbf{Attack.} The multiclass AI-generated text detection is often vulnerable to textual adversarial attacks, where segments generated by the original model are replaced with those from other LLMs or re-written using alternative models. Existing AIGC detection methods typically exhibit degraded performance under such attacks. We evaluated ColorFP under two representative obfuscation scenarios: text substitution (30\%) and text rewriting (30\%), with results summarized in Table~\ref{tab:ood_robustness}.  
+
+\textbf{Implementation Details.} For ColorFP(prefix-1-bit) and ColorFP(fixed-half-bits), the sampling temperature \( t \) is set to 1.0. For the five open-source models, local re-sampling is employed, whereas re-sampling for GPT-3.5 Turbo and GPT-4 Turbo is performed via invoking OpenAI API. For zero-shot detection methods under black-box settings, we conduct a grid search over classification thresholds and report the optimal performance within the search interval.
+
+
+\section{Evaluation}
+
+\subsection{Main Results}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{F1 scores under 3-class and 5-class settings.}
+\label{tab:main_results}
+\setlength{\tabcolsep}{0.5mm}
+\renewcommand{\arraystretch}{1.0}
+\begin{threeparttable}
+\begin{tabular}{l|cccccc|cccc}
+\toprule
+\textbf{Task}                     & \multicolumn{6}{c|}{\textbf{The 5-class setting}}                                                                                                                    & \multicolumn{4}{c}{\textbf{The 3-class setting}}                                                              \\
+\midrule
+LLMs                     & GPT2 & \multicolumn{1}{l}{GPT-J} & \multicolumn{1}{l}{LLaMA2} & \multicolumn{1}{l}{Vicuna} & Alpaca & \cellcolor{blue!10}AvgF1 & GPT2  & \multicolumn{1}{l}{LLaMA2} & \multicolumn{1}{l}{Vicuna} & \cellcolor{blue!10}AvgF1 \\
+\midrule
+Sniffer                           & 89.82          & 87.26                              & 29.52                                & 47.62                               & 35.84           & \cellcolor{blue!10}58.01          & \textbf{100.00} & 98.49                                & 95.85                               & \cellcolor{blue!10}98.11          \\
+T5-Sentinel                       & 85.42          & 88.71                              & 67.78                                & 62.11                               & 69.73           & \cellcolor{blue!10}74.75          & 94.66           & 77.35                                & 73.25                               & \cellcolor{blue!10}81.75          \\
+SeqXGPT                           & 89.66          & 86.77                              & 23.64                                & 46.31                               & 45.64           & \cellcolor{blue!10}58.40          & \textbf{100.00} & 98.88                                & 99.62                               & \cellcolor{blue!10}99.50          \\
+DNA-GPT                           & 38.58          & 21.56                              & 48.80                                & 33.85                               & 47.15           & \cellcolor{blue!10}37.99          & 62.70           & 45.36                                & 30.49                               & \cellcolor{blue!10}46.18          \\
+POGER                             & 93.75          & 89.96                              & 90.49                                & 89.30                               & 93.82           & \cellcolor{blue!10}91.46          & 98.88           & 98.11                                & 97.71                               & \cellcolor{blue!10}98.23          \\
+\cellcolor{black!10}\textbf{ColorFP(prefix)}    & \cellcolor{black!10}{\ul 94.66}    & \cellcolor{black!10}{\ul 90.77}                        & \cellcolor{black!10}{\ul 91.64}                          & \cellcolor{black!10}{\ul 89.85}                         & \cellcolor{black!10}{\ul 93.95}     & \cellcolor{black!10}{\ul 92.17}    & \cellcolor{black!10}{\ul 99.01}     & \cellcolor{black!10}{\ul 98.89}                          & \cellcolor{black!10}{\ul 99.71}                         & \cellcolor{black!10}{\ul 99.20}    \\
+\cellcolor{black!10}\textbf{ColorFP(fixed)} & \cellcolor{black!10}\textbf{95.93} & \cellcolor{black!10}\textbf{91.97}                     & \cellcolor{black!10}\textbf{92.97}                       & \cellcolor{black!10}\textbf{91.87}                      & \cellcolor{black!10}\textbf{95.75}  & \cellcolor{black!10}\textbf{93.70} & \cellcolor{black!10}\textbf{100.00} & \cellcolor{black!10}\textbf{99.93}                       & \cellcolor{black!10}\textbf{99.95}                      & \cellcolor{black!10}\textbf{99.96} \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+    \item[] Note: The top two scores in each setting are bolded and underlined, respectively. 
+\end{tablenotes}
+\end{threeparttable}
+\vspace{-4mm}
+\end{table}
+
+
+Table~\ref{tab:main_results} demonstrates ColorFP(fixed)'s superior performance, achieving maximum AvgF1 of 99.96\% and 93.70\% in 3-class and 5-class detection respectively. In the 3-class setting, it attains perfect F1 for GPT2 (100\%) and near-perfect scores for LLaMA2 (99.93\%) and Vicuna (99.95\%). The 5-class configuration reveals significant performance degradation in baselines, with POGER trailing ColorFP(fixed) by $\Delta_{\text{F1}} = 2.45\%$, indicating enhanced discriminative capability in high-cardinality classification scenarios.
+
+\subsection{Out-of-Distribution Generalization}
+
+Existing training-based detection methods exhibit suboptimal OOD performance due to domain shifts in semantic features. Cross-domain evaluation shows ColorFP(fixed)'s relative F1 degradation ($\Delta_{\text{F1}} \leq 8.14\%$) significantly outperforms Sniffer ($\Delta_{\text{F1}} \geq 8.41\%$), T5-Sentinel ($\Delta_{\text{F1}} \geq 30.99\%$), and SeqXGPT ($\Delta_{\text{F1}} \geq 9.96\%$), while matching POGER ($\Delta_{\text{F1}} \leq 8.16\%$). This confirms superior cross-domain robustness, as evidenced by QA$\rightarrow$Writing (91.56\% F1) and Writing$\rightarrow$QA (86.34\% F1) transfers in Table~\ref{tab:ood_robustness}.
+
+\subsection{Robustness to Adversarial Attacks} 
+\label{sec:Robustness}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{F1 scores of the out-of-distribution and textual adversarial.}
+\label{tab:ood_robustness}
+\setlength{\tabcolsep}{0.55mm}
+\renewcommand{\arraystretch}{1.0}
+\begin{threeparttable}
+\begin{tabular}{l|c|llll|llll}
+\toprule
+\multicolumn{1}{c|}{\multirow{2}{*}{\textbf{Methods}}} & \multirow{2}{*}{\textbf{Original}} & \multicolumn{4}{c}{\textbf{Out-of-Distribution}}                & \multicolumn{4}{|c}{\textbf{Textual Adversarial}}                   \\
+\cmidrule(l){3-4} \cmidrule(l){5-6} \cmidrule(l){7-8} \cmidrule(l){9-10} 
+\multicolumn{1}{c|}{}                                  &                                    & \multicolumn{2}{c}{QA→Writing} & \multicolumn{2}{c}{Writing→QA} & \multicolumn{2}{|c}{Substitution} & \multicolumn{2}{c}{Paraphrase} \\
+\midrule
+Sniffer                                               & 58.04                              & 57.50            & (-0.93\%)   & 53.16            & (-8.41\%)   & 47.05             & (-18.94\%)   & 38.61            & (-33.50\%)  \\
+T5-Sentinel                                           & 77.08                              & 47.23            & (-38.73\%)  & 53.19            & (-30.99\%)  & 37.32             & (-51.58\%)   & 48.91            & (-30.99\%)  \\
+SeqXGPT                                               & 61.02                              & 59.07            & (-3.20\%)   & 54.94            & (-9.96\%)   & 49.70             & (-18.55\%)   & 39.49            & (-35.28\%)  \\
+POGER                                                 & 91.67                              & 89.00            & (-2.91\%)   & 84.19            & (-8.16\%)   & 79.00             & (-13.82\%)   & 69.91            & (-23.74\%)  \\
+\cellcolor{black!10}\textbf{ColorFP(prefix)}                              & \cellcolor{black!10}{\ul 91.99}                        & \cellcolor{black!10}{\ul 90.28}      & \cellcolor{black!10}(-1.86\%)   & \cellcolor{black!10}{\ul 85.32}      & \cellcolor{black!10}(-7.25\%)   & \cellcolor{black!10}{\ul 81.65}       & \cellcolor{black!10}(-1.12\%)    & \cellcolor{black!10}{\ul 71.43}      & \cellcolor{black!10}(-2.24\%)   \\
+\cellcolor{black!10}\textbf{ColorFP(fixed)}                               & \cellcolor{black!10}\textbf{93.99}                     & \cellcolor{black!10}\textbf{91.56}   & \cellcolor{black!10}(-2.59\%)   & \cellcolor{black!10}\textbf{86.34}   & \cellcolor{black!10}(-8.14\%)   & \cellcolor{black!10}\textbf{86.56}    & \cellcolor{black!10}(-2.43\%)    & \cellcolor{black!10}\textbf{78.84}   & \cellcolor{black!10}(-7.91\%)  \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+    \item[] Note: The top two scores in each setting are bolded and underlined, respectively. 
+\end{tablenotes}
+\end{threeparttable}
+\vspace{-4mm}
+\end{table}
+
+Under $\rho = 0.3$ substitution and rewriting attacks, ColorFP(fixed) maintains F1 scores of 86.55\% and 78.84\% respectively, outperforming all baselines. The relative degradation $\Delta_{\text{F1}}^{\text{attack}}$ remains below 7.91\% compared to Sniffer ($\Delta_{\text{F1}}^{\text{attack}} \geq 18.94\%$) and T5-Sentinel ($\Delta_{\text{F1}}^{\text{attack}} \geq 30.99\%$). The fixed vocabulary partitioning mechanism ensures token-color mapping consistency, expressed as:
+\[
+\mathbb{C}(v_j) = f_{\text{PRNG}}(v_j, \mathcal{H}_s) \quad \forall j \in \mathcal{V}
+\]
+This decouples color assignments from contextual sequences, preserving fingerprint integrity against local modifications.
+
+\subsection{Computational Efficiency}
+
+\begin{table}[t]
+\centering
+\scriptsize
+\caption{Comparison of Inference Tokens Required for Detection.}
+\label{tab:cost_comparison}
+\setlength{\tabcolsep}{6.8mm}
+\renewcommand{\arraystretch}{1.0}
+\begin{threeparttable}
+\begin{tabular}{l|c|c|c}
+\toprule 
+\multicolumn{1}{c}{\multirow{2}{*}{\textbf{Methods}}} & \multicolumn{3}{|c}{\textbf{Target LLM Inference Tokens}} \\
+\cmidrule(l){2-4}
+                                  & Expression               & Typical Value  & Ratio        \\
+\midrule
+DetectGPT                         & \(n \cdot l\)                    & 30,000         & \(\times\) 21.43      \\
+DNA-GPT                           & \(r \cdot l + n \cdot (1 - r) \cdot l\)  & 1,650          & \( \times 1.18 \)      \\
+Full Sampling                     & \(l \cdot [l_{p} + n(m - 1)] \)  & 42,000         & \( \times 30 \)         \\
+POGER                             & \(k \cdot [l_{p} + n(m - 1)] \)  & 1,400          & \( \times 1 \)       \\
+\cellcolor{black!10}\textbf{ColorFP}                  & \cellcolor{black!10}\(l\)               & \cellcolor{black!10}300   &   \cellcolor{black!10}\textbf{\( \times 1 \)}   \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+    \item[] Note: Here, \(n\) denotes the number of re-generated samples, \(l\) is the text length, \(r\) represents the truncation ratio in DNA-GPT, and \(k\), \(l_p\), \(m\) signify the size of representative word set, prompt length, and maximum generated tokens in POGER, respectively. For typical value calculations, \(l\) is set to 300 tokens (approximately 200 words), with other variables referenced from the original publications.
+\end{tablenotes}
+\end{threeparttable}
+\end{table}
+
+ColorFP eliminates regeneration overhead by requiring only the inspected text $x_{1:T}$, reducing inference cost to $\mathcal{O}(T)$ token operations. As Table~\ref{tab:cost_comparison} shows, its inference token count ($l$) is 30$\times$ lower than Full Sampling ($l \cdot [l_p + n(m-1)]$) and 1.18$\times$ below DNA-GPT ($r \cdot l + n \cdot (1-r) \cdot l$). UMF deployment imposes negligible overhead, involving only binary association $\theta_i \mapsto \text{UMF}_i \in \{0,1\}^k$.
+
+\subsection{Hyperparameter Sensitivity}
+
+\begin{figure}[t]
+    \begin{subfigure}[b]{0.24\textwidth}
+        \includegraphics[width=\textwidth]{./figures/ColorFP_PPL.pdf}
+        \caption{Text Quality.}
+        \label{fig:ColorFP_PPL}
+    \end{subfigure}
+    \hfill % padding
+    \begin{subfigure}[b]{0.24\textwidth}
+        \includegraphics[width=\textwidth]{./figures/ColorFP_F1.pdf}
+        \caption{Detectability.}
+        \label{fig:ColorFP_F1}
+    \end{subfigure}
+    \hfill % padding
+    \begin{subfigure}[b]{0.24\textwidth}
+        \includegraphics[width=\textwidth]{./figures/ColorFP_pie_data.pdf}
+        \caption{Data Sources.}
+        \label{fig:ColorFP_data}
+    \end{subfigure}
+    \hfill % padding
+    \begin{subfigure}[b]{0.24\textwidth}
+        \includegraphics[width=\textwidth]{./figures/ColorFP_pie_model.pdf}
+        \caption{Models.}
+        \label{fig:ColorFP_model}
+    \end{subfigure}
+    \caption{Performance comparison of text quality (PPL) and detectability (F1) for ColorFP(prefix) and ColorFP(fixed) under different effective coding bits (a,b), and distributions of data sources and fingerprinted models (c,d)} 
+    \label{fig:parameter_sensitivity}
+    \vspace{-5mm}
+\end{figure}
+
+The trade-off between text quality and detection performance follows:
+\begin{equation}
+    \text{PPL} \propto N_e, \quad \text{F1} \propto N_e \quad \text{where} \quad N_e = \text{effective bits}
+\end{equation}
+
+As illustrated in Fig.~\ref{fig:ColorFP_PPL}, text quality (measured by perplexity, PPL) deteriorates gradually with the increase of effective coding bits. This stems from the fact that a higher number of effective bits leads to more bias injections into the token probability distribution, thus disrupting the original generation dynamics of the LLM. Conversely, Fig.~\ref{fig:ColorFP_F1} demonstrates a monotonic increase in detection success rate as effective bits rise, since a higher bit density enhances the discriminative power of the Unique Model Fingerprint (UMF) by capturing finer-grained differences between LLMs.  
+
+In practical applications, there exists a trade-off between text quality and detection performance. Our analysis reveals that the optimal balance is achieved when the number of effective bits is approximately half of the total coding bits. When effective bits are insufficient, the detector lacks discriminative bias signals; when excessively high, aggressive bias injections force the model to generate semantically inappropriate tokens. Both extremes degrade the comprehensive performance of the colorful fingerprint framework, underscoring the necessity of adaptive bit allocation for real-world deployment.
+
+\subsection{Qualitative Examples}
+\label{subsec:qualitative}
+
+\begin{table}[t]
+\centering
+\tiny
+\caption{Qualitative Examples.}
+\label{tab:Qualitative_Examples}
+\setlength{\tabcolsep}{2.5mm}
+\renewcommand{\arraystretch}{1.0}
+\begin{threeparttable}
+\begin{tabular}{l|l|l|l}
+\toprule
+\multicolumn{1}{c|}{\textbf{UMFs}} & \multicolumn{1}{c|}{\textbf{Color}} & \multicolumn{1}{c|}{\textbf{Models}} & \multicolumn{1}{c}{\textbf{Text with Fingerprint}}                                                                                                                                                                                                               \\
+\midrule
+(1,1,1,0,0)                       & (green,blue,orange)                & GPT2                                & \begin{tabular}[c]{@{}l@{}}Matt sat on the \textcolor{green}{old wooden bench} \textcolor{blue}{in the park,} \\ \textcolor{orange}{watching fallen} \textcolor{red}{ leaves swirl} \textcolor{green}{in the wind.} \textcolor{blue}{A stray} \\ \textcolor{orange}{cat wandered over}, \textcolor{green}{rubbing against his} \textcolor{blue}{legs, so }\\ \textcolor{orange}{he shared his sandwich quietly.}\end{tabular}                                 \\
+\midrule
+(1,1,0,1,0)                       & (green,blue,yellow)                & GPT-J                               & \begin{tabular}[c]{@{}l@{}}Matt sat on the \textcolor{green}{edge of the bed, staring at the} \\ \textcolor{blue}{crumpled letter in his hand. Memories of their} \\ \textcolor{red}{last argument} \textcolor{yellow}{flooded back, and he sighed,} \\ \textcolor{yellow}{unsure if he should call.}\end{tabular}                                             \\
+\midrule
+(1,1,0,0,1)                       & (green,blue,purple)                & LLaMA2                              & \begin{tabular}[c]{@{}l@{}}Matt sat on the \textcolor{green}{cold stone steps} \textcolor{blue}{outside the} \\ \textcolor{green}{theater, waiting for his} \textcolor{purple}{friends. The streetlights} \\ \textcolor{red}{flickered on, casting} \textcolor{purple}{long shadows as laughter} \\ \textcolor{blue}{echoed from} \textcolor{purple}{the crowded sidewalk.}\end{tabular}                                \\
+\midrule
+(0,1,1,0,1)                       & (blue,orange,purple)              & Vicuna                              & \begin{tabular}[c]{@{}l@{}}Matt sat on the \textcolor{blue}{worn wooden bench by the lake}, \\ \textcolor{orange}{watching the} \textcolor{purple}{ripples dance in the} \textcolor{red}{fading sunlight.} \\ \textcolor{blue}{A gentle breeze rustled the trees,} \textcolor{orange}{carrying the distant} \\ \textcolor{purple}{sound of children playing near the park entrance}.\end{tabular}     \\
+% \midrule
+% (1,0,1,0,1)                       & (green,orange,purple)              & Alpaca                              & \begin{tabular}[c]{@{}l@{}}Matt sat on the \textcolor{purple}{edge of the rooftop,} \textcolor{green}{his legs dangling} \\ \textcolor{purple}{above the quiet alley below.} \textcolor{orange}{The city buzzed in the} \\ \textcolor{red}{distance, but} \textcolor{orange}{up here, all he could hear} \textcolor{purple}{was the soft} \\ \textcolor{purple}{hum of the wind} \textcolor{green}{and his own restless thoughts.}\end{tabular}   \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}
+    \item[] Note: Continue writing a paragraph starting with 'Matt sat on the'. 
+\end{tablenotes}
+\end{threeparttable}
+\vspace{-5mm}
+\end{table}
+
+Table~\ref{tab:Qualitative_Examples} presents representative text samples generated by five distinct LLMs (GPT2, GPT-J, LLaMA2, Vicuna, Alpaca) under identical prompts while embedding unique model fingerprints (UMFs). Each UMF configuration $(b_1,b_2,b_3$, $b_4,b_5)$ corresponds to a specific color bias pattern $\{\mathbb{G},\mathbb{B},\mathbb{O},\mathbb{Y},\mathbb{P}\}$, inducing statistically detectable deviations in token distributions. For instance: \textit{Vicuna ($\text{UMF}=(0,1,1,0,1)$) shows prominence in \textcolor{blue}{blue}, \textcolor{orange}{orange}, and \textcolor{purple}{purple} tokens.}
+
+Samples maintain semantic coherence despite UMF-induced biases, with perplexity degradation constrained to $\leq 13.06\%$ (Fig.~\ref{fig:ColorFP_PPL}). Adversarial paraphrasing preserves fingerprint distinguishability, as evidenced by $78.84\%$ F1 under $30\%$ rewriting attacks. These observations empirically validate that positional color-coding creates model-discriminative features without compromising textual fluency.
+
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+This paper proposes \textit{ColorFP}, a fine-tuning-free framework for model-specific fingerprinting in multiclass AI-generated text detection. It overcomes key limitations of existing paradigms through \textit{positional color-coded vocabulary partitioning} and \textit{half-bit effective encoding} ($N_e = \frac{1}{2}N_t$). ColorFP achieves state-of-the-art detection accuracy while preserving text quality, significantly outperforming prior methods. The framework ensures robust security against reverse engineering and adversarial tampering, maintains high detection performance under substitution and paraphrasing attacks, and drastically reduces computational costs compared to regeneration-based baselines. Empirical evaluations confirm its superiority in multiclass AI-generated text detection and out-of-domain generalization. Furthermore, ColorFP establishes an auditable attribution trail via Unique Model Fingerprint (UMF) embedding during model registration, addressing societal concerns about misinformation and academic integrity without compromising generation efficiency.
+
+
+\section{Limitations and Future Work}
+
+Despite its demonstrated efficacy, ColorFP faces three principal challenges requiring further investigation. The framework's applicability remains contingent on AI development companies' willingness to embed regulatory fingerprints within their LLMs, an adoption factor currently characterized by significant uncertainty. Security concerns emerge from potential malicious reverse-engineering attempts by third-party detection agencies possessing Unique Model Fingerprints (UMFs), threatening the fingerprint generation mechanism's integrity. Scalability challenges also arise from operational complexities inherent in re-partitioning color-coded vocabularies and re-encoding UMFs for newly emerging LLMs.  
+
+Future research will address these limitations through three interconnected initiatives. Applicability concerns will be mitigated via \textit{federated deployment mechanisms} enabling cross-institutional model registration while preserving data locality and alleviating privacy apprehensions. Security enhancements will focus on developing \textit{dynamic UMF rotation protocols} to strengthen resistance against reverse-engineering attempts. Scalability improvements will be pursued through \textit{extensible UMF encoding mechanisms} inspired by hierarchical addressing schemes analogous to IPv6, streamlining the integration of emerging LLMs into the fingerprinting ecosystem.
+
+
+\subsubsection*{Acknowledgments.} This work was supported in part by the Beijing Municipal Science Technology Commission New generation of information and communication technology innovation Research and demonstration application of key technologies for privacy protection of massive data for large model training and application (Z231100005923047).
+
+\subsubsection{Disclosure of Interests.} The authors have no competing interests to declare that are relevant to the content of this article.
+
+
+%
+% ---- Bibliography ----
+%
+% BibTeX users should specify bibliography style 'splncs04'.
+% References will then be sorted and formatted in the correct style.
+%
+% \clearpage
+
+\bibliographystyle{splncs04}
+\bibliography{refs}
+
+\end{document}

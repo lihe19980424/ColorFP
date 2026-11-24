@@ -1,0 +1,6 @@
+{
+  "renderer_sha256": "470df460cecdad972c3e23fc3cd7ae9cbc49fefab8b52704681cfb4384a0997e",
+  "generation_manifest_sha256": "85d66956ed9d5169908ec0d47d912a2995f7fa1d513e5a615dd94928fb1afd3c",
+  "table_sha256": "68b5b78c4fb57b0baf3900ee4c8baca98934171842726282c9a755a3a7638795",
+  "note": "Formatting-only export; raw generation records and their code identity remain preserved."
+}

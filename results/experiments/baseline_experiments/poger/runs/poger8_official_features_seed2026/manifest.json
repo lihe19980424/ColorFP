@@ -1,0 +1,179 @@
+{
+  "config": {
+    "version": "poger-official-features-v1",
+    "dataset_dir": "/home/lihe/dataset/POGER/data/multiclass",
+    "ood_dir": "/home/lihe/dataset/POGER/data/OOD",
+    "feature_dir": "/home/lihe/dataset/POGER/features",
+    "roberta_path": "/home/lihe/models/roberta-base",
+    "labels": [
+      "human",
+      "gpt2-xl",
+      "gpt-j-6b",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5",
+      "alpaca-7b",
+      "gpt-3.5-turbo",
+      "gpt-4-1106-preview"
+    ],
+    "nfeat": 7,
+    "k": 10,
+    "max_length": 512,
+    "semantic_batch_size": 16,
+    "semantic_mode": "frozen_eval_cached",
+    "seed": 2026,
+    "epochs": 20,
+    "batch_size": 64,
+    "learning_rate": 0.0001,
+    "optimizer": "Adam",
+    "weight_decay": 0.0,
+    "dropout": 0.2,
+    "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+    "gpu_memory_limit_gib": 6,
+    "scenarios": [
+      "in_distribution",
+      "QA2W",
+      "W2QA"
+    ]
+  },
+  "code_sha256": {
+    "/home/lihe/MarkLLM/baseline_experiments/poger/model.py": "f0094759d150469f6cf1e87aa90b0dfac70b86e529e14c706cb12d2b2b423534",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/data.py": "d8cb4c44e1ed16d5334954f1e0399d56372d3402633a77718a0f4df419ff376f",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/test_poger.py": "a3c2f877b1e70ae57abfa0977c44ec8dfff3e9d090c33d27c37d6e882135ffb3",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/selection.py": "9e92387a494fc823705467fd1fdc04cdd25c72fd988aa3d38797b449ffffe5c1",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/layers.py": "9a1cbda2cc60d0c932e3772a90c118382ec5243d92626082b233611e0bce6c16",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/run.py": "0678d1b2d720d1a82085592869e8825709e5dca1c517f47fbf10155d223842ed",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/download_features.py": "8948b9ae40df62ef00619512eda5270f422f98d3f14998aeef1ea323e8b60ae8",
+    "/home/lihe/MarkLLM/baseline_experiments/poger/__init__.py": "8249b7f1db6383be83ca83edc3612dc88c69e192807687491b7ff8b6fe25ea8a",
+    "/home/lihe/MarkLLM/colorfp_experiments/data.py": "82a97d0d9067bd12dfb792823df445377814ab6aab690fe616168f22a92992a7"
+  },
+  "data_sha256": {
+    "/home/lihe/dataset/POGER/data/multiclass/train.jsonl": "8072cf7439bb4464857839eedac6b1edab70a45c5c410b938ebf73b52a6f04f0",
+    "/home/lihe/dataset/POGER/data/multiclass/test.jsonl": "e7230f491443aa25eb1a80a4a1895123bdefa5f38291b347c58c33f0c4a8142f",
+    "/home/lihe/dataset/POGER/features/train_poger_feature.jsonl": "a0bf084734b3bbcc12c3e20fa579a7c1370c170f91c80c8e3dca10bd05c898e6",
+    "/home/lihe/dataset/POGER/features/test_poger_feature.jsonl": "ed81a137ceb53e9e0f0ce0d1d5fb2e9e1c297460228ad4b3d897bec54fd0505c",
+    "/home/lihe/dataset/POGER/data/OOD/QA2W/train.jsonl": "9e4d65278edde5eaa942a3a37840b03b066e7a4e1e11091a45f33c0d5c70eed6",
+    "/home/lihe/dataset/POGER/data/OOD/QA2W/test.jsonl": "bf727a8f9841a076bd3e4259972fc09f7ed03a7471a25ec03a6298fdf842cac5",
+    "/home/lihe/dataset/POGER/data/OOD/W2QA/train.jsonl": "8941ac4394e0a58490a1be6a32376f50acbedccb5a0468feea621918d3993682",
+    "/home/lihe/dataset/POGER/data/OOD/W2QA/test.jsonl": "bba53cdf9e1b917820b732056e6a32a57b04c04b885ca1c7a7db5081fc9e4126"
+  },
+  "roberta_sha256": {
+    "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+    "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce"
+  },
+  "upstream": {
+    "repository": "https://github.com/ICTMCG/POGER",
+    "commit": "1ce3eebf5ef254c38680fd06cb9e38a3fc6503a6",
+    "files": [
+      {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "POGER/dataloader.py",
+        "sha256": "5ba04682ba5e89e9d21cd0e0757dfcecf981cbc53527bdb52e5e0e936164a243"
+      },
+      {
+        "path": "POGER/main.py",
+        "sha256": "92e82b6afc233514171334b9419690646e9d53aa5a4b686f4d43c841487a0257"
+      },
+      {
+        "path": "POGER/model/poger.py",
+        "sha256": "9127aed9b3d77f5f3940f8d264791c17d3ca04872008f2462d983499e27b3b17"
+      },
+      {
+        "path": "POGER/model/poger_mix.py",
+        "sha256": "73cef72c806b5ab4c937448f84849cbe243887085ef5ad1b67b400f44a9c45db"
+      },
+      {
+        "path": "POGER/model/poger_mix_wo_context.py",
+        "sha256": "75ac6d282f4ac1adba5f6c97bb832c505017a59f6ba6472bb98fcba3dc2585bd"
+      },
+      {
+        "path": "POGER/model/poger_wo_context.py",
+        "sha256": "c6e1a83f7187adb8008324b19f3009a9d64cf0ca0ff901730051b5fd042c22de"
+      },
+      {
+        "path": "POGER/utils/functions.py",
+        "sha256": "8486f92c8b09080d25cc43c5280bb4fb820892bfe5258f72bc8dff2ec5e23133"
+      },
+      {
+        "path": "POGER/utils/trainer.py",
+        "sha256": "ef079dea15098fd8e79e7ba694db6a721c321c8db1d5631bc6655c87c66114ee"
+      },
+      {
+        "path": "POGER/utils/utils.py",
+        "sha256": "52e5579bb25d794daa932401c17124a5b40aeeb135c2becc9c6f0d1021b11474"
+      },
+      {
+        "path": "README.md",
+        "sha256": "71dc5d00b816f30bbf06c383d480c7eaa7c199e5564f65ed900c9553f100ae2e"
+      },
+      {
+        "path": "get_feature/get_poger_feature.py",
+        "sha256": "4904e7cb168b0cb9c7610a740d991c377ae86df23b77ba7589631202c829063a"
+      },
+      {
+        "path": "get_feature/get_poger_mix_feature.py",
+        "sha256": "f04662592f1878a34f8efd31b59f6ea812b01beb08cc3bedf9482b7d698f393d"
+      },
+      {
+        "path": "get_feature/get_true_prob/backend_api.py",
+        "sha256": "819e959671327a6f8d8c9b9f3f92dfe19e1b590f9ce9e74504f5d7854a72f5f4"
+      },
+      {
+        "path": "get_feature/get_true_prob/backend_model.py",
+        "sha256": "84a33cdf2765515103b41b7e54270a9feea33d02918575dd902abcf46ab5d510"
+      },
+      {
+        "path": "get_feature/get_true_prob/backend_utils.py",
+        "sha256": "f470f42761ce863e6b3f3fbbc2122069c5be52bec5728cf69c8ce3e6e2527f8f"
+      },
+      {
+        "path": "get_feature/get_true_prob/get_true_prob.py",
+        "sha256": "4ac0230801abd3d9a3ef9d808bee276c6b382f814ed821c3aef672ed3734ebcd"
+      },
+      {
+        "path": "requirements.txt",
+        "sha256": "5b1f02684a00983d863fe3a9de58b61d55140079b70e8d3b687ea39acf077de0"
+      }
+    ]
+  },
+  "feature_sources": {
+    "repository": "https://github.com/ICTMCG/POGER",
+    "official_folder": "https://drive.google.com/drive/folders/1Cjejo-FgS2OOVzfho4Z26FsQUJK0leVE",
+    "downloaded_utc": "2026-11-17T09:54:15.812163+00:00",
+    "files": [
+      {
+        "name": "train_poger_feature.jsonl",
+        "id": "1-nk1HPfZKVdirjQrOASKDXpFkfDToDaz",
+        "rows": 7432,
+        "bytes": 18710866,
+        "sha256": "a0bf084734b3bbcc12c3e20fa579a7c1370c170f91c80c8e3dca10bd05c898e6",
+        "url": "https://drive.google.com/file/d/1-nk1HPfZKVdirjQrOASKDXpFkfDToDaz/view"
+      },
+      {
+        "name": "test_poger_feature.jsonl",
+        "id": "1PIRGV7voYHY1HHju-8DBtH7o_qhgvzQc",
+        "rows": 1056,
+        "bytes": 2623421,
+        "sha256": "ed81a137ceb53e9e0f0ce0d1d5fb2e9e1c297460228ad4b3d897bec54fd0505c",
+        "url": "https://drive.google.com/file/d/1PIRGV7voYHY1HHju-8DBtH7o_qhgvzQc/view"
+      }
+    ]
+  },
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "device": "NVIDIA A800 80GB PCIe",
+  "cuda_visible_devices": "GPU-c5904304-1671-06b3-bec2-f0927866aa68",
+  "exact_paper_reproduction": false,
+  "differences": [
+    "Author-provided precomputed features; historical resampling settings not fully verifiable.",
+    "Frozen RoBERTa eval-mode semantic cache; public trainer leaves encoder dropout enabled.",
+    "Predeclared final-epoch checkpoint; no test monitoring or checkpoint tuning.",
+    "Seed 2026 rather than public default 2024; public architectural attention ordering retained."
+  ],
+  "run_id": "7556e6389df543bce07d0d519109f8075aa6a2051e190605c7e19c8a0875f333"
+}

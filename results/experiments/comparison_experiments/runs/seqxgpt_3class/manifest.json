@@ -1,0 +1,202 @@
+{
+  "config": {
+    "version": "seqxgpt-poger-v1",
+    "cache_run": "/home/lihe/MarkLLM/comparison_experiments/runs/sniffer_3class",
+    "labels": [
+      "gpt2-xl",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5"
+    ],
+    "seed": 2026,
+    "epochs": 20,
+    "batch_size": 32,
+    "max_length": 1024,
+    "learning_rate": 5e-05,
+    "weight_decay": 0.1,
+    "warmup_ratio": 0.1,
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "scenarios": [
+      "in_distribution",
+      "QA2W",
+      "W2QA"
+    ],
+    "selection": "validation document macro-F1; tie lower validation sequence loss; then earlier epoch",
+    "model": "shared CNN + 2-layer Transformer + BMES constraints",
+    "proxy_count": 2,
+    "embedding_size": 128,
+    "attention_heads": 16,
+    "feedforward": 512,
+    "dropout": 0.1,
+    "feature_normalization": "none",
+    "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+  },
+  "cache_run_id": "f24866ce4b5c5bbe6f16f71fb5a04df8034344e91b58cad0104ede90d1ef3e7c",
+  "parent_manifest_sha256": "74e4b0b35b0d468a51523c16d549b5e2c058d6d1c726f8e80e853c4e0be4167f",
+  "code_sha256": {
+    "/home/lihe/MarkLLM/baseline_experiments/seqxgpt/run.py": "2edc92cd559ad44bd15cae7de658b6019215e6382144e84080e8b7a50da243b7",
+    "/home/lihe/MarkLLM/baseline_experiments/seqxgpt/model.py": "781c36de263e397a778b0a750a4c26e9a7f839d1461ff0b84073a478583bdf5b",
+    "/home/lihe/MarkLLM/baseline_experiments/sniffer/run.py": "8bb65f4c9b7d929ad23ced61408eb1c7fb1b161c48cc84759f5a2e9d0f44ebc5",
+    "/home/lihe/MarkLLM/baseline_experiments/sniffer/features.py": "4e63eff715ba9c7aa34f86957aaf0561d2f826946f9460416065bdc9a9c55ac2"
+  },
+  "upstream": {
+    "repository": "https://github.com/Jihuai-wpy/SeqXGPT",
+    "commit": "da2f264160c12a95c9573c4820fefaa75a68a0f9",
+    "files": [
+      {
+        "path": "README.md",
+        "sha256": "090e5573a3441ac7d81b5fa9b4ec3136126356fdf2f661a573ae8311329e919a"
+      },
+      {
+        "path": "LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      {
+        "path": "SeqXGPT/README.md",
+        "sha256": "adafe7dad40dbe60b570247791a08507f9b5a6e560367354f44812ea13d3384a"
+      },
+      {
+        "path": "SeqXGPT/backend_utils.py",
+        "sha256": "6c841cf183e446e4462b377e14aeefadb3c99b1fe1f6bd2f5238c80b7550dcd4"
+      },
+      {
+        "path": "SeqXGPT/dataset/gen_features.py",
+        "sha256": "21f824e7860da45b3cc998c7d9c1a018343a1228cd1d061d6049a2994358b074"
+      },
+      {
+        "path": "SeqXGPT/SeqXGPT/dataloader.py",
+        "sha256": "6232c1069ff4869dcb1a89d26f1f02244d50a969d6950618eb91e4396dcfcd0b"
+      },
+      {
+        "path": "SeqXGPT/SeqXGPT/model.py",
+        "sha256": "e5c971e4c1df1ffbee9712ce0952c59052b14d1b1f4d07e7afecdf3aa94182fe"
+      },
+      {
+        "path": "SeqXGPT/SeqXGPT/train.py",
+        "sha256": "9ee5ab37e104d57eb28efeba1e2cfcb76f8eef8e39b6b84a257686e4c74d82d5"
+      }
+    ]
+  },
+  "proxy_manifests": {
+    "gpt-neo-2.7B": {
+      "run_id": "c9c6c2c2178183f7eba5a58aaff9cdf82be737886ecea1d0da7f8aa99eb315c5",
+      "model": "gpt-neo-2.7B",
+      "revision": "e24fa291132763e59f4a5422741b424fb5d59056",
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 5008,
+          "sha256": "e7c68493368dd5b9773790f7c84a210b499bc6b06c1ecb0216d59d0a00973017"
+        },
+        {
+          "file": "config.json",
+          "bytes": 1455,
+          "sha256": "dfdbaa26ba0351210a2f3b72a1d475ebc989a29c43aa5792aec1466ed1e8ee68"
+        },
+        {
+          "file": "merges.txt",
+          "bytes": 456356,
+          "sha256": "fe36cab26d4f4421ed725e10a2e9ddb7f799449c603a96e7f29b5a3c82a95862"
+        },
+        {
+          "file": "model.safetensors",
+          "bytes": 10672390984,
+          "sha256": "ac75c6bf3e242ed5df22c1d9eb4a5fa563d201c0beab16711bd3fbb7448b1699"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 90,
+          "sha256": "c0b3c279b6ecdb71996a86ffb4d4ab94dfdb5df95f00bac9515688faef2ff5dd"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 200,
+          "sha256": "99ad558db2a2e29ab36a12df517e856472029dcdd1bd82f270181a9da034eee0"
+        },
+        {
+          "file": "vocab.json",
+          "bytes": 798156,
+          "sha256": "3ba3c3109ff33976c4bd966589c11ee14fcaa1f4c9e5e154c2ed7f99d80709e7"
+        }
+      ],
+      "torch": "2.5.1+cu124",
+      "dtype": "float16",
+      "batch_size": 4,
+      "device": "NVIDIA A800 80GB PCIe",
+      "identity_sha256": "8e80d0bb669e4f8711e970fd04a2bc525d48f602aaa9eed983f18f9b33aebc4d"
+    },
+    "llama-7b": {
+      "run_id": "c9c6c2c2178183f7eba5a58aaff9cdf82be737886ecea1d0da7f8aa99eb315c5",
+      "model": "llama-7b",
+      "revision": "4782ad278652c7c71b72204d462d6d01eaaf7549",
+      "files": [
+        {
+          "file": "LICENSE",
+          "bytes": 10646,
+          "sha256": "6f594456595102b198e36459579adc295aed27b0edb7662d2af065ec43ca6158"
+        },
+        {
+          "file": "README.md",
+          "bytes": 472,
+          "sha256": "8bc8f1326ac5624a6ba9e5768c0708c3aaddd91bddaeeb2169919354e51e3e0e"
+        },
+        {
+          "file": "config.json",
+          "bytes": 594,
+          "sha256": "e4c3dea29aefc16c0e63825f9ae097dbf5cb5d7c320843a84257e11be3b452c8"
+        },
+        {
+          "file": "generation_config.json",
+          "bytes": 137,
+          "sha256": "fd7ff399e5568cc21a0a8414f43df88ef7c424995b9b97a90563165d2cf79efd"
+        },
+        {
+          "file": "model-00001-of-00002.safetensors",
+          "bytes": 9976579217,
+          "sha256": "d43476fdd2fca0c44d55ee930039dd5dafb6331764dc0b5e5f89c60b551fcc12"
+        },
+        {
+          "file": "model-00002-of-00002.safetensors",
+          "bytes": 3500297444,
+          "sha256": "94712c4b457815e0f8aaa4f78170aebba2b9ee3339ff2b40fceb983338fbafee"
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "bytes": 26788,
+          "sha256": "217d527037a95cd5cd30384afb425987824373b94cc7206beb48ec0c9499c98f"
+        },
+        {
+          "file": "special_tokens_map.json",
+          "bytes": 411,
+          "sha256": "ff3b4a612c4e447acb02d40071bddd989fe0da87eb5b7fe0dbadfc4f74de7531"
+        },
+        {
+          "file": "tokenizer.json",
+          "bytes": 1842665,
+          "sha256": "f9ffc4aede0845ab65324ce5dccb823dca2427f9a0710981e5bc2398d73d8162"
+        },
+        {
+          "file": "tokenizer.model",
+          "bytes": 499723,
+          "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+        },
+        {
+          "file": "tokenizer_config.json",
+          "bytes": 2284,
+          "sha256": "fc6996ba04b235235cf9c7bd00fd8817c9b8abf445fe14b0a36ef900e3b9cfe8"
+        }
+      ],
+      "torch": "2.5.1+cu124",
+      "dtype": "float16",
+      "batch_size": 4,
+      "device": "NVIDIA A800 80GB PCIe",
+      "identity_sha256": "17fecc239b266621e878fb5da4145d41abca6af41c880ced108d0261bb828088"
+    }
+  },
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "exact_poger_reproduction": false,
+  "run_id": "2ce70efbd21f263f064b801cb756c9a8bc706207a69d94f8a8ceb9350b9aec4b"
+}

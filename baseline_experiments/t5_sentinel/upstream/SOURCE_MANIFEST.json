@@ -1,0 +1,50 @@
+{
+  "repository": "https://github.com/MarkChenYutian/T5-Sentinel-public",
+  "commit": "cd600a0c577fb73592eacedd7cd5aae2e0950e5e",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "e28f993300a88326fb70d27a8f1e0e87a28bd766133c449059ca23e5c28f7456"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "3bd8203b3a1cfcfbf117ef4cf50f6ca81e0f63815b7a6b7ea866e8dfa62f09ce"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "204e68a46572278b830ccfc47406d4adcf285ae6f3b89f4f8bba2fdfe026ac5d"
+    },
+    {
+      "path": "detector/t5_sentinel/__init__.py",
+      "sha256": "c66464686a4b5107cb1990cb0d85d74f9b8241fe0fdb3bf016b6d9c9a34a2c23"
+    },
+    {
+      "path": "detector/t5_sentinel/__main__.py",
+      "sha256": "1396b22bad8b441a1bda8a6b2fc27e10563b515758d160e8da8488c4db0970e3"
+    },
+    {
+      "path": "detector/t5_sentinel/dataset.py",
+      "sha256": "7664fb622e893a90da23d427ca7d621cc35322f40496b69d770de021d624d0d2"
+    },
+    {
+      "path": "detector/t5_sentinel/model.py",
+      "sha256": "eedeb14e638f2716bfee461d7cd3cc04bbc64b362b049d2da0b8762dc4aef586"
+    },
+    {
+      "path": "detector/t5_sentinel/settings.yaml",
+      "sha256": "5c90ae48ff9565e77b9dc321406aa1331a9db0ea07f7815271ea8929572efaab"
+    },
+    {
+      "path": "detector/t5_sentinel/settings_0613_full.yaml",
+      "sha256": "09bc185239f2ab6a226903bf0f61e71cea88a6af93493b7a7945afdeee34a3ee"
+    },
+    {
+      "path": "detector/t5_sentinel/types.py",
+      "sha256": "ff34ef2d943903e7848f6606bc700b72dddc77f04aa52625fed80c022bd41b96"
+    },
+    {
+      "path": "detector/t5_sentinel/utilities.py",
+      "sha256": "8750a309f088dabfceb23115d8a84480cd2bfd490c16bd4ac4e37205ff3423ea"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "export_files_verified": 326,
+  "colorfp_metrics": [
+    {
+      "run": "colorfp_experiments/runs/poger_prefix50_seed2026",
+      "classes": 3,
+      "macro_f1": 0.8867039393355182,
+      "n": 396
+    },
+    {
+      "run": "colorfp_experiments/runs/poger_prefix50_seed2026",
+      "classes": 5,
+      "macro_f1": 0.8113928275473052,
+      "n": 660
+    },
+    {
+      "run": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026",
+      "classes": 3,
+      "macro_f1": 0.9487630153820968,
+      "n": 396
+    },
+    {
+      "run": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026",
+      "classes": 5,
+      "macro_f1": 0.894947361136009,
+      "n": 660
+    },
+    {
+      "run": "colorfp_prefix_experiments/runs/prefix_half_seed2026",
+      "classes": 3,
+      "macro_f1": 0.9506072380093538,
+      "n": 396
+    },
+    {
+      "run": "colorfp_prefix_experiments/runs/prefix_half_seed2026",
+      "classes": 5,
+      "macro_f1": 0.8986822296816193,
+      "n": 660
+    }
+  ],
+  "historical_files_verified": 24845
+}

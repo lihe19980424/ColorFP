@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Full paired ColorFP attacks (\%). Each comparison uses common test prompt groups and source-model identities; failed attacks remain in the denominator. $\Delta$ is the relative F1 change from the paired clean cohort.}
+\label{tab:colorfp_prefix_fixed_paired_attacks}
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrrrrrrrrr}
+\toprule
+Comparison & Method & Classes & $N$ & Clean F1 & Sub. F1 & $\Delta$ (\%) & Para. F1 & $\Delta$ (\%) & Clean Acc. & Sub. Acc. & Para. Acc. \\
+\midrule
+Paper h=1 & ColorFP(fixed) & 3 & 396 & 88.67 & 85.88 & -3.15 & 65.32 & -26.34 & 79.80 & 75.76 & 51.01 \\
+Paper h=1 & ColorFP(prefix, 1-bit) & 3 & 396 & 94.88 & 83.39 & -12.11 & 45.50 & -52.04 & 90.66 & 72.47 & 31.57 \\
+Paper h=1 & ColorFP(fixed) & 5 & 660 & 81.14 & 66.43 & -18.13 & 33.46 & -58.77 & 71.67 & 54.70 & 22.58 \\
+Paper h=1 & ColorFP(prefix, 1-bit) & 5 & 660 & 89.49 & 68.48 & -23.49 & 28.07 & -68.63 & 82.12 & 56.67 & 17.27 \\
+Matched h & ColorFP(fixed) & 3 & 396 & 88.67 & 85.88 & -3.15 & 65.32 & -26.34 & 79.80 & 75.76 & 51.01 \\
+Matched h & ColorFP(prefix, matched) & 3 & 396 & 95.06 & 78.51 & -17.41 & 37.35 & -60.71 & 91.16 & 66.16 & 25.00 \\
+Matched h & ColorFP(fixed) & 5 & 660 & 81.14 & 66.43 & -18.13 & 33.46 & -58.77 & 71.67 & 54.70 & 22.58 \\
+Matched h & ColorFP(prefix, matched) & 5 & 660 & 89.87 & 62.07 & -30.93 & 18.98 & -78.88 & 82.73 & 47.73 & 10.91 \\
+\bottomrule\end{tabular}}
+\par\footnotesize Substitution changes floor($0.30T$) original RoBERTa BPE positions. Local batched DIPPER (lexical diversity 60, order diversity 0, bfloat16) rewrites the full text. Clean-validation thresholds are frozen. Paper prefix and fixed differ in active-bit count; matched prefix and fixed share their fingerprints and isolate the partition rule. This is a full attempted-cohort pipeline report: failed text edits receive no attribution credit. Pure detector metrics on common groups with successful edits, filtered unpaired groups, and all failure counts are additionally disclosed in the source report. This table is separate from the earlier two-group pilot.
+\end{table*}

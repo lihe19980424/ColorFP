@@ -1,0 +1,167 @@
+{
+  "in_distribution": {
+    "run_id": "51a2874d8077a005b99e3ef98dc43a9de1d9c0b352f58cf749cd58e4d923486b",
+    "scenario": "in_distribution",
+    "test": {
+      "macro_f1": 0.726085382932855,
+      "accuracy": 0.7272727272727273,
+      "num_samples": 396,
+      "labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5"
+      ],
+      "classes": {
+        "gpt2-xl": {
+          "precision": 0.967479674796748,
+          "recall": 0.9015151515151515,
+          "f1": 0.9333333333333333,
+          "support": 132
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.673469387755102,
+          "recall": 0.5,
+          "f1": 0.5739130434782609,
+          "support": 132
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.5885714285714285,
+          "recall": 0.7803030303030303,
+          "f1": 0.6710097719869706,
+          "support": 132
+        }
+      },
+      "confusion_matrix": [
+        [
+          119,
+          5,
+          8
+        ],
+        [
+          2,
+          66,
+          64
+        ],
+        [
+          2,
+          27,
+          103
+        ]
+      ]
+    },
+    "best_epoch": 14,
+    "train_n": 2787,
+    "val_n": 795,
+    "selection": "validation accuracy"
+  },
+  "QA2W": {
+    "run_id": "51a2874d8077a005b99e3ef98dc43a9de1d9c0b352f58cf749cd58e4d923486b",
+    "scenario": "QA2W",
+    "test": {
+      "macro_f1": 0.6282347724590335,
+      "accuracy": 0.6339869281045751,
+      "num_samples": 153,
+      "labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5"
+      ],
+      "classes": {
+        "gpt2-xl": {
+          "precision": 0.8695652173913043,
+          "recall": 0.7843137254901961,
+          "f1": 0.8247422680412371,
+          "support": 51
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.5588235294117647,
+          "recall": 0.37254901960784315,
+          "f1": 0.4470588235294118,
+          "support": 51
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.5205479452054794,
+          "recall": 0.7450980392156863,
+          "f1": 0.6129032258064516,
+          "support": 51
+        }
+      },
+      "confusion_matrix": [
+        [
+          40,
+          6,
+          5
+        ],
+        [
+          2,
+          19,
+          30
+        ],
+        [
+          4,
+          9,
+          38
+        ]
+      ]
+    },
+    "best_epoch": 14,
+    "train_n": 1722,
+    "val_n": 495,
+    "selection": "validation accuracy"
+  },
+  "W2QA": {
+    "run_id": "51a2874d8077a005b99e3ef98dc43a9de1d9c0b352f58cf749cd58e4d923486b",
+    "scenario": "W2QA",
+    "test": {
+      "macro_f1": 0.6187602369562236,
+      "accuracy": 0.6337448559670782,
+      "num_samples": 243,
+      "labels": [
+        "gpt2-xl",
+        "Llama-2-13b-chat-hf",
+        "vicuna-13b-v1.5"
+      ],
+      "classes": {
+        "gpt2-xl": {
+          "precision": 0.7849462365591398,
+          "recall": 0.9012345679012346,
+          "f1": 0.8390804597701149,
+          "support": 81
+        },
+        "Llama-2-13b-chat-hf": {
+          "precision": 0.5370370370370371,
+          "recall": 0.35802469135802467,
+          "f1": 0.42962962962962964,
+          "support": 81
+        },
+        "vicuna-13b-v1.5": {
+          "precision": 0.5416666666666666,
+          "recall": 0.6419753086419753,
+          "f1": 0.5875706214689266,
+          "support": 81
+        }
+      },
+      "confusion_matrix": [
+        [
+          73,
+          5,
+          3
+        ],
+        [
+          11,
+          29,
+          41
+        ],
+        [
+          9,
+          20,
+          52
+        ]
+      ]
+    },
+    "best_epoch": 13,
+    "train_n": 1065,
+    "val_n": 300,
+    "selection": "validation accuracy"
+  }
+}

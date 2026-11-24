@@ -1,0 +1,54 @@
+{
+  "run_id": "2ce70efbd21f263f064b801cb756c9a8bc706207a69d94f8a8ceb9350b9aec4b",
+  "scenario": "QA2W",
+  "test": {
+    "macro_f1": 0.626040926243766,
+    "accuracy": 0.6339869281045751,
+    "num_samples": 153,
+    "labels": [
+      "gpt2-xl",
+      "Llama-2-13b-chat-hf",
+      "vicuna-13b-v1.5"
+    ],
+    "classes": {
+      "gpt2-xl": {
+        "precision": 0.9803921568627451,
+        "recall": 0.9803921568627451,
+        "f1": 0.9803921568627451,
+        "support": 51
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 0.4444444444444444,
+        "recall": 0.3137254901960784,
+        "f1": 0.367816091954023,
+        "support": 51
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 0.4696969696969697,
+        "recall": 0.6078431372549019,
+        "f1": 0.5299145299145299,
+        "support": 51
+      }
+    },
+    "confusion_matrix": [
+      [
+        50,
+        1,
+        0
+      ],
+      [
+        0,
+        16,
+        35
+      ],
+      [
+        1,
+        19,
+        31
+      ]
+    ]
+  },
+  "best_epoch": 19,
+  "train_n": 1722,
+  "val_n": 495
+}

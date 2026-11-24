@@ -1,0 +1,54 @@
+# Local resources and configuration
+/paths.local.json
+.env
+.env.*
+/data/
+/models/
+*.pem
+*.key
+# Training state, raw corpora, model likelihood features and regenerated text
+/runs/
+/baseline_experiments/**/runs/
+/colorfp_ablation/runs/
+/colorfp_experiments/runs/
+/colorfp_prefix_experiments/runs/
+/comparison_experiments/runs/
+**/logs/
+**/status/
+**/backups/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npy
+*.npz
+*.pkl
+*.pickle
+*.lock
+*.pid
+*_STATUS.json
+*.part
+*.tmp
+# Original source backups remain available locally for the migration audit
+/migration/original_source/
+# Historical top-level machine status files
+**/STATUS.json
+# Source archive and third-party reference paper
+/paper/*.zip
+/paper/*POGER*.pdf
+# Editor/build products
+.vscode/
+.idea/
+*.egg-info/
+build/
+dist/
+*.aux
+*.log
+*.out
+*.toc
+# Export inventory is self-referential and remains a local review artifact
+/migration/release_inventory.json

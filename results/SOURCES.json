@@ -1,0 +1,1960 @@
+{
+  "files": [
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/manifest.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/manifest.json",
+      "bytes": 4590,
+      "sha256": "082a394b33e9c9c6175115c8111f7eecbb338f7edadbadacc90a2bb184ea615b"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/model_manifests/gpt-neo-2.7B.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/model_manifests/gpt-neo-2.7B.json",
+      "bytes": 1432,
+      "sha256": "39e1fada18e9e669f6e673da93a19aeea404f68c99b1b57f0359efb24baeb90a"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/model_manifests/llama-7b.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/model_manifests/llama-7b.json",
+      "bytes": 2088,
+      "sha256": "b7d24e2266edfed621b0523cafb4536b19af02d60e17edcb3f4c62f967281564"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/QA2W/metrics.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/QA2W/metrics.json",
+      "bytes": 2746,
+      "sha256": "f0e9e1f204c09ee1d79520f16d30694d0607c5c9d8fc635fae94e7b7022b0657"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/QA2W/selection.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/QA2W/selection.json",
+      "bytes": 37834,
+      "sha256": "3b0c023344f72f5c641eb7370980e2373c30354f22db43c852735f869bf6c410"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/QA2W/test_predictions.jsonl",
+      "bytes": 56805,
+      "sha256": "e12b21d2e7486927a5f0453946226494aa4aa3a37a1fb378ceb7886636c634f8"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/RESULTS.md",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/RESULTS.md",
+      "bytes": 1360,
+      "sha256": "89bc657089043513271dc96377fbfc93f13608524e0718970d5c2809a9d9eba6"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/W2QA/metrics.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/W2QA/metrics.json",
+      "bytes": 2756,
+      "sha256": "b5a6368ca70c557259edd38ca6a25f93ef33c26db1d264471bf8b78b2447efef"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/W2QA/selection.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/W2QA/selection.json",
+      "bytes": 29008,
+      "sha256": "e8c97c5e41fe6e9821db4e173b9b25499ba3ad45c935acdeeae55ecf8e174132"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/W2QA/test_predictions.jsonl",
+      "bytes": 89302,
+      "sha256": "3c00d985e749a41a9e5235cfcc035a1db4afe5f83e01530f03f01618bea002e0"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/in_distribution/metrics.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/in_distribution/metrics.json",
+      "bytes": 2803,
+      "sha256": "0adf45b88e1df5fbe872bf5750e12bec15e5318610f0cc2bd54cc051b71421bd"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/in_distribution/selection.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/in_distribution/selection.json",
+      "bytes": 51421,
+      "sha256": "ef326553813a820cff0ebee18a8b061e8e54b1bc3315fbb0fd09fcd24171eb2f"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/in_distribution/test_predictions.jsonl",
+      "bytes": 146115,
+      "sha256": "7f026e9fe527392cd30534cd30e89f7081fbd7d732f290d7cb1c342747952ef0"
+    },
+    {
+      "source": "baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/summary.json",
+      "export": "results/experiments/baseline_experiments/sniffer/runs/poger8_blackbox_seed2026/results/summary.json",
+      "bytes": 9276,
+      "sha256": "d52196be273829c1f9d428a982b97575ecc08427719af97a0f71ae64ad6642cc"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/manifest.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/manifest.json",
+      "bytes": 5976,
+      "sha256": "4732dee07cd917d3fac66e6f6c3344210ad0e1e1511982a09647a0b6047b15f3"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/QA2W/metrics.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/QA2W/metrics.json",
+      "bytes": 2732,
+      "sha256": "53d1e33b4a6329df6e29aeb66c7442e2952c806467d4da9117da54fee1067653"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/QA2W/selection.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/QA2W/selection.json",
+      "bytes": 112826,
+      "sha256": "bcdddd934c0dbb4de62ee600d4de1158269c2c23c45289816bcc14efeba75336"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/QA2W/test_predictions.jsonl",
+      "bytes": 133649,
+      "sha256": "73f8a1aed3bc000a748506827384bd0c2055ef8a374123601c5772b115322f9f"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/RESULTS.md",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/RESULTS.md",
+      "bytes": 1133,
+      "sha256": "e7c4d9432001a8e24f26082ec07ab2de19fb43762b9d75dab98a4f8e06199644"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/W2QA/metrics.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/W2QA/metrics.json",
+      "bytes": 2742,
+      "sha256": "c6c02b9295e82d55740941e4d7ba7d1b38e5cfbfd736370219bf88d8493b496c"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/W2QA/selection.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/W2QA/selection.json",
+      "bytes": 70510,
+      "sha256": "472f0037a70d09c776546d6b58a1f029cc2c3307c2cccd2b67e52e4583b87a75"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/W2QA/test_predictions.jsonl",
+      "bytes": 210547,
+      "sha256": "d3ca1cc90bc9c27cd92ad57988b291f909dbb9b4c75537fc917fb38803ef5de0"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/in_distribution/metrics.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/in_distribution/metrics.json",
+      "bytes": 2710,
+      "sha256": "cf05948e208621716ae70d5452d93747942b53776ac97d4964be1339df322c89"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/in_distribution/selection.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/in_distribution/selection.json",
+      "bytes": 180380,
+      "sha256": "f1605b3ae32ce59c408ff35aaea1220344f40c56ebfe25a424e44e9e4786635d"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/in_distribution/test_predictions.jsonl",
+      "bytes": 353209,
+      "sha256": "cf89f3fc789d3cb2157850b41d7cf4fd8f5b84528f60e851912a9d56f1669d4a"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/summary.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/summary.json",
+      "bytes": 9155,
+      "sha256": "3d47985a3bfe96f14b83d70a5d7e58711b79ce735d34ec76fc09a74d5debe65f"
+    },
+    {
+      "source": "baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/verification.json",
+      "export": "results/experiments/baseline_experiments/t5_sentinel/runs/poger8_seed2026/results/verification.json",
+      "bytes": 959,
+      "sha256": "dc466069abf599be533326ebce45fe80ca7df5c642f00dc7d18a696b2296c39c"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/manifest.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/manifest.json",
+      "bytes": 7206,
+      "sha256": "434958fe26e9084c64462f1342d1fe94f9d89ec41bdec0eb281a673f2721f310"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/QA2W/metrics.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/QA2W/metrics.json",
+      "bytes": 2673,
+      "sha256": "af468c7e78d7267fcbe1935ad689a66d3f784f9f4a5512d4cf177c99299e4de7"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/QA2W/selection.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/QA2W/selection.json",
+      "bytes": 113840,
+      "sha256": "75e9adc95fa9acde84998e3160e08adba41d09a59e1bfb793fff57dc5f1391b5"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/QA2W/test_predictions.jsonl",
+      "bytes": 581966,
+      "sha256": "31a01ebfb19ba2d369676180b6bd124bc4f6b67cc7ee17df2fef6a36ddbcafd7"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/RESULTS.md",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/RESULTS.md",
+      "bytes": 892,
+      "sha256": "7d4efacda784839c39d281b7adb6a6c24631376f545e83ae9b632324e11458cc"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/W2QA/metrics.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/W2QA/metrics.json",
+      "bytes": 2693,
+      "sha256": "a5ed7881a4bb6702f4c12948774b2bba9fd79d8e5cce0f73d61947a2acf5dbe2"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/W2QA/selection.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/W2QA/selection.json",
+      "bytes": 71698,
+      "sha256": "2b5f2edf25649b4b99e47c4775c999b81353b2a43a5957c41671b57c3b7e6cfd"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/W2QA/test_predictions.jsonl",
+      "bytes": 730052,
+      "sha256": "aad74d4fffe12d91fad603e0dbca4895655d314bb1b88dbd06aea65216273e65"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/in_distribution/metrics.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/in_distribution/metrics.json",
+      "bytes": 2702,
+      "sha256": "02671e37184a37a5f119ba8a9727ecd1e85208d6c0aaf30086f135a03c91c7b6"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/in_distribution/selection.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/in_distribution/selection.json",
+      "bytes": 181394,
+      "sha256": "76d28d25342ef03feb85403dffeb6750e812f11850f9db8531aeab5a8173d9a9"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/in_distribution/test_predictions.jsonl",
+      "bytes": 1316220,
+      "sha256": "03d69a02ea192b438ea42086e54fa10d6f7e5f89f439997bb00b61315342a4f9"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/summary.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/summary.json",
+      "bytes": 9033,
+      "sha256": "6284e775b0f7259788a5e5236d2324dc6935e21b90d2e9d930941e3f792a765e"
+    },
+    {
+      "source": "baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/verification.json",
+      "export": "results/experiments/baseline_experiments/seqxgpt/runs/poger8_blackbox_seed2026/results/verification.json",
+      "bytes": 677,
+      "sha256": "1b9281770f581f7d662f2b99546d51be26e8c54b9fa129269a21bbeb31110a1c"
+    },
+    {
+      "source": "baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/RESULTS.md",
+      "export": "results/experiments/baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/RESULTS.md",
+      "bytes": 1594,
+      "sha256": "77cc7245a5dd992cb79d8a0fa512f92fb5446d43c67a657141daf5632fb297c4"
+    },
+    {
+      "source": "baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/VALIDATION_REPORT.json",
+      "export": "results/experiments/baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/VALIDATION_REPORT.json",
+      "bytes": 1541,
+      "sha256": "0cb6d87e7bc3ebf527244ab546ea490bcc2465dc670c305b2409711cf1c73bb5"
+    },
+    {
+      "source": "baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/manifest.json",
+      "export": "results/experiments/baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/manifest.json",
+      "bytes": 20922,
+      "sha256": "04a16c31eb0452c5b752f1c4e5a2ab06d8cd383f9fb20737b61c77c96b4beb3e"
+    },
+    {
+      "source": "baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/metrics.json",
+      "export": "results/experiments/baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/metrics.json",
+      "bytes": 14387,
+      "sha256": "1c8d387c4705859989846adef65271f31678ed92308c7074a1d7de1d8a3121f7"
+    },
+    {
+      "source": "baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/dna_gpt/runs/poger5_k3_seed2026/predictions.jsonl",
+      "bytes": 526886,
+      "sha256": "518cc9d929a3405b459fd5801f53564f6a4b26aec66f1a40eec81f873dee0be4"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/VALIDATION_REPORT.json",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/VALIDATION_REPORT.json",
+      "bytes": 604,
+      "sha256": "3b031796182f5019cbd42a9448b43f7f34a052a6cf366b72d17578140855f3d6"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/manifest.json",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/manifest.json",
+      "bytes": 8121,
+      "sha256": "dc1fcd46daf6ccb48ccc6aa37c4d859f51ea6632c5c8335109fe4de0f5abbc3b"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/QA2W/metrics.json",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/QA2W/metrics.json",
+      "bytes": 2775,
+      "sha256": "940ae97c9eb7322778a929b2724db7fd2d19bf98eb44996b17bbb9390454933f"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/QA2W/test_predictions.jsonl",
+      "bytes": 174281,
+      "sha256": "2bf93cfc01046ff480aa2d3f04b7b5eeb7840698d52b88d87334f0ef185363fc"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/RESULTS.md",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/RESULTS.md",
+      "bytes": 444,
+      "sha256": "99c8395771d74a1fd8332173d80f528ccd92928511b13820ef62f1e4163ed45d"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/W2QA/metrics.json",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/W2QA/metrics.json",
+      "bytes": 2803,
+      "sha256": "d114dec6f9e3d82f6552f53700b517f9d7793e604aea626cb5abb547a7993ae9"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/W2QA/test_predictions.jsonl",
+      "bytes": 277538,
+      "sha256": "71d9367feb8328d9baa5e249a0ed7e5569aa141d09b91b355369defdbff80053"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/in_distribution/metrics.json",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/in_distribution/metrics.json",
+      "bytes": 2843,
+      "sha256": "dab4cf25d033d1786dc4553290bfd203ef6739da504aa43501984e1faf55c2c8"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/in_distribution/test_predictions.jsonl",
+      "bytes": 453548,
+      "sha256": "704f6aa3c7600ffba3beead17a5188b2660f82a1f7dfe38d8d8250f7066908e9"
+    },
+    {
+      "source": "baseline_experiments/poger/runs/poger8_official_features_seed2026/results/summary.json",
+      "export": "results/experiments/baseline_experiments/poger/runs/poger8_official_features_seed2026/results/summary.json",
+      "bytes": 9392,
+      "sha256": "f4e8140d23a12aa541b7c7ab7c0a691e46eacbbbc40e596585eef94b28d2f17d"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/manifest.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/manifest.json",
+      "bytes": 4595,
+      "sha256": "3d84e7397fc872bc23147cf373fa1fc58aafde0fe3f71b6f896db721f6ff48e3"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/Llama-2-13b-chat-hf.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/Llama-2-13b-chat-hf.json",
+      "bytes": 2470,
+      "sha256": "c1bfe8a2c7af96a59b177acb830b7f891eee54993504ff143d9982d87fd6c4b2"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/alpaca-7b.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/alpaca-7b.json",
+      "bytes": 2291,
+      "sha256": "4d5393ec5895964bc54c1d4f45eee0a8c0d4e043659c63086a766753edb8feeb"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/gpt-j-6b.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/gpt-j-6b.json",
+      "bytes": 1886,
+      "sha256": "8cb1ebdda2c8653aca6f39fc09b50bb76e1fc54b0b852011179e8c1cba4366e5"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/gpt2-xl.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/gpt2-xl.json",
+      "bytes": 504,
+      "sha256": "e5143b94c7a1186dc6eb35134d7179558085316df4d2234a5f7a06093bee61b4"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/vicuna-13b-v1.5.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/model_manifests/vicuna-13b-v1.5.json",
+      "bytes": 2138,
+      "sha256": "b97a48867fef914df943e38ab4c15bc71edaaf60a2425ac26298391abc1bb58b"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/3/metrics.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/3/metrics.json",
+      "bytes": 5282,
+      "sha256": "009827114bfe28f43fbfcb63eda3ec249482df7ed48eb67f4254715ce1c84fa4"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/3/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/3/test_predictions.jsonl",
+      "bytes": 53244,
+      "sha256": "d334f1c6d7214963afc83af907322248d9d5ee60610be34bb13a265463000cca"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/5/metrics.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/5/metrics.json",
+      "bytes": 8580,
+      "sha256": "1a3aadd97e5351edc1a7e09f8622227709d06150a075ff241f1d411e8c6cc5aa"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/5/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/5/test_predictions.jsonl",
+      "bytes": 85858,
+      "sha256": "b4d5f8b42b4c55ef986aa28487bf7753dbedef2475bec5350de2ce9ec75089f4"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/RESULTS.md",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/RESULTS.md",
+      "bytes": 5451,
+      "sha256": "6910bf9ab31c4203272bf471c38c598bc6835b11caf224253b77bcb5f6ffa967"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/summary.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/summary.json",
+      "bytes": 15005,
+      "sha256": "cdfd1f2ca21d1210c4b7db1d7f6591a0ead9dd5382329c22a3ee7efe17f12880"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_prefix50_seed2026/results/verification.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_prefix50_seed2026/results/verification.json",
+      "bytes": 428,
+      "sha256": "2354fba78e15c0ff9243ba8cbd5e4a8cff197d8b2b00b205668e0f3e4665f59a"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/QA2W/metrics.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/QA2W/metrics.json",
+      "bytes": 13854,
+      "sha256": "b9cf0dac0fbb20abdb39180531694f03e12c3303198e90d7c9d61a64f3258423"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/QA2W/test_predictions.jsonl",
+      "bytes": 20513,
+      "sha256": "07a599c2424967eb0baba859f4b0f4b333d1eefc1fe5ba9556f85f0bf7749a6f"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/W2QA/metrics.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/W2QA/metrics.json",
+      "bytes": 12585,
+      "sha256": "e9add243121286061e84d00d30865da2e4f731418c45b1ab5b7c5449fa5b0d98"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/W2QA/test_predictions.jsonl",
+      "bytes": 32752,
+      "sha256": "7720c7e4491b331d0416187269a1fb23cee4e2abe4640ea439a45bd4563776b9"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/pooled_test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/3/pooled_test_predictions.jsonl",
+      "bytes": 53244,
+      "sha256": "960b89301fd9550ad981528870b8f84483fd7b6c2de1caf539bc24a0d58c5ff8"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/QA2W/metrics.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/QA2W/metrics.json",
+      "bytes": 18300,
+      "sha256": "00c1b0f693152e52ef28ddf73088b526361e06066cda77d14e8866f2dc334c18"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/QA2W/test_predictions.jsonl",
+      "bytes": 33126,
+      "sha256": "8b3fdd6bb73479f6c1352dbdf3841fad43474156f113823e5b09b89817ebf650"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/W2QA/metrics.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/W2QA/metrics.json",
+      "bytes": 16714,
+      "sha256": "e98329f57f6bab009147bcccc81441ded27b9d07979a0766073864837652406e"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/W2QA/test_predictions.jsonl",
+      "bytes": 53150,
+      "sha256": "97a41e69c5216d5e1eebe3c1522f415dd9738c7ce1863cec89c8887ee266f38b"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/pooled_test_predictions.jsonl",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/5/pooled_test_predictions.jsonl",
+      "bytes": 85858,
+      "sha256": "fc1cbaad25467d148a62a7ad098bad0ec2fcfa1b0669b7a26c0a000c80928212"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/RESULTS.md",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/RESULTS.md",
+      "bytes": 3700,
+      "sha256": "fb8d83aca1417fc0c4bd3e8ced7e7e9bf48a7e2500dcd3a7f5fa4e293f50d527"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/manifest.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/manifest.json",
+      "bytes": 6148,
+      "sha256": "b472a4695cbbbfbc62f989fc2e7483428bf0e2cd4d18ec3a3f1e02e7fec7a0c0"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/summary.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/summary.json",
+      "bytes": 90466,
+      "sha256": "652b5560898c9dce1d7c07d31e48bf1d38207713a67c828b9c577aa35bcd2059"
+    },
+    {
+      "source": "colorfp_experiments/runs/poger_ood_prefix50_seed2026/verification.json",
+      "export": "results/experiments/colorfp_experiments/runs/poger_ood_prefix50_seed2026/verification.json",
+      "bytes": 963,
+      "sha256": "0066f7ce863501a05693d09a85fc06a671b9c73958ab92811b56465f49ff93ed"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/RESULTS.md",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/RESULTS.md",
+      "bytes": 1526,
+      "sha256": "a326f0f9c94875396aba55cdf97727774d1d4f2ab4399612f29de730ac13cf0f"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/VALIDATION_REPORT.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/VALIDATION_REPORT.json",
+      "bytes": 690,
+      "sha256": "a0e50096ab01d6d2f6d02c1162c1b2660101ea13936da53f9d906e4ccc51f6ce"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/confidence_intervals.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/confidence_intervals.json",
+      "bytes": 3644,
+      "sha256": "8d324e1384061d46645ceec3672ed86744415d1b8e1eb988d00b4f25f64a1dd1"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/manifest.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/manifest.json",
+      "bytes": 24577,
+      "sha256": "603e03be49a412779616cd2cb622c69d926b90d5704495752a13888a25bb807b"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h1/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h1/metrics.json",
+      "bytes": 4188,
+      "sha256": "59f2305164ace5dd8aedd3b626a203bc818b3fe8c394837cd7bea8f002884a3c"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h1/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h1/test_predictions.jsonl",
+      "bytes": 44834,
+      "sha256": "1b962ac02d15f8aa0ab908cd9758c94007a9d18f08e40114aff9fb2bd308beea"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h2/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h2/metrics.json",
+      "bytes": 4137,
+      "sha256": "100758fa32b09add2005d45d61856853878d259adccf7091d84bc88c8d3e7b4e"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h2/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h2/test_predictions.jsonl",
+      "bytes": 44889,
+      "sha256": "03f9954d22ac6dfd56a2b74e06e486703ccb52d37e8ea1a59930b42d0db33882"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h3/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h3/metrics.json",
+      "bytes": 4125,
+      "sha256": "8b5409aef97130666052189591be3b50622155068eba837169ba463bdcaefab4"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h3/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h3/test_predictions.jsonl",
+      "bytes": 44537,
+      "sha256": "196781783bd3385b57752a868e98e3f2f3cf2a6e70a5797cdf689cf2033e7330"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h4/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h4/metrics.json",
+      "bytes": 4160,
+      "sha256": "4abf359d2247451f364363ff3ba290d527c7a1d0cdc330cf83402c4578c36aa2"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h4/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h4/test_predictions.jsonl",
+      "bytes": 44783,
+      "sha256": "a5e76b230f2477f1f8e1aa44e0b568841fe3b96bcd4f99cbf94aa679c8f21028"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h5/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h5/metrics.json",
+      "bytes": 4093,
+      "sha256": "e58b25b27c7f889b50071aeb520e4ffc77763a4399d6a638118e8d774456037d"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h5/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h5/test_predictions.jsonl",
+      "bytes": 44920,
+      "sha256": "cd81acdd2605c78bb414f9d0c6f35a5871986e47aaa4b15715f24023f3141eff"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h6/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h6/metrics.json",
+      "bytes": 4099,
+      "sha256": "785bebafc6f03ba0e130679c4ee2bedda9edc9292594227fe5108e2ba064bda2"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h6/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h6/test_predictions.jsonl",
+      "bytes": 44971,
+      "sha256": "ec8b7dd619b01582da151f98590a9f54c77817366b62e4efa8c74ad5a4efb881"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h7/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h7/metrics.json",
+      "bytes": 4099,
+      "sha256": "9f3ee18a9331bca624e9e3fac292cb6e0b43fb043eb44ec1ddd02b7441ec7c78"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h7/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/fixed_h7/test_predictions.jsonl",
+      "bytes": 45152,
+      "sha256": "1bb94b1484e0e521535c2befa1a44e0fb80a90b108f1f6092b23a217cb44a85b"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h1/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h1/metrics.json",
+      "bytes": 4155,
+      "sha256": "d996a6547afa8822ff3ba1d16ed3d66752029dff4d33f78a1739cfd768558c25"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h1/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h1/test_predictions.jsonl",
+      "bytes": 44610,
+      "sha256": "9a9831b45469d870228236e0dd75b6d973bf67fcc4808a7a369cb112b0ca6ad9"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h2/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h2/metrics.json",
+      "bytes": 4098,
+      "sha256": "04e90e028966d7917ed0271993af3b203c95cc094175fe30ebe95c1f7f78a919"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h2/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h2/test_predictions.jsonl",
+      "bytes": 44600,
+      "sha256": "62f21e244e951dd0bb4304611649adf4b8e76236cbb2736fe37e7a645e53cc6a"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h3/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h3/metrics.json",
+      "bytes": 4118,
+      "sha256": "68e64c916e68b89b9c2479fa5193bd37fcc249ef9fa9baa5db7c9477df6c43ea"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h3/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h3/test_predictions.jsonl",
+      "bytes": 44712,
+      "sha256": "cf88d1475990b9591956c44f05569eb02260783e8bf264047bfb48b54fb43e7c"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h4/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h4/metrics.json",
+      "bytes": 4145,
+      "sha256": "585b71e4f7bb430713781df6fe0644e28fce296943d6b34b9fbc5aebeb0839f7"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h4/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h4/test_predictions.jsonl",
+      "bytes": 44689,
+      "sha256": "81440e17c45084fa1c81018d97d5d7c73d540e9454e3f80cc491dfe32f3a3d75"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h5/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h5/metrics.json",
+      "bytes": 4080,
+      "sha256": "e664a372765dd6c8730156c235020183e540bc73ebf7910eda103af43ed761ff"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h5/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h5/test_predictions.jsonl",
+      "bytes": 44629,
+      "sha256": "d654e020c2d5dfa9b0d823cba4f27d0b68f04c8eb18e89e063299074c1eb40a1"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h6/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h6/metrics.json",
+      "bytes": 4120,
+      "sha256": "189eae3c8bf56ef69a9aff0e0e53599a21a2cd5d9cbd855310884f43dde01440"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h6/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h6/test_predictions.jsonl",
+      "bytes": 44740,
+      "sha256": "0c790479cb2a72e1fba70b997fd195a3c06311e7ba5b3f610f93132aa357e826"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h7/metrics.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h7/metrics.json",
+      "bytes": 4106,
+      "sha256": "b9c4c4a4b5ce555430cc2f3981f193dbc9fc0551c61316f3841abc2988464ce3"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h7/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results/prefix_h7/test_predictions.jsonl",
+      "bytes": 44728,
+      "sha256": "98afb1496d7077cc6433c1ddf2e9ad0e41558cb74915e4e6d8674fe109039c08"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/results.csv",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/results.csv",
+      "bytes": 2334,
+      "sha256": "2016a964ec342d7cc7b1bd963229decdcc45ecadce129dba35593309fb93b902"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/summary.json",
+      "export": "results/experiments/colorfp_ablation/runs/k8_h1to7_seed2026/summary.json",
+      "bytes": 72502,
+      "sha256": "7421e426573a002fa8149e2015c143acbb9a3c3065bc050a17afa699158fa3f0"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/manifest.json",
+      "bytes": 5090,
+      "sha256": "1185b07113512a56690f591e555ee05465180e8c7de2fa3437cdd5d73b7d6432"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/Llama-2-13b-chat-hf.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/Llama-2-13b-chat-hf.json",
+      "bytes": 2470,
+      "sha256": "a637ff69fff8f5b7590ef2ca6791ac12f9282ca6f4ea69855205854060978d2f"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/alpaca-7b.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/alpaca-7b.json",
+      "bytes": 2291,
+      "sha256": "13bc2ce1b6133265bec3557315c3202204b4bc71a7972a45c8b83e8e4f32a0ff"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/gpt-j-6b.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/gpt-j-6b.json",
+      "bytes": 1886,
+      "sha256": "53128253adca45cfd12eeb5a3f16c22ac22a532c7b8ccf21eedc9dbe8b4ac9dd"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/gpt2-xl.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/gpt2-xl.json",
+      "bytes": 504,
+      "sha256": "704d0850cbce5d66b99f1bf7dd4e91d89e4505c958c6937850ab2657b7297b16"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/vicuna-13b-v1.5.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/model_manifests/vicuna-13b-v1.5.json",
+      "bytes": 2138,
+      "sha256": "9a4b281aae9c5d45decc4af9957f2ee94104d0c24c196e088518830ce41b77cc"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/QA2W/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/QA2W/metrics.json",
+      "bytes": 13925,
+      "sha256": "20306cdf420c072e5305d392f4c6d6f76537cd75ecbd35d79db5dae7c5dca358"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/QA2W/test_predictions.jsonl",
+      "bytes": 20603,
+      "sha256": "c4318f0594d008aa9185cf7936c344095bc8778efdafc2a034ff69122b90faeb"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/W2QA/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/W2QA/metrics.json",
+      "bytes": 12582,
+      "sha256": "d5ab21489979dd5a18d45309ec350b49d8acc34d2cd64e36a8baa2216aea07d8"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/W2QA/test_predictions.jsonl",
+      "bytes": 32504,
+      "sha256": "45ad605f80cd44ecf7edce25a97466aaaedbabde06a9d2c3b3489b9478f309de"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/pooled_test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/3/pooled_test_predictions.jsonl",
+      "bytes": 53363,
+      "sha256": "458a95496b01ed077c034f984fc842014858d5e2042ff154f1e8276d6f48644e"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/QA2W/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/QA2W/metrics.json",
+      "bytes": 18199,
+      "sha256": "a041a646e2dcd12f297e115d7ce5d019a6f6dd95d75f23f2ca2f63a9ec1f013e"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/QA2W/test_predictions.jsonl",
+      "bytes": 33106,
+      "sha256": "833994bef80af7484278e1fb4bd3e6ff4c1e0039fc830705ce1b6b9cd7626a48"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/W2QA/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/W2QA/metrics.json",
+      "bytes": 16633,
+      "sha256": "4dd6006fc6aa6ac34ee9448211256259d7d62af886e209518fbb0023b0d984ef"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/W2QA/test_predictions.jsonl",
+      "bytes": 52636,
+      "sha256": "0ffbf9e0068f21ed0ffe9ecdfc059df226a3770b25cba048207cb661005d6998"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/pooled_test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/5/pooled_test_predictions.jsonl",
+      "bytes": 85742,
+      "sha256": "a3b085cf532c3657e679fc80cb7c89d437ed23a55ee3df6ff8dacd8e0fb8bdee"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/RESULTS.md",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/RESULTS.md",
+      "bytes": 3706,
+      "sha256": "d087f73e6394a4110d740c3f88598f9db8d0b0340dd87b78c2d2c8b4491ca47c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/manifest.json",
+      "bytes": 6673,
+      "sha256": "da0bb3e2216e972003128302edf70afa0a50b6b62b596679353a83ceff3b69f6"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/summary.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/ood/summary.json",
+      "bytes": 90389,
+      "sha256": "ad1b127f206d8aebac571260554b3193d260a794e623a25eb5c029eb9fb69e50"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/3/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/3/metrics.json",
+      "bytes": 5280,
+      "sha256": "f54833bf0207c169a82414a0e9d733ad2c18705cc1cbb8a0246c97343a7b03b9"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/3/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/3/test_predictions.jsonl",
+      "bytes": 53363,
+      "sha256": "e76311f83dbd8a67e2733c0fb5f8a16ee4d260469d0b261d1834b0e8e70498ef"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/5/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/5/metrics.json",
+      "bytes": 8568,
+      "sha256": "ef4919ba858073d6a3972242fe01b09a66fdd8b29da1ed07ecf74c1b21554f0d"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/5/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/5/test_predictions.jsonl",
+      "bytes": 85742,
+      "sha256": "abccd7515e87a883add8396e5889abd7b56f884e7aa74de3df1ea56e169835ca"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/RESULTS.md",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/RESULTS.md",
+      "bytes": 1371,
+      "sha256": "22458e2375737b4a9d3accbc1850acd13aa71db086d8fd6e03e8d201e4f79122"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/summary.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_onebit_seed2026/results/summary.json",
+      "bytes": 14993,
+      "sha256": "4df0c85de7992e2c799f36f68bb45f0bb99dc0cc60ea498246e562dc536e3a3a"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/manifest.json",
+      "bytes": 5088,
+      "sha256": "0884b4488bbfb7ed0c60c7979027f1be5da780cc8a45f356615f6b771294982b"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/Llama-2-13b-chat-hf.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/Llama-2-13b-chat-hf.json",
+      "bytes": 2470,
+      "sha256": "f1f0d8751beeab453fecd978f4488898eaebe1639ca95f1658653ce9a6c5fc7a"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/alpaca-7b.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/alpaca-7b.json",
+      "bytes": 2291,
+      "sha256": "83a8c5e0df472002059d2387c3b49cb0d88303b53b5e284cfce19f5c781b2345"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/gpt-j-6b.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/gpt-j-6b.json",
+      "bytes": 1886,
+      "sha256": "a3eee5f52c119705383a1002d4924ee822795c51282373f2f60a0bf4d33c3f31"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/gpt2-xl.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/gpt2-xl.json",
+      "bytes": 504,
+      "sha256": "36010e28a22ac0480567e608f1e6c846e1e7db04ce44d994b77bbf80b6cea54b"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/vicuna-13b-v1.5.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/model_manifests/vicuna-13b-v1.5.json",
+      "bytes": 2138,
+      "sha256": "42fc63322b435076a48971034630f5b5ea131887e990c8906e1b684bcc6b611a"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/QA2W/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/QA2W/metrics.json",
+      "bytes": 13929,
+      "sha256": "6bcdd3cf93f08dc203eb5f63c155da61f5d871460818eeb7ed51ed9916fd282c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/QA2W/test_predictions.jsonl",
+      "bytes": 20514,
+      "sha256": "9a6e1f2a2c6ea53f0819530b2128d06d3389eca0b173f53e05b812cba9f50d28"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/W2QA/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/W2QA/metrics.json",
+      "bytes": 12594,
+      "sha256": "a753f87b5736dc89b24ddcabef56d99763299f164c13b0f82e086972293d1920"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/W2QA/test_predictions.jsonl",
+      "bytes": 32472,
+      "sha256": "f221258bc3680a0fbe985199163f9f16a6ec222069c97e7b347dd64e14dae20a"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/pooled_test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/3/pooled_test_predictions.jsonl",
+      "bytes": 53222,
+      "sha256": "89dbb14ed47075271acc6a3ac8bbf0827115a26df82acf9b51d4d2e0581d2758"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/QA2W/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/QA2W/metrics.json",
+      "bytes": 18143,
+      "sha256": "5d574a03b6ace6ae5086fbe5c3e8fa7ab7b5c8b2ceb987118ca73c0f918da98c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/QA2W/test_predictions.jsonl",
+      "bytes": 33284,
+      "sha256": "4fed2139d1c012cab20b0a672835a61aad7a5a9493fa646e7d65cee19447b31c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/W2QA/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/W2QA/metrics.json",
+      "bytes": 16642,
+      "sha256": "958db258976c8dba6b9511ca128d1a58c25964b39ea3f5474a0726f649a75ec3"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/W2QA/test_predictions.jsonl",
+      "bytes": 52950,
+      "sha256": "d315d9ae0d89e206124cbe81f3999d7e913645c72fa5b4f51fa563bd24d866e3"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/pooled_test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/5/pooled_test_predictions.jsonl",
+      "bytes": 86234,
+      "sha256": "1bf5a90d7e77e91f522806859764db8efb76a0e99e199970fe5c96b7bd4706e9"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/RESULTS.md",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/RESULTS.md",
+      "bytes": 3706,
+      "sha256": "4b86872a65624bb92c2f1b853bdf9f2595697e4f985a170755ea148f4d87dde6"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/manifest.json",
+      "bytes": 6661,
+      "sha256": "50b2d639c1b04e596c4f1d96fb3937d872072dbc070ee6274e253e12bf47d8a6"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/summary.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/ood/summary.json",
+      "bytes": 90391,
+      "sha256": "246de27143b458efdf60ce224d095ed36ecac71d8349cfd59a46b68fd3f7473f"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/3/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/results/3/metrics.json",
+      "bytes": 5321,
+      "sha256": "c9c5120803c9cbf625c9e3a2e16d67781df3c5d45fa669985320cd428e5e5bed"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/3/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/results/3/test_predictions.jsonl",
+      "bytes": 53222,
+      "sha256": "49ea94d13601d004257fd676cafff60382253072acf51578bc4a43eb7878b6e0"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/5/metrics.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/results/5/metrics.json",
+      "bytes": 8571,
+      "sha256": "e14019643d882e9ea58b42186b55c63ddd5e94bdd7095b85301fccc63c9a8794"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/5/test_predictions.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/results/5/test_predictions.jsonl",
+      "bytes": 86234,
+      "sha256": "2d607e62d01fb59b19711ef8a56b53fa0b1fe0ef3fec4ed3f8a92688fccd8e48"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/RESULTS.md",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/results/RESULTS.md",
+      "bytes": 1370,
+      "sha256": "e88bfe01e75e22e53736a1a804672d88ce5e9dbb3ea9f3fe03f2aab3d97823ba"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/prefix_half_seed2026/results/summary.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/prefix_half_seed2026/results/summary.json",
+      "bytes": 15035,
+      "sha256": "38555493ac6ec94120d3e4d5b3ca33633c03569f7ad87b7654e756b0b8cf10a3"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/VALIDATION_REPORT.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/VALIDATION_REPORT.json",
+      "bytes": 277,
+      "sha256": "c23f4189a0e4dee9bedf57cb6a4234ccad3f982107e25240f406e223e5479c3e"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/3/clean.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/3/clean.jsonl",
+      "bytes": 145116,
+      "sha256": "e7bd4f946f1730c08adfec3e3552f97b9e9497d83e8d4eb2ec52b0ed408bcf7f"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/3/paraphrase.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/3/paraphrase.jsonl",
+      "bytes": 147298,
+      "sha256": "16406fa6bef14a6d87573b6a7e361c11a2b680fe6e5da6c6129db37cff9599ea"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/3/substitution.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/3/substitution.jsonl",
+      "bytes": 148037,
+      "sha256": "cec7e70de71def538b90acfe34795d6ac3f07a5e3f3edd0eb4e13fc2cc72000a"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/5/clean.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/5/clean.jsonl",
+      "bytes": 238978,
+      "sha256": "2763fafb15e51f01c628464c229099a47c4ffc9641166c607d2ab3530a602b9c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/5/paraphrase.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/5/paraphrase.jsonl",
+      "bytes": 243936,
+      "sha256": "6bd8a095199a68a2067c39480ec3dc6f9e80742d05993464826fd550fd2a9f13"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/5/substitution.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/evaluated/5/substitution.jsonl",
+      "bytes": 244342,
+      "sha256": "f34e7620d631aafbccdd9f39bc93392dc340a8bd51c93ddb90c8b7fc8d60ba81"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/fixed/manifest.json",
+      "bytes": 4398,
+      "sha256": "abce8744ecf6fc402b7ff4b26570642cdd30bb016d6e4e73308da6d3c6755c0e"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/3/clean.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/3/clean.jsonl",
+      "bytes": 147470,
+      "sha256": "97e595718019750da1b5afc288808b44afcf9dd6770162fca485e17e2744ab26"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/3/paraphrase.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/3/paraphrase.jsonl",
+      "bytes": 149894,
+      "sha256": "3c00116b8251f90c12677c7f19579f534d5e2c220b3ad27feec98316ba181b4e"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/3/substitution.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/3/substitution.jsonl",
+      "bytes": 150397,
+      "sha256": "fa4b41aee252d929a72fc0c110fcb7a8380aa38667aebb94f5f0debd21e4096c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/5/clean.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/5/clean.jsonl",
+      "bytes": 243314,
+      "sha256": "30b83c577f117e0d6fa4954e55fbb918601454e1f7a96bc29f2c89c68ae0ccea"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/5/paraphrase.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/5/paraphrase.jsonl",
+      "bytes": 248894,
+      "sha256": "c6b5187dd1445ec9e42af833748a5e6bc5af485cd6287dd7add8a9eb10f56863"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/5/substitution.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/evaluated/5/substitution.jsonl",
+      "bytes": 248914,
+      "sha256": "169ed5e8af440c056ec459ebba508a62783a96f3ab6c6f1a1b94b02d4ce6d677"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_half/manifest.json",
+      "bytes": 4408,
+      "sha256": "db3b4e9c9e1fffe829deba502e9aee14812909d1d10afaba8168e6d5dbcdc443"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/3/clean.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/3/clean.jsonl",
+      "bytes": 148403,
+      "sha256": "d527d6bbb4b39eec3d1c14dcacaa0c433a78a36f422baf10486f29e1f66dfc7c"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/3/paraphrase.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/3/paraphrase.jsonl",
+      "bytes": 150846,
+      "sha256": "2cdaa7fd16ca5dc40def4a1404efc3208d3f4381387b82b835c4ae5e9963b6a8"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/3/substitution.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/3/substitution.jsonl",
+      "bytes": 151317,
+      "sha256": "0200ecb086fa2f0fc3849f0d892c5568b0501885cc50ca319431915be562ade4"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/5/clean.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/5/clean.jsonl",
+      "bytes": 244142,
+      "sha256": "b771782ef7b30ea944ed7a111d823ca584a9c243bef67809c2d4b0017cfd5015"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/5/paraphrase.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/5/paraphrase.jsonl",
+      "bytes": 249320,
+      "sha256": "aea413c5f3febef068718591a6220010fe231ddbeef5c46d8debad2443954606"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/5/substitution.jsonl",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/evaluated/5/substitution.jsonl",
+      "bytes": 249258,
+      "sha256": "2aae5d072d81190a605373351c07bb4b81e952dfcec315430f06bd5cf3c54982"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/manifest.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/prefix_onebit/manifest.json",
+      "bytes": 4412,
+      "sha256": "aa30fd79dd58456255eee2a3f4e10f2e44d4887ca06f0fbf9c79fb554f030321"
+    },
+    {
+      "source": "colorfp_prefix_experiments/runs/paired_attacks_seed2026/summary.json",
+      "export": "results/experiments/colorfp_prefix_experiments/runs/paired_attacks_seed2026/summary.json",
+      "bytes": 233247,
+      "sha256": "a29dc1afbd90eb37e05623315a72e575d9b097a8a53c666f09a7574d2f47cc8c"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/dna_resampling/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/dna_resampling/manifest.json",
+      "bytes": 5757,
+      "sha256": "48450391d141c184ac3b945082d2d7b814ac4ceea0615f09ed6b15db5915e302"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/colorfp_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/colorfp_3class/metrics.json",
+      "bytes": 5007,
+      "sha256": "a71619a9141e1a9291f4402a7ebfe1332b6f7247243d295964e1442f640ce67c"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/colorfp_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/colorfp_3class/predictions.jsonl",
+      "bytes": 2726,
+      "sha256": "4cd9db9d3bf43c80300d21afa21e0c717b447197c0fd518d60c72d9261f96c6c"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/colorfp_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/colorfp_5class/metrics.json",
+      "bytes": 8148,
+      "sha256": "4ae3487c8d83a6b6254d7050cb40b9a590da6e31f71eef4a6dcc89d4989cea6d"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/colorfp_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/colorfp_5class/predictions.jsonl",
+      "bytes": 4398,
+      "sha256": "53a5ff294cecb7dc08d14683bc8f3906a3e20244ac223967bcfc0436ef3b9a95"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_bscore_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_bscore_3class/metrics.json",
+      "bytes": 2943,
+      "sha256": "99a32ff440a88ddd3db5a17db9a3ade629d6ea887a1926374201563302c4fe45"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_bscore_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_bscore_3class/predictions.jsonl",
+      "bytes": 2864,
+      "sha256": "772c3f86d026e9c7938e37264a06e19ac2b3c32acee60d74dc74f8893c8e8336"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_bscore_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_bscore_5class/metrics.json",
+      "bytes": 4567,
+      "sha256": "6593eebf30c66bd0e9c5a1434e7aea68ca84661ec55483880af8a55033d867f1"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_bscore_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_bscore_5class/predictions.jsonl",
+      "bytes": 4654,
+      "sha256": "b8d6232d6ce89d28fd701913ebdbeb40e4f3e5eed27edf9a826aed714a6c5e32"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_wscore_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_wscore_3class/metrics.json",
+      "bytes": 2987,
+      "sha256": "fc26146fa03626c2aa5a4de871efdc3de697e9a7f796b8e5ec2336e18e14dc7a"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_wscore_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_wscore_3class/predictions.jsonl",
+      "bytes": 2772,
+      "sha256": "412192529b83ad92d94bafd691568ebaf5cbf23cc9df71e72f3a465a9d2d8470"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_wscore_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_wscore_5class/metrics.json",
+      "bytes": 4610,
+      "sha256": "2598df767c75c2c4d2a3da204d1d4790abc55c06e2e44d67afc627e36ca8bded"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/dna_wscore_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/dna_wscore_5class/predictions.jsonl",
+      "bytes": 4532,
+      "sha256": "d8661f2346ebb530637ff6d02434cab563901b089ffaef2d9e6a3d5904313ca9"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/seqxgpt_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/seqxgpt_3class/metrics.json",
+      "bytes": 2929,
+      "sha256": "cf62541fad417ac9873149172ff6f4696e713d18def570bdc753f75c3d347b2e"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/seqxgpt_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/seqxgpt_3class/predictions.jsonl",
+      "bytes": 2788,
+      "sha256": "ef8d9de6ba21167b9beb25409264ecc1308a31c5e9af701242eab1e490ce9189"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/seqxgpt_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/seqxgpt_5class/metrics.json",
+      "bytes": 4551,
+      "sha256": "cf861b509eb0f5cb00b5d8b90154cba224f50edca11d35cdda98f11bae8eca3c"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/seqxgpt_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/seqxgpt_5class/predictions.jsonl",
+      "bytes": 4556,
+      "sha256": "2c627b1f2a362088f4a32935ebc074967b2ecd7de381cc2a134ff2970c740456"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/seqxgpt_8class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/seqxgpt_8class/metrics.json",
+      "bytes": 7791,
+      "sha256": "bc80b507eade7eba2b38a491f5d2de9b3d212f435db66999cf088b95360ae2b8"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/seqxgpt_8class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/seqxgpt_8class/predictions.jsonl",
+      "bytes": 7234,
+      "sha256": "2695732e792d87ac6e3650cc62ade9f4577efe43f1892317f4969da7d6e45a69"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/sniffer_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/sniffer_3class/metrics.json",
+      "bytes": 2993,
+      "sha256": "b0e0ded9a4f5d9769b75f62765a250633b4a68de316ff471de2587bdaedc03ec"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/sniffer_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/sniffer_3class/predictions.jsonl",
+      "bytes": 2840,
+      "sha256": "76bff14816af70c8d3d5ea89b42164c412f57ebcd7cdc64336ce43af7a47acc6"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/sniffer_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/sniffer_5class/metrics.json",
+      "bytes": 4631,
+      "sha256": "7faf0f60edec63fe0b9600ee2cbfcf36f481b0e01b7b8ab25b4f33bf7779876d"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/sniffer_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/sniffer_5class/predictions.jsonl",
+      "bytes": 4581,
+      "sha256": "25d8b30b055a1e8d771f375ffd7218e9dc4a5d7549a3e676aed792ed7c1b1737"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/sniffer_8class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/sniffer_8class/metrics.json",
+      "bytes": 7828,
+      "sha256": "1fb63a1b2601c52d85ebe01dd53d88d6c480c502f7b72ec5b1fef65c0e45265b"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/sniffer_8class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/sniffer_8class/predictions.jsonl",
+      "bytes": 7251,
+      "sha256": "08f2e426a044df8b51c6a95a493bc8fba9e559d9944f6fa3ae6c261765bb968d"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/t5_sentinel_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/t5_sentinel_3class/metrics.json",
+      "bytes": 3011,
+      "sha256": "7a6cca1ee776a878543cbe0d2fe743d6257324b92e2a4f191e020b97483b0309"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/t5_sentinel_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/t5_sentinel_3class/predictions.jsonl",
+      "bytes": 2832,
+      "sha256": "9b06e5c45bf103df4acba2be1bbdff3d1f0179580a1dc303a4cab2e3060f2ea3"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/t5_sentinel_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/t5_sentinel_5class/metrics.json",
+      "bytes": 4591,
+      "sha256": "2b774dd665be270548295a9c90f3e635e1c25e99148ff4790ee667fcbb24d559"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/t5_sentinel_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/t5_sentinel_5class/predictions.jsonl",
+      "bytes": 4649,
+      "sha256": "eabf5c31bf3cee6957076d6ac80109545c733b5005ed1eeb9dc40d211f2e04fc"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/t5_sentinel_8class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/t5_sentinel_8class/metrics.json",
+      "bytes": 7880,
+      "sha256": "f5a60564a3dfa1660cc7c55348b14065455dff461e4c2faefc2fa79d0a97a161"
+    },
+    {
+      "source": "comparison_experiments/runs/attack_pilot/results/t5_sentinel_8class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/attack_pilot/results/t5_sentinel_8class/predictions.jsonl",
+      "bytes": 7384,
+      "sha256": "7000b04861ef2d3e4cbecb228cb84bd144d07b45282086208d9a5dc085fd5ad2"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/manifest.json",
+      "bytes": 4204,
+      "sha256": "74e4b0b35b0d468a51523c16d549b5e2c058d6d1c726f8e80e853c4e0be4167f"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/model_manifests/gpt-neo-2.7B.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/model_manifests/gpt-neo-2.7B.json",
+      "bytes": 1432,
+      "sha256": "39e1fada18e9e669f6e673da93a19aeea404f68c99b1b57f0359efb24baeb90a"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/model_manifests/llama-7b.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/model_manifests/llama-7b.json",
+      "bytes": 2088,
+      "sha256": "b7d24e2266edfed621b0523cafb4536b19af02d60e17edcb3f4c62f967281564"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/QA2W/metrics.json",
+      "bytes": 1113,
+      "sha256": "eaeba8f92971eb21f53eba1ff845edb4dd3382da4f5c2f2d2afe82362e42d44b"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/QA2W/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/QA2W/selection.json",
+      "bytes": 23876,
+      "sha256": "9a4247d7a7f5ef27e92d513e56f9625b9090d6b2989f68cecd2e603e2e9b6761"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/QA2W/test_predictions.jsonl",
+      "bytes": 21808,
+      "sha256": "bc24dbae92f393a51534737ef14b10dbe8a3bb8fc2e8024b2881ed80bb8c9d3f"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/RESULTS.md",
+      "bytes": 1159,
+      "sha256": "d220a6a195175ce54e3bbdde92dfec66fff798968494488baf53b4c84fe4ca9d"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/W2QA/metrics.json",
+      "bytes": 1133,
+      "sha256": "e615422f1c87a2d92ec2d061d6686a281c0602b8c6b61ba72ea753702a67f153"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/W2QA/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/W2QA/selection.json",
+      "bytes": 20556,
+      "sha256": "4be6b1f542e1998ffb680e2e936380443777adc353ae945f29c5efaa36b2adde"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/W2QA/test_predictions.jsonl",
+      "bytes": 34472,
+      "sha256": "1319b1aec7cf5fab51b0b9aabef7ab9d22c299fd8f567289f34648d0f054db15"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/in_distribution/metrics.json",
+      "bytes": 1142,
+      "sha256": "ab72db62a518965cb307f440aa14b07bbccac08e488f72502e3b62e86dc98b93"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/in_distribution/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/in_distribution/selection.json",
+      "bytes": 28962,
+      "sha256": "a4ee583c09987a090a11614b2b79aa6394edbc6f593d7f9224ca9aaf63e96c13"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 56372,
+      "sha256": "a6b70539ba9da899d30bfec920fada98ce561de957644f4a1fb49061175628a2"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_3class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_3class/results/summary.json",
+      "bytes": 3759,
+      "sha256": "aa0b4d59cb031d497d93af2998e96b05022f5a90f5cc0accf2e6c5daa71db43a"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/manifest.json",
+      "bytes": 4382,
+      "sha256": "ac4990e0b863dd060194fc7d2174e1349d55c9d2bb5aba78a7cdd13a02965479"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/model_manifests/gpt-neo-2.7B.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/model_manifests/gpt-neo-2.7B.json",
+      "bytes": 1432,
+      "sha256": "39e1fada18e9e669f6e673da93a19aeea404f68c99b1b57f0359efb24baeb90a"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/model_manifests/llama-7b.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/model_manifests/llama-7b.json",
+      "bytes": 2088,
+      "sha256": "b7d24e2266edfed621b0523cafb4536b19af02d60e17edcb3f4c62f967281564"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/QA2W/metrics.json",
+      "bytes": 1682,
+      "sha256": "626e4807eca6e0fd8249dcf6c197a5aa5547a13e3822ac3304f9e11d0b001a38"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/QA2W/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/QA2W/selection.json",
+      "bytes": 29447,
+      "sha256": "da6d85ec5a753a2986f39188f902c78a05565509a14c2407c21564ab0dba87f1"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/QA2W/test_predictions.jsonl",
+      "bytes": 35343,
+      "sha256": "a25a8c63b70ed927f1c0421343e67cd14ad5a49c0b72fd401bdae4bd0aba3100"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/RESULTS.md",
+      "bytes": 1235,
+      "sha256": "d405c56171c784559e33b204a6dfdb3ac37f7a9a58d624fae7a9667a3f4b2cf2"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/W2QA/metrics.json",
+      "bytes": 1684,
+      "sha256": "dbf516ef499826f7e4d99df5a6ad1f3cd2fb5b0e478784e9ffd783582c5e6c5e"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/W2QA/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/W2QA/selection.json",
+      "bytes": 23909,
+      "sha256": "183af61679e6735a0784880eec41500d1f08e41cf676786aece4700f9d96c501"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/W2QA/test_predictions.jsonl",
+      "bytes": 55707,
+      "sha256": "11cd7365a84feab93d7158d500b4defc96f68d0935fb29f004025f706fd52428"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/in_distribution/metrics.json",
+      "bytes": 1727,
+      "sha256": "bdb55540c28dca86e0cebe73e86dfa5df6b79f572ae20a61df23a87da949e94e"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/in_distribution/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/in_distribution/selection.json",
+      "bytes": 37944,
+      "sha256": "fae054e5e0e26242e460449ae7bb20bc55e36c5966df5fbecb6325d5104aaee5"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 91054,
+      "sha256": "4ce9d142ca8eaa890c9bba3d039ef9eab4304a9bc8190a013ea8089ba22d05b2"
+    },
+    {
+      "source": "comparison_experiments/runs/sniffer_5class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/sniffer_5class/results/summary.json",
+      "bytes": 5668,
+      "sha256": "196dcf4d3ee1585b1dec73c2642224d323cde8c08a177ae9e4a125a7b1f96f1e"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/manifest.json",
+      "bytes": 5846,
+      "sha256": "52e9eb6f97e06ea8dc5d5d15ae879413d590bc03309890e8b27594e298fc7401"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/QA2W/metrics.json",
+      "bytes": 1119,
+      "sha256": "5bcc88516c79cd7b5427daa676e359bf1ad51e089270cc9daee21cd62ee107e9"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/QA2W/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/QA2W/selection.json",
+      "bytes": 44266,
+      "sha256": "dfa8c603acbe532f89260f2bdb5994e4f775760b2cbaa5f55c31279538620ab6"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/QA2W/test_predictions.jsonl",
+      "bytes": 34231,
+      "sha256": "35368c312ab95510169d8856d3e6e31c7b0c8ef9b79346dd58e4430b73ebcb76"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/RESULTS.md",
+      "bytes": 936,
+      "sha256": "e7d052ad3a51ff030e7f24b48f28f28b914bb9f8d9966f49870bcbf20e5896ee"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/W2QA/metrics.json",
+      "bytes": 1122,
+      "sha256": "82626dc038e87dc9dc6c322fd734f23dfd9d4e92ec5eb11a0daa15dfe8a4e382"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/W2QA/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/W2QA/selection.json",
+      "bytes": 28409,
+      "sha256": "ca5ed849c097a373a32f7bca21fd1785a25eef1ca075d65d1dde62b55259b8bd"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/W2QA/test_predictions.jsonl",
+      "bytes": 54265,
+      "sha256": "7fca2dd425e94a6f9d62aeeafba715c2809298c445e8a6495f82319ddf1b3f75"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/in_distribution/metrics.json",
+      "bytes": 1117,
+      "sha256": "a7dc303e8b351fbc59027c44f34954d317edab573127afd12b4c8fd2df37e536"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/in_distribution/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/in_distribution/selection.json",
+      "bytes": 69612,
+      "sha256": "21c15600aecca1958095f1c1ea7cd21ecee4698d793058fa19ded323d6c00115"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 89119,
+      "sha256": "eae8953169d546c321bc2b703ad26f345cfbbfdbe46735a5401ca4aa8b36d6c3"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_3class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_3class/results/summary.json",
+      "bytes": 3729,
+      "sha256": "03b28469b0ca5c2f05301eafb23e9d1ed35e454b7e635984f22b42245d1cd657"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/manifest.json",
+      "bytes": 5930,
+      "sha256": "24304e47018a3b2d8e22db592a8c5b39c2cfc2175459d70a04eaea9e84d81e7f"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/QA2W/metrics.json",
+      "bytes": 1690,
+      "sha256": "e50360683cf3c431100aac7d0d10900ac8cbf6d5e98ba95ee182e394f041bfbe"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/QA2W/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/QA2W/selection.json",
+      "bytes": 71700,
+      "sha256": "bdbdbf6a70b99ee574066354e1b551b8cbe9f52ef4311adddeb3e19fe00852c2"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/QA2W/test_predictions.jsonl",
+      "bytes": 66394,
+      "sha256": "c645d21650d13b9ddd7263795a3147456a9750aafbce9f469c2f695c9949513f"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/RESULTS.md",
+      "bytes": 1011,
+      "sha256": "a2bec8194640555d1c5631a88925cc934133c5e290534bd71ed09d9d415c85b6"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/W2QA/metrics.json",
+      "bytes": 1694,
+      "sha256": "25dc5742eef9e53abc1d1a6bb75b90206a50771d7befc8273da19b24302ed72d"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/W2QA/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/W2QA/selection.json",
+      "bytes": 45154,
+      "sha256": "7e0b4c46afcff94c9cd508830ac7f1b2c0ff5ea63d9067674a087572edbe7aef"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/W2QA/test_predictions.jsonl",
+      "bytes": 105934,
+      "sha256": "efa6819805eb9e1c033ddaad63b963bbcf8a0b19240d577ad7c643c8d200f2f1"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/metrics.json",
+      "bytes": 1691,
+      "sha256": "70e53e9d5ac5036ec836b85b856e6a4165934e1817daeb91f216f2499f95eedc"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/selection.json",
+      "bytes": 113897,
+      "sha256": "ea868fce753d436efd9e7aec01ac32eed556b7fbec9d542e6d157a2cbe4818a7"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 175334,
+      "sha256": "00a055feb0321545693a59a3ba9921bada628621e3f2b1b3126cff8dd92b926d"
+    },
+    {
+      "source": "comparison_experiments/runs/t5_sentinel_5class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/t5_sentinel_5class/results/summary.json",
+      "bytes": 5650,
+      "sha256": "eec85c9b510f2cc88d6026e7cc3984d2e21ec65f9996248d0f99298c8d40e925"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/manifest.json",
+      "bytes": 7188,
+      "sha256": "87ef18d76f8e7cbd6f6afd87eb3cd8d8417dc283c9ed09018726ba2cfaa164f4"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/QA2W/metrics.json",
+      "bytes": 1079,
+      "sha256": "7902ab0b33e8a33e4166369f2697cc48278472c6057a9add246ee0d5d0028d23"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/QA2W/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/QA2W/selection.json",
+      "bytes": 45268,
+      "sha256": "703bf573b1fe0eb21956e56bc45f8100bc1fe54782d0ba3827a777711f18261e"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/QA2W/test_predictions.jsonl",
+      "bytes": 182484,
+      "sha256": "92c961c9216ed0a2f3c228d95df04795e9c311354bd71f5d0dbd00c51a698e4f"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/RESULTS.md",
+      "bytes": 693,
+      "sha256": "8bec3753d1a33adbf80260e8975a1d74e577ac262b979a6ab5c9a86d73b222eb"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/W2QA/metrics.json",
+      "bytes": 1056,
+      "sha256": "dc7478aaa2e51b74147eeb7c9e0a33db7b07f1a809fac7b440fc140093627027"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/W2QA/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/W2QA/selection.json",
+      "bytes": 29481,
+      "sha256": "7369d3f00a10b8fe90a090476f2a3bd016ce8d159dfd07e859b1c140054b4e3f"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/W2QA/test_predictions.jsonl",
+      "bytes": 236581,
+      "sha256": "03730f18420566b8ab784319aba8e398e3a1f33bd8ab216fb68a13a33f771ae2"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/in_distribution/metrics.json",
+      "bytes": 1095,
+      "sha256": "108746cc605a53ded8682d30744709f1c6777293ef94e5288402eeb795ca7756"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/in_distribution/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/in_distribution/selection.json",
+      "bytes": 70609,
+      "sha256": "169056dca8b7d7b53a87fa828e7803d3e29de7422f8246f8c7b8a546af7a3c96"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 419244,
+      "sha256": "e19acebdf4c63ab7594a256995b0721929b009f2f1ff79b1ba03f3b138c23695"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_3class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_3class/results/summary.json",
+      "bytes": 3595,
+      "sha256": "337e1fc562b4a19a1acf097fbf622db1f524e871137a432d8c9c1f77351353fc"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/manifest.json",
+      "bytes": 7225,
+      "sha256": "1775e67459696e8dda3071dc44d25dc7c510266cbcdcd57f5ba6ebf00aa00cec"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/QA2W/metrics.json",
+      "bytes": 1661,
+      "sha256": "fd5b156ab1060fd54f460cfe543d7a965849d10498657d49ed14bbb8a4c2c4bb"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/QA2W/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/QA2W/selection.json",
+      "bytes": 72694,
+      "sha256": "14ab5799d6d796523fa8dd2fa9f0f54874bf5c37c971aaa163468b8b2d1c029b"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/QA2W/test_predictions.jsonl",
+      "bytes": 322546,
+      "sha256": "ceecc77835781edc7d2845dee79faa8ce07b6c45143f429b686b10d7baae6bb6"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/RESULTS.md",
+      "bytes": 769,
+      "sha256": "996af2349d0820d94b840808acb5cc42fabf31be33b01fca15d0a6e7e8444aa7"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/W2QA/metrics.json",
+      "bytes": 1646,
+      "sha256": "f05e996f162345877f20d80438acd671ba2a0744c42ebf81443994931b8dab49"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/W2QA/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/W2QA/selection.json",
+      "bytes": 46360,
+      "sha256": "d01cf066ae301966f114be1adc377720c95188b5f811ed405b02bf9300efd685"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/W2QA/test_predictions.jsonl",
+      "bytes": 438910,
+      "sha256": "e7a9444c590b3a2c57e9789f72234725b371ede9379350cff3610863fa26f973"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/in_distribution/metrics.json",
+      "bytes": 1669,
+      "sha256": "71562f64241c8f2b7ffb7ed6973b8da2b05e9e916b7c3de5fff1c5f0c7f2b488"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/in_distribution/selection.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/in_distribution/selection.json",
+      "bytes": 114938,
+      "sha256": "b075f36fb83b60d274f398c423204ee92da826197f20ac0b20b07290580d5868"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 746126,
+      "sha256": "cba591d9a1a80c13679649fc064d72e22f16e1bc6710db496b7f0dd98192e652"
+    },
+    {
+      "source": "comparison_experiments/runs/seqxgpt_5class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/seqxgpt_5class/results/summary.json",
+      "bytes": 5545,
+      "sha256": "d41f34d44614295e0e2a38a318e0cf1fcef099e3879fc7ec1b45352e8c4b9318"
+    },
+    {
+      "source": "comparison_experiments/runs/dna_gpt_3class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/dna_gpt_3class/manifest.json",
+      "bytes": 1275,
+      "sha256": "c72aa5ca24fbba112ec8a71fbd1a2c9edfe406ddb42670372b6047c53505a010"
+    },
+    {
+      "source": "comparison_experiments/runs/dna_gpt_3class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/dna_gpt_3class/metrics.json",
+      "bytes": 9276,
+      "sha256": "ae573ce05638d817a44797f5fde3ce91565d7996f52e664a8e9d1593f3334c2e"
+    },
+    {
+      "source": "comparison_experiments/runs/dna_gpt_3class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/dna_gpt_3class/predictions.jsonl",
+      "bytes": 266191,
+      "sha256": "fbb6a951eb040b9918f5e7883e6e6d0e86398ac55c3254ccd74aeca676d8e81e"
+    },
+    {
+      "source": "comparison_experiments/runs/dna_gpt_5class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/dna_gpt_5class/manifest.json",
+      "bytes": 1800,
+      "sha256": "0bc92636d853467b679357a07921f448aeb59e28f6f1f6b37f9781db55ef1c36"
+    },
+    {
+      "source": "comparison_experiments/runs/dna_gpt_5class/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/dna_gpt_5class/metrics.json",
+      "bytes": 14387,
+      "sha256": "1c8d387c4705859989846adef65271f31678ed92308c7074a1d7de1d8a3121f7"
+    },
+    {
+      "source": "comparison_experiments/runs/dna_gpt_5class/predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/dna_gpt_5class/predictions.jsonl",
+      "bytes": 526886,
+      "sha256": "518cc9d929a3405b459fd5801f53564f6a4b26aec66f1a40eec81f873dee0be4"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/manifest.json",
+      "bytes": 1403,
+      "sha256": "bf45ee9073af8709d300d7b878e935fdd37b19940ebe448662747fed46920309"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/QA2W/metrics.json",
+      "bytes": 1175,
+      "sha256": "76680e35156369789b4ad06034b98a66bcf20d5a521b831401f33c31156d6461"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/QA2W/test_predictions.jsonl",
+      "bytes": 48178,
+      "sha256": "6eedc05fbcb35c1a46b40d1641ed623f8fb22203fefe6d53dac8ccdcb1431751"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/RESULTS.md",
+      "bytes": 443,
+      "sha256": "7e28bb2e6b2d6c5d05b0a56ba2b8f4d971ee60e30fb9566a72af33390236c390"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/W2QA/metrics.json",
+      "bytes": 1190,
+      "sha256": "6959a18c8622093b109426d68f8cd428de220f251e3595ddca3894ae325881f4"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/W2QA/test_predictions.jsonl",
+      "bytes": 76727,
+      "sha256": "db7019d3281d424bd5ece1b68228ba05dddb373dd4f955ac60be6b2750a1b7d4"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/in_distribution/metrics.json",
+      "bytes": 1193,
+      "sha256": "c083ed36812b703b32eb989fbf075f6fd1f294ab999cc071310201221ce7099f"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 124634,
+      "sha256": "31c2ab31b1cd15ea899ee7792b4cd23538e0b0d75b5427177a3e4414b3127926"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_3class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_3class/results/summary.json",
+      "bytes": 3929,
+      "sha256": "b0dbb59a75c734abd57b9eaa681f4347e50f87dbd02d67029f56d7787b5b3b47"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/manifest.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/manifest.json",
+      "bytes": 1473,
+      "sha256": "da359159b50494729eb0f6c0b4b7c61da9d436dec8b50192984ffcfc911bbba3"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/QA2W/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/QA2W/metrics.json",
+      "bytes": 1725,
+      "sha256": "aa8319141b48ac225939047760d5551973d80a4c51cd6a7d33aedf6010687db9"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/QA2W/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/QA2W/test_predictions.jsonl",
+      "bytes": 91411,
+      "sha256": "2ddf351ceccc37bf80333ad4f0290a676221d741b3b9925c3fa4645b93b08f10"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/RESULTS.md",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/RESULTS.md",
+      "bytes": 443,
+      "sha256": "dad49f659e15b64c016acb78e0619bbcf453156814aff6e5c73c42f4fd0befc7"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/W2QA/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/W2QA/metrics.json",
+      "bytes": 1766,
+      "sha256": "9512f660bdb455db3f57d3b296123a090d424764666ed2c6adcb9dad07e0eefa"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/W2QA/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/W2QA/test_predictions.jsonl",
+      "bytes": 145655,
+      "sha256": "c5b199ff479bff73faaabfd9890ded728d792c73a68460c9ad3642fea5c86b1d"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/in_distribution/metrics.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/in_distribution/metrics.json",
+      "bytes": 1778,
+      "sha256": "aa99622c379d9581da794213329ba2adeb36e685f485412d9beee7acf352a871"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/in_distribution/test_predictions.jsonl",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/in_distribution/test_predictions.jsonl",
+      "bytes": 237314,
+      "sha256": "b397516e384e61ba1e570f9e367db2b5bc56c627b330fc88b8765cbb8baa7f80"
+    },
+    {
+      "source": "comparison_experiments/runs/poger_5class/results/summary.json",
+      "export": "results/experiments/comparison_experiments/runs/poger_5class/results/summary.json",
+      "bytes": 5844,
+      "sha256": "001fffcbd51c4044a4cd4373957addbbb9e8ddbcc716ca06ebc61fbdbb756e87"
+    },
+    {
+      "source": "comparison_experiments/results/summary.json",
+      "export": "results/class_settings.json",
+      "bytes": 104638,
+      "sha256": "3d41f4db086543f22c8990153f5ab2f5c1ac612fd7940437204fc18daa06d541"
+    },
+    {
+      "source": "comparison_experiments/results/RESULTS.md",
+      "export": "results/baseline_results.md",
+      "bytes": 3601,
+      "sha256": "a73c189b9fd9f4dfee366c7cd011e7321677afbf8e81f1d2518bc5f5b95d0e66"
+    },
+    {
+      "source": "colorfp_prefix_experiments/results/summary.json",
+      "export": "results/prefix_full.json",
+      "bytes": 293077,
+      "sha256": "8611f3e917883627a5c2ccef86ef7e94b07b34f547258050cb02bfdcee36ea89"
+    },
+    {
+      "source": "colorfp_prefix_experiments/results/RESULTS.md",
+      "export": "results/prefix_results.md",
+      "bytes": 4361,
+      "sha256": "b22833e990bc2a1ba7f7801651e3fe8dff3e4973b98ab8fdb1acef7ec12e473b"
+    },
+    {
+      "source": "colorfp_prefix_experiments/results/FINAL_VALIDATION.json",
+      "export": "results/prefix_validation.json",
+      "bytes": 479,
+      "sha256": "39e751d43aa66873dbe329dd391ac5bcbf22713d9ad253a9a7af03216dbac324"
+    },
+    {
+      "source": "colorfp_ablation/runs/k8_h1to7_seed2026/RESULTS.md",
+      "export": "results/ablation_results.md",
+      "bytes": 1526,
+      "sha256": "a326f0f9c94875396aba55cdf97727774d1d4f2ab4399612f29de730ac13cf0f"
+    }
+  ]
+}

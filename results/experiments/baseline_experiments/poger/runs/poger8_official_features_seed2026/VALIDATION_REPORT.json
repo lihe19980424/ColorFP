@@ -1,0 +1,24 @@
+{
+  "verified_at": "2026-11-17T10:06:34.154118+00:00",
+  "code_hashes_match": true,
+  "scenarios": {
+    "in_distribution": {
+      "predictions": 1056,
+      "macro_f1_recomputed": 0.9072717882149224,
+      "checkpoint_epoch": 20,
+      "sample_order_verified": true
+    },
+    "QA2W": {
+      "predictions": 408,
+      "macro_f1_recomputed": 0.8243995527147803,
+      "checkpoint_epoch": 20,
+      "sample_order_verified": true
+    },
+    "W2QA": {
+      "predictions": 648,
+      "macro_f1_recomputed": 0.8135471152124338,
+      "checkpoint_epoch": 20,
+      "sample_order_verified": true
+    }
+  }
+}

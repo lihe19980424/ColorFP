@@ -1,0 +1,50 @@
+{
+  "version": "sniffer-poger-v1",
+  "dataset_dir": "${DATA_ROOT}/POGER/data/multiclass",
+  "ood_dir": "${DATA_ROOT}/POGER/data/OOD",
+  "labels": [
+    "gpt2-xl",
+    "gpt-j-6b",
+    "Llama-2-13b-chat-hf",
+    "vicuna-13b-v1.5",
+    "alpaca-7b"
+  ],
+  "access_setting": "POGER black-box; two white-box proxy probability providers",
+  "models": {
+    "gpt-neo-2.7B": {
+      "path": "${MODEL_ROOT}/gpt-neo-2.7B",
+      "repo": "EleutherAI/gpt-neo-2.7B",
+      "revision": "e24fa291132763e59f4a5422741b424fb5d59056",
+      "tokenizer": "gpt"
+    },
+    "llama-7b": {
+      "path": "${MODEL_ROOT}/llama-7b",
+      "repo": "huggyllama/llama-7b",
+      "revision": "4782ad278652c7c71b72204d462d6d01eaaf7549",
+      "tokenizer": "llama"
+    }
+  },
+  "max_tokens": 1024,
+  "dtype": "float16",
+  "seed": 2026,
+  "batch_size": 4,
+  "normalization": "train_dataset_mean_then_per_text_l1",
+  "feature_profile": "official_code_four_pair_features",
+  "classifier": "upstream_mlp",
+  "hidden_sizes": [
+    300,
+    300
+  ],
+  "dropout": 0.5,
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "epochs": 10000,
+  "validation_interval": 100,
+  "selection": "highest validation macro-F1; then lower validation cross-entropy; then earlier epoch",
+  "scenarios": [
+    "in_distribution",
+    "QA2W",
+    "W2QA"
+  ],
+  "comparison_adapter_sha256": "b5c6f77be81a2ea69d12adb4613fdb1988d5cc4fddeefe5fa167f24f5dd66864"
+}

@@ -1,0 +1,31 @@
+{
+  "probe_text": "in the park, in the wind.",
+  "identical_tokens": [
+    {
+      "position": 1,
+      "token_id": 262,
+      "tokenizer_piece": "Ġthe",
+      "fixed_color": "R"
+    },
+    {
+      "position": 5,
+      "token_id": 262,
+      "tokenizer_piece": "Ġthe",
+      "fixed_color": "R"
+    }
+  ],
+  "paper_displayed_colors": [
+    "B",
+    "G"
+  ],
+  "contradiction": "The paper colors the identical GPT2 token in two colors within one fixed-partition sample.",
+  "other_observations": [
+    "The five listed codewords (including the commented Alpaca row) each have three active bits; the codewords match current five-model configuration.",
+    "Alpaca is commented out in the original table, although the surrounding text says five models.",
+    "Color column should mean bias-enabled colors, not all colors allowed in the output.",
+    "An inactive color can still be sampled and must keep its true color; background R must not mean every unbiased token.",
+    "Fingerprint decoding uses full-sequence color statistics; short colored fragments alone cannot establish attribution.",
+    "Arbitrary five-word phrase colors cannot be substituted for token-ID partition membership.",
+    "Define h=ceil(k/2) for odd k; coding width need not equal number of models."
+  ]
+}

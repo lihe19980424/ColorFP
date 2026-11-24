@@ -1,0 +1,36 @@
+{
+  "version": "poger-official-features-v1",
+  "dataset_dir": "${DATA_ROOT}/POGER/data/multiclass",
+  "ood_dir": "${DATA_ROOT}/POGER/data/OOD",
+  "feature_dir": "${DATA_ROOT}/POGER/features",
+  "roberta_path": "${MODEL_ROOT}/roberta-base",
+  "labels": [
+    "human",
+    "gpt2-xl",
+    "gpt-j-6b",
+    "Llama-2-13b-chat-hf",
+    "vicuna-13b-v1.5",
+    "alpaca-7b",
+    "gpt-3.5-turbo",
+    "gpt-4-1106-preview"
+  ],
+  "nfeat": 7,
+  "k": 10,
+  "max_length": 512,
+  "semantic_batch_size": 16,
+  "semantic_mode": "frozen_eval_cached",
+  "seed": 2026,
+  "epochs": 20,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "weight_decay": 0.0,
+  "dropout": 0.2,
+  "checkpoint_selection": "fixed final epoch; no validation or test checkpoint selection",
+  "gpu_memory_limit_gib": 6,
+  "scenarios": [
+    "in_distribution",
+    "QA2W",
+    "W2QA"
+  ]
+}

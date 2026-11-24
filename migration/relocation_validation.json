@@ -1,0 +1,24 @@
+{
+  "source": "/home/lihe/MarkLLM/Model_Provenance",
+  "destination": "/home/lihe/Model_Provenance",
+  "environment": "markllm Python 3.12 / torch 2.5.1+cu124 / transformers 4.51.3",
+  "tests": {
+    "run": 67,
+    "passed": 66,
+    "skipped": 1,
+    "skip_reason": "Default GPU architecture unsupported by installed PyTorch kernels"
+  },
+  "historical_files_verified": 24845,
+  "export_files_verified": 326,
+  "archive_readers": "fixed, Sniffer, ablation, both prefix variants passed",
+  "attack_source_rows": {
+    "fixed": 1056,
+    "prefix_onebit": 1056,
+    "prefix_half": 1056
+  },
+  "new_run_preparation": "fixed, prefix_onebit, prefix_half passed",
+  "real_tokenizer_partitions": "GPT2-XL k=3 and k=5 match historical partition IDs",
+  "real_gpu_smoke": "A800 + GPT2-XL, 40 new tokens for each of fixed, prefix, flexible; generation/detection passed",
+  "tables": "regenerated successfully from exported metrics",
+  "symlinks": "both relative DNA-GPT candidate links valid"
+}

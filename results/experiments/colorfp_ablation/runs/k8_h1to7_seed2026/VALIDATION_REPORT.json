@@ -1,0 +1,27 @@
+{
+  "verified_utc": "2026-11-20T02:16:05.002275+00:00",
+  "run_id": "7a4872a4e9cb682234732aa4e76c4db5d3310c1d29797a627fbc2c181aaa2aed",
+  "code_identity_verified": true,
+  "generation_records_verified": 4500,
+  "test_records_per_condition": 200,
+  "conditions_verified": [
+    "fixed_h1",
+    "prefix_h1",
+    "fixed_h2",
+    "prefix_h2",
+    "fixed_h3",
+    "prefix_h3",
+    "fixed_h4",
+    "prefix_h4",
+    "fixed_h5",
+    "prefix_h5",
+    "fixed_h6",
+    "prefix_h6",
+    "fixed_h7",
+    "prefix_h7"
+  ],
+  "f1_recomputed_from_predictions": true,
+  "ppl_recomputed_from_raw_token_nll": true,
+  "validation_only_thresholds_verified": true,
+  "published_figures_match_run_outputs": true
+}

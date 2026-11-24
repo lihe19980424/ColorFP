@@ -1,0 +1,70 @@
+{
+  "run_id": "fe1e5c63e523df273387f9b18eeb11a10a9ddc1a941221360bdb96d3bb18a120",
+  "model_id": "alpaca-7b",
+  "dtype": "float16",
+  "batch_size": 8,
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "weights": {
+    "repo": "chavinlo/alpaca-native",
+    "revision": "bfe7a7a3e70aefc0909598fa56212c95ec5bcc8b",
+    "files": [
+      {
+        "file": "added_tokens.json",
+        "bytes": 21,
+        "sha256": "75e3ca5df2973756aa612cb17246ef6020a68ff8d94671508987d373642f7a36"
+      },
+      {
+        "file": "special_tokens_map.json",
+        "bytes": 96,
+        "sha256": "4ad09c72922c015ba04f09eabebe38fb34ecb721ca712922c62038eaf2d0bc61"
+      },
+      {
+        "file": "config.json",
+        "bytes": 556,
+        "sha256": "471759d8e575fecbd89217c6cad3ef1b81ff0b0bae7dabd67264c9fde8ca1dba"
+      },
+      {
+        "file": "generation_config.json",
+        "bytes": 137,
+        "sha256": "c5c8961ed243834883fb4e45e8850d3873d6100fde97817f59d275a90eba269d"
+      },
+      {
+        "file": "README.md",
+        "bytes": 676,
+        "sha256": "841f4daba14c0ae75ebffa8c4732110a880e5151e2989483f270e785a309625e"
+      },
+      {
+        "file": "pytorch_model.bin.index.json",
+        "bytes": 26788,
+        "sha256": "07ca8edea996b6c3274395fdb2b6c9108f2ffdd610ae55e35c126c21a9d535b1"
+      },
+      {
+        "file": "tokenizer_config.json",
+        "bytes": 335,
+        "sha256": "9001b39aa6fb73bf43f76b2bef76a1fcada0b1b5eef73febf93d659a337ac3a8"
+      },
+      {
+        "file": "tokenizer.model",
+        "bytes": 499723,
+        "sha256": "9e556afd44213b6bd1be2b850ebbbd98f5481437a8021afaf58ee7fb1818d347"
+      },
+      {
+        "file": "pytorch_model-00003-of-00003.bin",
+        "bytes": 7181006073,
+        "sha256": "bfd74f92030ae9d8ae98b5bd467ddb379ba919753bbd8705177e141979636cf3"
+      },
+      {
+        "file": "pytorch_model-00002-of-00003.bin",
+        "bytes": 9894799542,
+        "sha256": "33bcd734487061e7d801b43d7e1d72aa6b3bce2c3f5de6ae209f88c8433962cb"
+      },
+      {
+        "file": "pytorch_model-00001-of-00003.bin",
+        "bytes": 9878004434,
+        "sha256": "c3f2585b8a77a6b5a2b402f7fb898b072e96b0cb3a8cbe935b71704f4a057a81"
+      }
+    ]
+  },
+  "identity_sha256": "b3019bf940e857c58a838e2eba543c705705aa8f37c8600b81914712e517263a"
+}

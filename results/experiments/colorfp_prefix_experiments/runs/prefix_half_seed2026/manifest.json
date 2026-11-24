@@ -1,0 +1,167 @@
+{
+  "config": {
+    "version": "colorfp-prefix-full-v1",
+    "dataset_dir": "/home/lihe/dataset/POGER/data/multiclass",
+    "prompt_mode": "prefix",
+    "prefix_words": 50,
+    "original_prompts": null,
+    "seed": 2026,
+    "hash_key": 15485863,
+    "delta": 2.0,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "min_new_tokens": 0,
+    "max_prompt_tokens": 512,
+    "min_detection_tokens": 20,
+    "max_words": 350,
+    "threshold_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0
+    ],
+    "fingerprints": {
+      "3": {
+        "gpt2-xl": "110",
+        "Llama-2-13b-chat-hf": "101",
+        "vicuna-13b-v1.5": "011"
+      },
+      "5": {
+        "gpt2-xl": "11100",
+        "gpt-j-6b": "11010",
+        "Llama-2-13b-chat-hf": "11001",
+        "vicuna-13b-v1.5": "01101",
+        "alpaca-7b": "10101"
+      }
+    },
+    "models": {
+      "gpt2-xl": {
+        "path": "/home/lihe/models/gpt2-xl",
+        "repo": "openai-community/gpt2-xl",
+        "revision": "local",
+        "tokenizer": "auto"
+      },
+      "gpt-j-6b": {
+        "path": "/home/lihe/models/gpt-j-6b",
+        "repo": "EleutherAI/gpt-j-6b",
+        "revision": "float16",
+        "tokenizer": "auto"
+      },
+      "Llama-2-13b-chat-hf": {
+        "path": "/home/lihe/models/Llama-2-13b-chat-hf",
+        "repo": "NousResearch/Llama-2-13b-chat-hf",
+        "revision": "main",
+        "tokenizer": "llama",
+        "note": "Public mirror of the Llama-2-13b-chat weights; POGER names meta-llama/Llama-2-13b-chat-hf."
+      },
+      "vicuna-13b-v1.5": {
+        "path": "/home/lihe/models/vicuna-13b-v1.5",
+        "repo": "lmsys/vicuna-13b-v1.5",
+        "revision": "main",
+        "tokenizer": "llama"
+      },
+      "alpaca-7b": {
+        "path": "/home/lihe/models/alpaca-native",
+        "repo": "chavinlo/alpaca-native",
+        "revision": "main",
+        "tokenizer": "llama",
+        "note": "Public Alpaca checkpoint candidate; POGER only specifies /path/to/alpaca-7b and does not identify its exact checkpoint."
+      }
+    },
+    "watermark_variant": "prefix_half",
+    "context_width": 1,
+    "partition_cache_size": 128,
+    "effective_bits": {
+      "3": 2,
+      "5": 3
+    }
+  },
+  "dataset_sha256": {
+    "train": "8072cf7439bb4464857839eedac6b1edab70a45c5c410b938ebf73b52a6f04f0",
+    "val": "1e4a99f251aae32a523785d0e4e9dffd7869578d709f4bae0d21fa95365bf275",
+    "test": "e7230f491443aa25eb1a80a4a1895123bdefa5f38291b347c58c33f0c4a8142f"
+  },
+  "code_sha256": {
+    "watermark/colorfp/colorfp.py": "d749b29693913932f86f762efe04865bff207b3584e4a910a15942c7308b13dc",
+    "watermark/colorfp/attribution.py": "0d3374620a5a1a0c65e3d36de2829bc26557b518d78ac8a6385d6d8655c3254b",
+    "colorfp_experiments/run.py": "fadc697b995eb8d6dbad8fd3e43a732ed3801e29ee26bc364b50e5bad44f82d8",
+    "colorfp_experiments/data.py": "82a97d0d9067bd12dfb792823df445377814ab6aab690fe616168f22a92992a7",
+    "colorfp_experiments/metrics.py": "67763245e0b4354b28045c694ac6999fc4db2d5f8700c996a1a30e59e4236d20",
+    "colorfp_prefix_experiments/adapter.py": "29683749b44eabcc76f71c2d2370adfde7169a2e73316452c3b73f81db4189f6",
+    "watermark/colorfp_prefix/colorfp_prefix.py": "602e98e38d9913b625630eea5898ad29ce5c06d41f8b4377b04ab88e14da6946",
+    "config/ColorFPPrefix.json": "6f318e5d2eb56a87f18717c7111378b35beb0787412c899b25df578a4f4e2aee"
+  },
+  "groups_sha256": "225539751fdaab86c5fd755dd23d9c7867001d845b93b3928c5fe42ca3ad7d13",
+  "limit_groups": null,
+  "prompt_protocol": "human-prefix-continuation",
+  "exact_paper_reproduction": false,
+  "differences": [
+    "Original ColorFP generation seeds, bias settings and raw outputs were not released.",
+    "POGER does not specify the exact Alpaca checkpoint; a documented public candidate is used.",
+    "The Llama-2 mirror's orphan added <pad> token is excluded by loading its original SentencePiece vocabulary.",
+    "Refusal detection is an explicit heuristic, not the unpublished original filter.",
+    "Prompt/group IDs are inferred from validated contiguous blocks of eight rows.",
+    "Original questions are absent; the first 50 words of the human answer are used as continuation prompts."
+  ],
+  "split_counts": {
+    "train": {
+      "groups": 929,
+      "sources": {
+        "Quora-SAID": 306,
+        "ELI5": 268,
+        "IELTS": 153,
+        "BBC-News": 202
+      }
+    },
+    "val": {
+      "groups": 265,
+      "sources": {
+        "BBC-News": 57,
+        "IELTS": 43,
+        "Quora-SAID": 88,
+        "ELI5": 77
+      }
+    },
+    "test": {
+      "groups": 132,
+      "sources": {
+        "Quora-SAID": 43,
+        "BBC-News": 29,
+        "IELTS": 22,
+        "ELI5": 38
+      }
+    }
+  },
+  "run_id": "fe1e5c63e523df273387f9b18eeb11a10a9ddc1a941221360bdb96d3bb18a120"
+}

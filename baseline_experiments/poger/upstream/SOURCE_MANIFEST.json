@@ -1,0 +1,78 @@
+{
+  "repository": "https://github.com/ICTMCG/POGER",
+  "commit": "1ce3eebf5ef254c38680fd06cb9e38a3fc6503a6",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "POGER/dataloader.py",
+      "sha256": "5ba04682ba5e89e9d21cd0e0757dfcecf981cbc53527bdb52e5e0e936164a243"
+    },
+    {
+      "path": "POGER/main.py",
+      "sha256": "92e82b6afc233514171334b9419690646e9d53aa5a4b686f4d43c841487a0257"
+    },
+    {
+      "path": "POGER/model/poger.py",
+      "sha256": "9127aed9b3d77f5f3940f8d264791c17d3ca04872008f2462d983499e27b3b17"
+    },
+    {
+      "path": "POGER/model/poger_mix.py",
+      "sha256": "73cef72c806b5ab4c937448f84849cbe243887085ef5ad1b67b400f44a9c45db"
+    },
+    {
+      "path": "POGER/model/poger_mix_wo_context.py",
+      "sha256": "75ac6d282f4ac1adba5f6c97bb832c505017a59f6ba6472bb98fcba3dc2585bd"
+    },
+    {
+      "path": "POGER/model/poger_wo_context.py",
+      "sha256": "c6e1a83f7187adb8008324b19f3009a9d64cf0ca0ff901730051b5fd042c22de"
+    },
+    {
+      "path": "POGER/utils/functions.py",
+      "sha256": "8486f92c8b09080d25cc43c5280bb4fb820892bfe5258f72bc8dff2ec5e23133"
+    },
+    {
+      "path": "POGER/utils/trainer.py",
+      "sha256": "ef079dea15098fd8e79e7ba694db6a721c321c8db1d5631bc6655c87c66114ee"
+    },
+    {
+      "path": "POGER/utils/utils.py",
+      "sha256": "52e5579bb25d794daa932401c17124a5b40aeeb135c2becc9c6f0d1021b11474"
+    },
+    {
+      "path": "README.md",
+      "sha256": "71dc5d00b816f30bbf06c383d480c7eaa7c199e5564f65ed900c9553f100ae2e"
+    },
+    {
+      "path": "get_feature/get_poger_feature.py",
+      "sha256": "4904e7cb168b0cb9c7610a740d991c377ae86df23b77ba7589631202c829063a"
+    },
+    {
+      "path": "get_feature/get_poger_mix_feature.py",
+      "sha256": "f04662592f1878a34f8efd31b59f6ea812b01beb08cc3bedf9482b7d698f393d"
+    },
+    {
+      "path": "get_feature/get_true_prob/backend_api.py",
+      "sha256": "819e959671327a6f8d8c9b9f3f92dfe19e1b590f9ce9e74504f5d7854a72f5f4"
+    },
+    {
+      "path": "get_feature/get_true_prob/backend_model.py",
+      "sha256": "84a33cdf2765515103b41b7e54270a9feea33d02918575dd902abcf46ab5d510"
+    },
+    {
+      "path": "get_feature/get_true_prob/backend_utils.py",
+      "sha256": "f470f42761ce863e6b3f3fbbc2122069c5be52bec5728cf69c8ce3e6e2527f8f"
+    },
+    {
+      "path": "get_feature/get_true_prob/get_true_prob.py",
+      "sha256": "4ac0230801abd3d9a3ef9d808bee276c6b382f814ed821c3aef672ed3734ebcd"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "5b1f02684a00983d863fe3a9de58b61d55140079b70e8d3b687ea39acf077de0"
+    }
+  ]
+}

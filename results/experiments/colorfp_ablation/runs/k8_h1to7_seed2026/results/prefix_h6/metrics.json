@@ -1,0 +1,167 @@
+{
+  "method": "prefix",
+  "active_bits": 6,
+  "threshold": 0.25,
+  "test": {
+    "classes": {
+      "gpt2-xl": {
+        "precision": 1.0,
+        "recall": 0.95,
+        "f1": 0.9743589743589743,
+        "support": 40,
+        "tp": 38,
+        "fp": 0,
+        "fn": 2
+      },
+      "gpt-j-6b": {
+        "precision": 1.0,
+        "recall": 0.975,
+        "f1": 0.9873417721518988,
+        "support": 40,
+        "tp": 39,
+        "fp": 0,
+        "fn": 1
+      },
+      "Llama-2-13b-chat-hf": {
+        "precision": 1.0,
+        "recall": 0.525,
+        "f1": 0.6885245901639344,
+        "support": 40,
+        "tp": 21,
+        "fp": 0,
+        "fn": 19
+      },
+      "vicuna-13b-v1.5": {
+        "precision": 1.0,
+        "recall": 0.425,
+        "f1": 0.5964912280701754,
+        "support": 40,
+        "tp": 17,
+        "fp": 0,
+        "fn": 23
+      },
+      "alpaca-7b": {
+        "precision": 1.0,
+        "recall": 0.35,
+        "f1": 0.5185185185185185,
+        "support": 40,
+        "tp": 14,
+        "fp": 0,
+        "fn": 26
+      }
+    },
+    "macro_f1": 0.7530470166527004,
+    "accuracy": 0.645,
+    "coverage": 0.645,
+    "num_samples": 200,
+    "rejections": {
+      "__unattributed__": 68,
+      "__insufficient_evidence__": 3
+    },
+    "confusion_matrix": {
+      "gpt2-xl": {
+        "gpt2-xl": 38,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 0,
+        "__unattributed__": 2,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      },
+      "gpt-j-6b": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 39,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 0,
+        "__unattributed__": 1,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      },
+      "Llama-2-13b-chat-hf": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 21,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 0,
+        "__unattributed__": 18,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 1
+      },
+      "vicuna-13b-v1.5": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 17,
+        "alpaca-7b": 0,
+        "__unattributed__": 21,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 2
+      },
+      "alpaca-7b": {
+        "gpt2-xl": 0,
+        "gpt-j-6b": 0,
+        "Llama-2-13b-chat-hf": 0,
+        "vicuna-13b-v1.5": 0,
+        "alpaca-7b": 14,
+        "__unattributed__": 26,
+        "__ambiguous__": 0,
+        "__insufficient_evidence__": 0
+      }
+    }
+  },
+  "ppl": {
+    "macro_geometric_ppl": 10.470139909319208,
+    "per_model": {
+      "gpt2-xl": {
+        "nll_sum": 35080.41159057617,
+        "tokens": 10070,
+        "mean_nll": 3.483655570067147,
+        "ppl": 32.578598011548195,
+        "texts": 40,
+        "mean_generated_tokens": 251.75
+      },
+      "gpt-j-6b": {
+        "nll_sum": 35561.39288330078,
+        "tokens": 10164,
+        "mean_nll": 3.498759630391655,
+        "ppl": 33.07440202232589,
+        "texts": 40,
+        "mean_generated_tokens": 254.1
+      },
+      "Llama-2-13b-chat-hf": {
+        "nll_sum": 13557.325086593628,
+        "tokens": 7906,
+        "mean_nll": 1.714814708650851,
+        "ppl": 5.5556460038414075,
+        "texts": 40,
+        "mean_generated_tokens": 197.65
+      },
+      "vicuna-13b-v1.5": {
+        "nll_sum": 11591.032487869263,
+        "tokens": 7309,
+        "mean_nll": 1.585857502786874,
+        "ppl": 4.883477178879027,
+        "texts": 40,
+        "mean_generated_tokens": 182.725
+      },
+      "alpaca-7b": {
+        "nll_sum": 11333.402072906494,
+        "tokens": 7765,
+        "mean_nll": 1.4595495264528646,
+        "ppl": 4.304020244313524,
+        "texts": 40,
+        "mean_generated_tokens": 194.125
+      }
+    },
+    "definition": "exp(mean over models of each model token-weighted test NLL)"
+  },
+  "codebook": {
+    "gpt2-xl": "01011111",
+    "gpt-j-6b": "11101011",
+    "Llama-2-13b-chat-hf": "10111110",
+    "vicuna-13b-v1.5": "11110101",
+    "alpaca-7b": "01111011"
+  }
+}

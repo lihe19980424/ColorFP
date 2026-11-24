@@ -1,0 +1,8 @@
+{
+  "full_cohorts_verified": true,
+  "thresholds_from_clean_validation_only": true,
+  "pair_group_source_model_prompt_identity_verified": true,
+  "no_attack_outcome_filtering": true,
+  "failed_attacks_retained_as_failures": true,
+  "all_metrics_from_saved_predictions": true
+}

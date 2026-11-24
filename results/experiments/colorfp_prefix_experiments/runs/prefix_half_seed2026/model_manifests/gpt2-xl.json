@@ -1,0 +1,19 @@
+{
+  "run_id": "fe1e5c63e523df273387f9b18eeb11a10a9ddc1a941221360bdb96d3bb18a120",
+  "model_id": "gpt2-xl",
+  "dtype": "float16",
+  "batch_size": 8,
+  "torch": "2.5.1+cu124",
+  "device": "NVIDIA A800 80GB PCIe",
+  "weights": {
+    "path": "/home/lihe/models/gpt2-xl",
+    "files": [
+      {
+        "name": "pytorch_model.bin",
+        "size": 6431878936,
+        "mtime_ns": 1740794182243177563
+      }
+    ]
+  },
+  "identity_sha256": "296679a47d9e1bbd2de74221423385bbb01dedb0daa0b069d145d99ddf2bc8ae"
+}

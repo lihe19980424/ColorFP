@@ -1,0 +1,174 @@
+{
+  "parent_run": "/home/lihe/MarkLLM/colorfp_experiments/runs/poger_prefix50_seed2026",
+  "parent_run_id": "11dc4646db0233f1e846d8d351d2b757366bfee39a4e344f92d3877365751d43",
+  "parent_manifest_sha256": "3d84e7397fc872bc23147cf373fa1fc58aafde0fe3f71b6f896db721f6ff48e3",
+  "protocol": {
+    "version": "colorfp-ood-v1",
+    "protocol_label": "续写协议复现",
+    "official_data": "/home/lihe/dataset/POGER/data/OOD",
+    "settings": [
+      "5",
+      "3"
+    ],
+    "domains": {
+      "QA": [
+        "Quora-SAID",
+        "ELI5"
+      ],
+      "Writing": [
+        "IELTS",
+        "BBC-News"
+      ]
+    },
+    "directions": {
+      "QA2W": {
+        "source": "QA",
+        "target": "Writing",
+        "expected_groups": {
+          "train": 574,
+          "val": 165,
+          "test": 51
+        }
+      },
+      "W2QA": {
+        "source": "Writing",
+        "target": "QA",
+        "expected_groups": {
+          "train": 355,
+          "val": 100,
+          "test": 81
+        }
+      }
+    },
+    "threshold_policy": "inherit grid and tie break; calibrate exclusively on source-domain validation; lock before target test evaluation",
+    "in_distribution_reference": "pooled QA+Writing validation calibration and pooled QA+Writing test Macro-F1 from the parent experiment",
+    "relative_change_formula": "100 * (OOD_F1 - InDist_F1) / InDist_F1",
+    "fixed_threshold_control": 4.0,
+    "primary_setting": "5",
+    "supplementary_setting": "3"
+  },
+  "generation_config": {
+    "version": "colorfp-poger-v1",
+    "dataset_dir": "/home/lihe/dataset/POGER/data/multiclass",
+    "prompt_mode": "prefix",
+    "prefix_words": 50,
+    "original_prompts": null,
+    "seed": 2026,
+    "hash_key": 15485863,
+    "delta": 2.0,
+    "temperature": 1.0,
+    "top_k": 0,
+    "top_p": 1.0,
+    "max_new_tokens": 256,
+    "min_new_tokens": 0,
+    "max_prompt_tokens": 512,
+    "min_detection_tokens": 20,
+    "max_words": 350,
+    "threshold_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      1.25,
+      1.5,
+      1.75,
+      2.0,
+      2.25,
+      2.5,
+      2.75,
+      3.0,
+      3.25,
+      3.5,
+      3.75,
+      4.0,
+      4.25,
+      4.5,
+      4.75,
+      5.0,
+      5.25,
+      5.5,
+      5.75,
+      6.0,
+      6.25,
+      6.5,
+      6.75,
+      7.0,
+      7.25,
+      7.5,
+      7.75,
+      8.0
+    ],
+    "fingerprints": {
+      "3": {
+        "gpt2-xl": "110",
+        "Llama-2-13b-chat-hf": "101",
+        "vicuna-13b-v1.5": "011"
+      },
+      "5": {
+        "gpt2-xl": "11100",
+        "gpt-j-6b": "11010",
+        "Llama-2-13b-chat-hf": "11001",
+        "vicuna-13b-v1.5": "01101",
+        "alpaca-7b": "10101"
+      }
+    },
+    "models": {
+      "gpt2-xl": {
+        "path": "/home/lihe/models/gpt2-xl",
+        "repo": "openai-community/gpt2-xl",
+        "revision": "local",
+        "tokenizer": "auto"
+      },
+      "gpt-j-6b": {
+        "path": "/home/lihe/models/gpt-j-6b",
+        "repo": "EleutherAI/gpt-j-6b",
+        "revision": "float16",
+        "tokenizer": "auto"
+      },
+      "Llama-2-13b-chat-hf": {
+        "path": "/home/lihe/models/Llama-2-13b-chat-hf",
+        "repo": "NousResearch/Llama-2-13b-chat-hf",
+        "revision": "main",
+        "tokenizer": "llama",
+        "note": "Public mirror of the Llama-2-13b-chat weights; POGER names meta-llama/Llama-2-13b-chat-hf."
+      },
+      "vicuna-13b-v1.5": {
+        "path": "/home/lihe/models/vicuna-13b-v1.5",
+        "repo": "lmsys/vicuna-13b-v1.5",
+        "revision": "main",
+        "tokenizer": "llama"
+      },
+      "alpaca-7b": {
+        "path": "/home/lihe/models/alpaca-native",
+        "repo": "chavinlo/alpaca-native",
+        "revision": "main",
+        "tokenizer": "llama",
+        "note": "Public Alpaca checkpoint candidate; POGER only specifies /path/to/alpaca-7b and does not identify its exact checkpoint."
+      }
+    }
+  },
+  "input_sha256": {
+    "/home/lihe/dataset/POGER/data/OOD/QA2W/train.jsonl": "9e4d65278edde5eaa942a3a37840b03b066e7a4e1e11091a45f33c0d5c70eed6",
+    "/home/lihe/dataset/POGER/data/OOD/QA2W/val.jsonl": "0d4838a5fca8faf8cdb0b5281d17f16245101491236ff7b00842a761ab4e2b1c",
+    "/home/lihe/dataset/POGER/data/OOD/QA2W/test.jsonl": "bf727a8f9841a076bd3e4259972fc09f7ed03a7471a25ec03a6298fdf842cac5",
+    "/home/lihe/dataset/POGER/data/OOD/W2QA/train.jsonl": "8941ac4394e0a58490a1be6a32376f50acbedccb5a0468feea621918d3993682",
+    "/home/lihe/dataset/POGER/data/OOD/W2QA/val.jsonl": "36054d7ad44d31192014594e96fc7de9c58bbe4011fae352f70fa6f5d534ea56",
+    "/home/lihe/dataset/POGER/data/OOD/W2QA/test.jsonl": "bba53cdf9e1b917820b732056e6a32a57b04c04b885ca1c7a7db5081fc9e4126",
+    "/home/lihe/MarkLLM/colorfp_experiments/runs/poger_prefix50_seed2026/scores/5/val.jsonl": "77ebbc1f03df731ca87c7d1d155c600d34fb6d8e3453ce53dd146d074a279896",
+    "/home/lihe/MarkLLM/colorfp_experiments/runs/poger_prefix50_seed2026/scores/5/test.jsonl": "5cf9b20cb66e82c0b8a5929923aea9bb9746bf9c4a375d90ea82afb55f664cd0",
+    "/home/lihe/MarkLLM/colorfp_experiments/runs/poger_prefix50_seed2026/scores/3/val.jsonl": "bf8c8c7dc360ac0819dd86c75647e2d290139f5d6406f08e15ef4cab14bb504d",
+    "/home/lihe/MarkLLM/colorfp_experiments/runs/poger_prefix50_seed2026/scores/3/test.jsonl": "b66f4e97116c2c1f2eab5b127ef38b181a1eb36cedf27d8addddccc472cb81f0"
+  },
+  "ood_code_sha256": "dba921138a3e472931e3f5e36e4cb6ed8827b25ee312fc7a33bef2d24b4dc9a7",
+  "parent_code_sha256": {
+    "watermark/colorfp/colorfp.py": "d749b29693913932f86f762efe04865bff207b3584e4a910a15942c7308b13dc",
+    "watermark/colorfp/attribution.py": "0d3374620a5a1a0c65e3d36de2829bc26557b518d78ac8a6385d6d8655c3254b",
+    "colorfp_experiments/run.py": "fadc697b995eb8d6dbad8fd3e43a732ed3801e29ee26bc364b50e5bad44f82d8",
+    "colorfp_experiments/data.py": "82a97d0d9067bd12dfb792823df445377814ab6aab690fe616168f22a92992a7",
+    "colorfp_experiments/metrics.py": "67763245e0b4354b28045c694ac6999fc4db2d5f8700c996a1a30e59e4236d20"
+  },
+  "dataset_mapping_sha256": "469ce8a2a6809a8fc059e0bb1de453f4042d27e0ee85a1450570b38e7d57294c",
+  "protocol_label": "续写协议复现",
+  "run_id": "2e4dbf2a0738f00da48b8ee88cd08c0180009dd274e21b0e9f1a128764c414a4"
+}

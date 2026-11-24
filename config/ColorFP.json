@@ -1,0 +1,17 @@
+{
+    "algorithm_name": "ColorFP",
+    "num_bits": 3,
+    "num_models": 3,
+    "fingerprint": "110",
+    "fingerprint_registry": {
+        "model_a": "110",
+        "model_b": "101",
+        "model_c": "011"
+    },
+    "delta": 2,
+    "hash_key": 15485863,
+    "z_threshold": 4,
+    "min_tokens": 20,
+    "temperature_inner": 1,
+    "exclude_special_tokens": true
+}
