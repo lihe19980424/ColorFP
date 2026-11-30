@@ -1,0 +1,58 @@
+{
+  "protocol_sha256": "d91d2d26f7cef466b58a736f83220de9db6d35fa591e52afad49dcd7d8904fdb",
+  "data_manifest_sha256": "a57a1419a0e06bf5e92f72e0ee9d7639c994c3688353b9f5827698a6b32be21f",
+  "torch": "2.6.0+cu124",
+  "transformers": "4.56.1",
+  "groups": 1200,
+  "models": {
+    "minicpm4.1-8b": {
+      "model": "minicpm4.1-8b",
+      "tokenizer_class": "LlamaTokenizerFast",
+      "tokenizer_size": 73448,
+      "text_vocab_size": 73448,
+      "special_ids": 10,
+      "partition": {
+        "version": "colorfp-fixed-v1",
+        "partition_id": "c2b3f3ef449cdacbfee1b155d19e3eb4600c0c9d61bc17047563a4e215921fcc",
+        "tokenizer_id": "f9e88c852a64c8d1c8f1fce1ac59c9eeeebabbf3b37e5b49ecad893ba0522d4b",
+        "torch_version": "2.6.0+cu124",
+        "num_bits": 8,
+        "vocab_size": 73448,
+        "eligible_vocab_size": 73438,
+        "color_sizes": [
+          36719,
+          4590,
+          4590,
+          4590,
+          4590,
+          4590,
+          4590,
+          4590,
+          4589
+        ],
+        "gamma": [
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.06248808518750511
+        ]
+      },
+      "prompt_template_sample": "<|im_start|> user\nRespond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.\n\nResearch on text provenance requires careful experiments.<|im_end|> \n<|im_start|> assistant\n<think>\n\n</think>\n",
+      "thinking_enabled": false,
+      "max_prompt_tokens": 1180,
+      "min_prompt_tokens": 69,
+      "max_prompt_tokens_by_source": {
+        "ELI5": 138,
+        "Quora": 126,
+        "IELTS": 199,
+        "XSum": 1180
+      },
+      "checked_groups": 1200,
+      "task_and_reference_tokenization_sha256": "74e2cc96f6a605b494b13a26276c90e1571ac28e36cc9e3936f7cd745b68b13a"
+    }
+  }
+}

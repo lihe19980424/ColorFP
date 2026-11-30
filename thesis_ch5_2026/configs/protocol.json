@@ -1,0 +1,171 @@
+{
+  "version": "thesis-ch5-original-prompts-v2",
+  "dataset_dir": "${DATA_ROOT}/POGER/data/multiclass",
+  "ood_dir": "${DATA_ROOT}/POGER/data/OOD",
+  "models": {
+    "qwen3.5-9b": {
+      "repo": "Qwen/Qwen3.5-9B",
+      "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "path": "${MODEL_ROOT}/Qwen3.5-9B",
+      "loader": "qwen3_5"
+    },
+    "minicpm4.1-8b": {
+      "repo": "openbmb/MiniCPM4.1-8B",
+      "revision": "3a8dfed9c79a45e07dbff95bcd49d792343fa1a3",
+      "path": "${MODEL_ROOT}/MiniCPM4.1-8B",
+      "loader": "auto_remote"
+    },
+    "ministral3-8b": {
+      "repo": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "revision": "d40f110f82a70883b65f31703768e8a5eec8abce",
+      "path": "${MODEL_ROOT}/Ministral-3-8B-Instruct-2512-BF16",
+      "loader": "mistral3"
+    },
+    "glm4-9b": {
+      "repo": "zai-org/GLM-4-9B-0414",
+      "revision": "645b8482494e31b6b752272bf7f7f273ef0f3caf",
+      "path": "${MODEL_ROOT}/GLM-4-9B-0414",
+      "loader": "auto"
+    },
+    "phi4-mini": {
+      "repo": "microsoft/Phi-4-mini-instruct",
+      "revision": "cfbefacb99257ffa30c83adab238a50856ac3083",
+      "path": "${MODEL_ROOT}/Phi-4-mini-instruct",
+      "loader": "auto"
+    }
+  },
+  "settings": {
+    "3": [
+      "qwen3.5-9b",
+      "minicpm4.1-8b",
+      "ministral3-8b"
+    ],
+    "5": [
+      "qwen3.5-9b",
+      "minicpm4.1-8b",
+      "ministral3-8b",
+      "glm4-9b",
+      "phi4-mini"
+    ]
+  },
+  "prompt_protocol": "authentic-questions-and-explicit-tasks",
+  "instruction": "Respond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.",
+  "codebook_seed": 2026,
+  "partition_seed": 15485863,
+  "num_bits": 8,
+  "active_bits": 4,
+  "delta": 2.0,
+  "generation_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "temperature": 1.0,
+  "top_k": 0,
+  "top_p": 1.0,
+  "max_new_tokens": 256,
+  "max_prompt_tokens": 2048,
+  "batch_size": 4,
+  "dtype": "bfloat16",
+  "min_detection_tokens": 20,
+  "context_width": 1,
+  "prefix_partition_cache_size": 32,
+  "threshold_grid": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1,
+    1.25,
+    1.5,
+    1.75,
+    2,
+    2.25,
+    2.5,
+    2.75,
+    3,
+    3.25,
+    3.5,
+    3.75,
+    4,
+    4.25,
+    4.5,
+    4.75,
+    5,
+    5.25,
+    5.5,
+    5.75,
+    6,
+    6.25,
+    6.5,
+    6.75,
+    7,
+    7.25,
+    7.5,
+    7.75,
+    8,
+    9,
+    10,
+    12
+  ],
+  "rejection_fpr_target": 0.01,
+  "attack_ratios": [
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "attack_seed": 2026,
+  "ablation_weights": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "ablation_val_groups_per_source": 5,
+  "ablation_test_groups_per_source": 10,
+  "bootstrap_replicates": 1000,
+  "proxy_models": {
+    "qwen2.5-7b": {
+      "path": "${MODEL_ROOT}/Qwen2.5-7B",
+      "repo": "Qwen/Qwen2.5-7B",
+      "tokenizer": "auto"
+    },
+    "llama3-8b": {
+      "path": "${MODEL_ROOT}/Meta-Llama-3-8B-Instruct",
+      "repo": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "tokenizer": "auto"
+    }
+  },
+  "source_group_counts": {
+    "train": 210,
+    "val": 60,
+    "test": 30
+  },
+  "sources": {
+    "ELI5": {
+      "path": "${DATA_ROOT}/POGER_prompt_sources/eli5_hc3/reddit_eli5.jsonl",
+      "repo": "Hello-SimpleAI/HC3",
+      "revision": "4d0ff18143b5a7e1b1e79beb540c04549d1e59d3"
+    },
+    "Quora": {
+      "path": "${DATA_ROOT}/POGER_prompt_sources/quora/Quora-QuAD.jsonl",
+      "repo": "toughdata/quora-question-answer-dataset",
+      "revision": "359cbfa702e23902bd5efd769370e016702056a1"
+    },
+    "IELTS": {
+      "path": "${DATA_ROOT}/POGER_prompt_sources/ielts_prompt/ielts_essay_evaluation_human_feedback.csv",
+      "repo": "chillies/IELTS_essay_human_feedback",
+      "revision": "6dafdca5338a88ef93c9aa710ede5f68312c3ae5"
+    },
+    "XSum": {
+      "path": "${DATA_ROOT}/XSum/data",
+      "repo": "EdinburghNLP/xsum",
+      "revision": "existing local official split parquet; full local file checksums recorded"
+    }
+  }
+}

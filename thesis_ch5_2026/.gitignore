@@ -1,0 +1,11 @@
+/data/
+/runs/
+/logs/
+/status/
+/results/smoke_audit.json
+*.lock
+*.pid
+*.pt
+*.npy
+*.npz
+__pycache__/

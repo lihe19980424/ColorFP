@@ -1,0 +1,5631 @@
+{
+  "threshold_policy": "frozen clean validation; no attack calibration",
+  "failure_policy": "counted as rejected errors",
+  "budget": "whitespace-separated original words",
+  "results": {
+    "fixed/3/insertion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.20833333333333334,
+              "f1": 0.3448275862068966,
+              "support": 120,
+              "tp": 25,
+              "fp": 0,
+              "fn": 95
+            }
+          },
+          "macro_f1": 0.14160919540229885,
+          "accuracy": 0.08333333333333333,
+          "coverage": 0.08333333333333333,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 330
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 5,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 25,
+              "__unattributed__": 95,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/insertion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.058333333333333334,
+              "f1": 0.11023622047244094,
+              "support": 120,
+              "tp": 7,
+              "fp": 0,
+              "fn": 113
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.15833333333333333,
+              "f1": 0.2733812949640288,
+              "support": 120,
+              "tp": 19,
+              "fp": 0,
+              "fn": 101
+            }
+          },
+          "macro_f1": 0.1278725051454899,
+          "accuracy": 0.07222222222222222,
+          "coverage": 0.07222222222222222,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 334
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 7,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 19,
+              "__unattributed__": 101,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/insertion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.10833333333333334,
+              "f1": 0.19548872180451127,
+              "support": 120,
+              "tp": 13,
+              "fp": 0,
+              "fn": 107
+            }
+          },
+          "macro_f1": 0.0760918690168043,
+          "accuracy": 0.041666666666666664,
+          "coverage": 0.041666666666666664,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 345
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 2,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 13,
+              "__unattributed__": 107,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/insertion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.025,
+              "f1": 0.04878048780487805,
+              "support": 120,
+              "tp": 3,
+              "fp": 0,
+              "fn": 117
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.08333333333333333,
+              "f1": 0.15384615384615385,
+              "support": 120,
+              "tp": 10,
+              "fp": 0,
+              "fn": 110
+            }
+          },
+          "macro_f1": 0.0675422138836773,
+          "accuracy": 0.03611111111111111,
+          "coverage": 0.03611111111111111,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 347
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 3,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 10,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/insertion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            }
+          },
+          "macro_f1": 0.0471763085399449,
+          "accuracy": 0.025,
+          "coverage": 0.025,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 351
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 8,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/deletion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.9166666666666666,
+              "recall": 0.09166666666666666,
+              "f1": 0.16666666666666666,
+              "support": 120,
+              "tp": 11,
+              "fp": 1,
+              "fn": 109
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.26666666666666666,
+              "f1": 0.42105263157894735,
+              "support": 120,
+              "tp": 32,
+              "fp": 0,
+              "fn": 88
+            }
+          },
+          "macro_f1": 0.195906432748538,
+          "accuracy": 0.11944444444444445,
+          "coverage": 0.12222222222222222,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 316
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 11,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 109,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 32,
+              "__unattributed__": 88,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/deletion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.3333333333333333,
+              "support": 120,
+              "tp": 24,
+              "fp": 0,
+              "fn": 96
+            }
+          },
+          "macro_f1": 0.13777777777777778,
+          "accuracy": 0.08055555555555556,
+          "coverage": 0.08055555555555556,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 331
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 5,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 24,
+              "__unattributed__": 96,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/deletion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.16666666666666666,
+              "f1": 0.2857142857142857,
+              "support": 120,
+              "tp": 20,
+              "fp": 0,
+              "fn": 100
+            }
+          },
+          "macro_f1": 0.1219047619047619,
+          "accuracy": 0.06944444444444445,
+          "coverage": 0.06944444444444445,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 335
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 5,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 20,
+              "__unattributed__": 100,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/deletion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.025,
+              "f1": 0.04878048780487805,
+              "support": 120,
+              "tp": 3,
+              "fp": 0,
+              "fn": 117
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            }
+          },
+          "macro_f1": 0.08591190389515835,
+          "accuracy": 0.04722222222222222,
+          "coverage": 0.04722222222222222,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 343
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 3,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 14,
+              "__unattributed__": 106,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/deletion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.025,
+              "f1": 0.04878048780487805,
+              "support": 120,
+              "tp": 3,
+              "fp": 0,
+              "fn": 117
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            }
+          },
+          "macro_f1": 0.05792682926829268,
+          "accuracy": 0.030555555555555555,
+          "coverage": 0.030555555555555555,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 348,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 3,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 8,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/3/substitution/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.15833333333333333,
+              "f1": 0.2733812949640288,
+              "support": 120,
+              "tp": 19,
+              "fp": 0,
+              "fn": 101
+            }
+          },
+          "macro_f1": 0.13830340686128784,
+          "accuracy": 0.07777777777777778,
+          "coverage": 0.07777777777777778,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 330,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 8,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 19,
+              "__unattributed__": 101,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/3/substitution/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.15833333333333333,
+              "f1": 0.2733812949640288,
+              "support": 120,
+              "tp": 19,
+              "fp": 0,
+              "fn": 101
+            }
+          },
+          "macro_f1": 0.1177937649880096,
+          "accuracy": 0.06666666666666667,
+          "coverage": 0.06666666666666667,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 334,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 5,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 19,
+              "__unattributed__": 101,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/3/substitution/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.03333333333333333,
+              "f1": 0.06451612903225806,
+              "support": 120,
+              "tp": 4,
+              "fp": 0,
+              "fn": 116
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.15,
+              "f1": 0.2608695652173913,
+              "support": 120,
+              "tp": 18,
+              "fp": 0,
+              "fn": 102
+            }
+          },
+          "macro_f1": 0.10846189808321645,
+          "accuracy": 0.06111111111111111,
+          "coverage": 0.06111111111111111,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 336,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 4,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 116,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 18,
+              "__unattributed__": 102,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/3/substitution/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            }
+          },
+          "macro_f1": 0.0321763085399449,
+          "accuracy": 0.016666666666666666,
+          "coverage": 0.016666666666666666,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 352,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 5,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/3/substitution/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 1.25,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "f1": 0.09523809523809523,
+              "support": 120,
+              "tp": 6,
+              "fp": 0,
+              "fn": 114
+            }
+          },
+          "macro_f1": 0.03725567361930998,
+          "accuracy": 0.019444444444444445,
+          "coverage": 0.019444444444444445,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 351,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 6,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/5/insertion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "f1": 0.09523809523809523,
+              "support": 120,
+              "tp": 6,
+              "fp": 0,
+              "fn": 114
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.16666666666666666,
+              "f1": 0.2857142857142857,
+              "support": 120,
+              "tp": 20,
+              "fp": 0,
+              "fn": 100
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9838709677419355,
+              "recall": 0.5083333333333333,
+              "f1": 0.6703296703296703,
+              "support": 120,
+              "tp": 61,
+              "fp": 1,
+              "fn": 59
+            }
+          },
+          "macro_f1": 0.21025641025641023,
+          "accuracy": 0.145,
+          "coverage": 0.14666666666666667,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 512
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 6,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 20,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 100,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 61,
+              "__unattributed__": 59,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/insertion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.10833333333333334,
+              "f1": 0.19548872180451127,
+              "support": 120,
+              "tp": 13,
+              "fp": 0,
+              "fn": 107
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9649122807017544,
+              "recall": 0.4583333333333333,
+              "f1": 0.6214689265536724,
+              "support": 120,
+              "tp": 55,
+              "fp": 2,
+              "fn": 65
+            }
+          },
+          "macro_f1": 0.18269731479560367,
+          "accuracy": 0.12333333333333334,
+          "coverage": 0.12666666666666668,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 524
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 5,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 13,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 107,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 55,
+              "__unattributed__": 65,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/insertion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.09166666666666666,
+              "f1": 0.16793893129770993,
+              "support": 120,
+              "tp": 11,
+              "fp": 0,
+              "fn": 109
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9433962264150944,
+              "recall": 0.4166666666666667,
+              "f1": 0.5780346820809249,
+              "support": 120,
+              "tp": 50,
+              "fp": 3,
+              "fn": 70
+            }
+          },
+          "macro_f1": 0.15575209972490728,
+          "accuracy": 0.105,
+          "coverage": 0.11,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 534
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 2,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 2,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 11,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 109,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 50,
+              "__unattributed__": 70,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/insertion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.1,
+              "f1": 0.18181818181818182,
+              "support": 120,
+              "tp": 12,
+              "fp": 0,
+              "fn": 108
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.92,
+              "recall": 0.38333333333333336,
+              "f1": 0.5411764705882353,
+              "support": 120,
+              "tp": 46,
+              "fp": 4,
+              "fn": 74
+            }
+          },
+          "macro_f1": 0.15115630753046375,
+          "accuracy": 0.1,
+          "coverage": 0.10666666666666667,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 536
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 2,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 2,
+              "__unattributed__": 116,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 2,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 12,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 108,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 46,
+              "__unattributed__": 74,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/insertion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.08333333333333333,
+              "f1": 0.15384615384615385,
+              "support": 120,
+              "tp": 10,
+              "fp": 0,
+              "fn": 110
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9459459459459459,
+              "recall": 0.2916666666666667,
+              "f1": 0.445859872611465,
+              "support": 120,
+              "tp": 35,
+              "fp": 2,
+              "fn": 85
+            }
+          },
+          "macro_f1": 0.1232469904154907,
+          "accuracy": 0.07666666666666666,
+          "coverage": 0.08,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 552
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 10,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 35,
+              "__unattributed__": 85,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/deletion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.25833333333333336,
+              "f1": 0.4105960264900662,
+              "support": 120,
+              "tp": 31,
+              "fp": 0,
+              "fn": 89
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714285714285714,
+              "support": 120,
+              "tp": 48,
+              "fp": 0,
+              "fn": 72
+            }
+          },
+          "macro_f1": 0.23819596435984694,
+          "accuracy": 0.155,
+          "coverage": 0.155,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 507
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 14,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 106,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 31,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 89,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 48,
+              "__unattributed__": 72,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/deletion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.058333333333333334,
+              "f1": 0.11023622047244094,
+              "support": 120,
+              "tp": 7,
+              "fp": 0,
+              "fn": 113
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.24166666666666667,
+              "f1": 0.38926174496644295,
+              "support": 120,
+              "tp": 29,
+              "fp": 0,
+              "fn": 91
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.26666666666666666,
+              "f1": 0.42105263157894735,
+              "support": 120,
+              "tp": 32,
+              "fp": 0,
+              "fn": 88
+            }
+          },
+          "macro_f1": 0.18411011940356625,
+          "accuracy": 0.11333333333333333,
+          "coverage": 0.11333333333333333,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 532
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 7,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 29,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 91,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 32,
+              "__unattributed__": 88,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/deletion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.21666666666666667,
+              "f1": 0.3561643835616438,
+              "support": 120,
+              "tp": 26,
+              "fp": 0,
+              "fn": 94
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.3333333333333333,
+              "support": 120,
+              "tp": 24,
+              "fp": 0,
+              "fn": 96
+            }
+          },
+          "macro_f1": 0.16289954337899543,
+          "accuracy": 0.09666666666666666,
+          "coverage": 0.09666666666666666,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 542
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 8,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 26,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 94,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 24,
+              "__unattributed__": 96,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/deletion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.058333333333333334,
+              "f1": 0.11023622047244094,
+              "support": 120,
+              "tp": 7,
+              "fp": 0,
+              "fn": 113
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.13333333333333333,
+              "f1": 0.23529411764705882,
+              "support": 120,
+              "tp": 16,
+              "fp": 0,
+              "fn": 104
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.15,
+              "f1": 0.2608695652173913,
+              "support": 120,
+              "tp": 18,
+              "fp": 0,
+              "fn": 102
+            }
+          },
+          "macro_f1": 0.12127998066737822,
+          "accuracy": 0.06833333333333333,
+          "coverage": 0.06833333333333333,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 559
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 7,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 16,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 104,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 18,
+              "__unattributed__": 102,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/deletion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.03333333333333333,
+              "f1": 0.06451612903225806,
+              "support": 120,
+              "tp": 4,
+              "fp": 0,
+              "fn": 116
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.058333333333333334,
+              "f1": 0.11023622047244094,
+              "support": 120,
+              "tp": 7,
+              "fp": 0,
+              "fn": 113
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.075,
+              "f1": 0.13953488372093023,
+              "support": 120,
+              "tp": 9,
+              "fp": 0,
+              "fn": 111
+            }
+          },
+          "macro_f1": 0.06285744664512585,
+          "accuracy": 0.03333333333333333,
+          "coverage": 0.03333333333333333,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 579,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 4,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 116,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 7,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 9,
+              "__unattributed__": 111,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "fixed/5/substitution/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.075,
+              "f1": 0.13953488372093023,
+              "support": 120,
+              "tp": 9,
+              "fp": 0,
+              "fn": 111
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.16666666666666666,
+              "f1": 0.2857142857142857,
+              "support": 120,
+              "tp": 20,
+              "fp": 0,
+              "fn": 100
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9629629629629629,
+              "recall": 0.43333333333333335,
+              "f1": 0.5977011494252874,
+              "support": 120,
+              "tp": 52,
+              "fp": 2,
+              "fn": 68
+            }
+          },
+          "macro_f1": 0.211147440821281,
+          "accuracy": 0.13833333333333334,
+          "coverage": 0.14166666666666666,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 513,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 9,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 2,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 20,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 100,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 52,
+              "__unattributed__": 68,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/5/substitution/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.025,
+              "f1": 0.04878048780487805,
+              "support": 120,
+              "tp": 3,
+              "fp": 0,
+              "fn": 117
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9387755102040817,
+              "recall": 0.38333333333333336,
+              "f1": 0.5443786982248521,
+              "support": 120,
+              "tp": 46,
+              "fp": 3,
+              "fn": 74
+            }
+          },
+          "macro_f1": 0.16042288198206542,
+          "accuracy": 0.105,
+          "coverage": 0.11,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 531,
+            "__insufficient_evidence__": 2,
+            "__ambiguous__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 3,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 116,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 14,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 105,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 46,
+              "__unattributed__": 74,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/5/substitution/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.125,
+              "f1": 0.2222222222222222,
+              "support": 120,
+              "tp": 15,
+              "fp": 0,
+              "fn": 105
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9512195121951219,
+              "recall": 0.325,
+              "f1": 0.484472049689441,
+              "support": 120,
+              "tp": 39,
+              "fp": 2,
+              "fn": 81
+            }
+          },
+          "macro_f1": 0.1446446395062996,
+          "accuracy": 0.09166666666666666,
+          "coverage": 0.095,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 540,
+            "__insufficient_evidence__": 2,
+            "__ambiguous__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 15,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 104,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 39,
+              "__unattributed__": 81,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/5/substitution/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 0.9090909090909091,
+              "recall": 0.25,
+              "f1": 0.39215686274509803,
+              "support": 120,
+              "tp": 30,
+              "fp": 3,
+              "fn": 90
+            }
+          },
+          "macro_f1": 0.1034313725490196,
+          "accuracy": 0.06333333333333334,
+          "coverage": 0.06833333333333333,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 557,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 8,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 111,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 30,
+              "__unattributed__": 90,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "fixed/5/substitution/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 1,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "f1": 0.09523809523809523,
+              "support": 120,
+              "tp": 6,
+              "fp": 0,
+              "fn": 114
+            },
+            "glm4-9b": {
+              "precision": 0.0,
+              "recall": 0.0,
+              "f1": 0.0,
+              "support": 120,
+              "tp": 0,
+              "fp": 0,
+              "fn": 120
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.175,
+              "f1": 0.2978723404255319,
+              "support": 120,
+              "tp": 21,
+              "fp": 0,
+              "fn": 99
+            }
+          },
+          "macro_f1": 0.08192787225669237,
+          "accuracy": 0.04666666666666667,
+          "coverage": 0.04666666666666667,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 570,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 2
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 6,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 120,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 21,
+              "__unattributed__": 99,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 2
+      }
+    ],
+    "prefix/3/insertion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.5166666666666667,
+              "f1": 0.6813186813186813,
+              "support": 120,
+              "tp": 62,
+              "fp": 0,
+              "fn": 58
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.14166666666666666,
+              "f1": 0.24817518248175183,
+              "support": 120,
+              "tp": 17,
+              "fp": 0,
+              "fn": 103
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7916666666666666,
+              "f1": 0.8837209302325582,
+              "support": 120,
+              "tp": 95,
+              "fp": 0,
+              "fn": 25
+            }
+          },
+          "macro_f1": 0.6044049313443304,
+          "accuracy": 0.48333333333333334,
+          "coverage": 0.48333333333333334,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 185,
+            "__ambiguous__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 62,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 57,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 17,
+              "ministral3-8b": 0,
+              "__unattributed__": 103,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 95,
+              "__unattributed__": 25,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/insertion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.49166666666666664,
+              "f1": 0.659217877094972,
+              "support": 120,
+              "tp": 59,
+              "fp": 0,
+              "fn": 61
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.125,
+              "f1": 0.2222222222222222,
+              "support": 120,
+              "tp": 15,
+              "fp": 0,
+              "fn": 105
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.775,
+              "f1": 0.8732394366197183,
+              "support": 120,
+              "tp": 93,
+              "fp": 0,
+              "fn": 27
+            }
+          },
+          "macro_f1": 0.5848931786456375,
+          "accuracy": 0.4638888888888889,
+          "coverage": 0.4638888888888889,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 193
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 59,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 61,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 15,
+              "ministral3-8b": 0,
+              "__unattributed__": 105,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 93,
+              "__unattributed__": 27,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/insertion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.49166666666666664,
+              "f1": 0.659217877094972,
+              "support": 120,
+              "tp": 59,
+              "fp": 0,
+              "fn": 61
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.15,
+              "f1": 0.2608695652173913,
+              "support": 120,
+              "tp": 18,
+              "fp": 0,
+              "fn": 102
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7666666666666667,
+              "f1": 0.8679245283018868,
+              "support": 120,
+              "tp": 92,
+              "fp": 0,
+              "fn": 28
+            }
+          },
+          "macro_f1": 0.59600399020475,
+          "accuracy": 0.46944444444444444,
+          "coverage": 0.46944444444444444,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 191
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 59,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 61,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 18,
+              "ministral3-8b": 0,
+              "__unattributed__": 102,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 92,
+              "__unattributed__": 28,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/insertion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.39166666666666666,
+              "f1": 0.562874251497006,
+              "support": 120,
+              "tp": 47,
+              "fp": 0,
+              "fn": 73
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1": 0.8235294117647058,
+              "support": 120,
+              "tp": 84,
+              "fp": 0,
+              "fn": 36
+            }
+          },
+          "macro_f1": 0.531786295714103,
+          "accuracy": 0.4027777777777778,
+          "coverage": 0.4027777777777778,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 215
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 47,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 73,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 14,
+              "ministral3-8b": 0,
+              "__unattributed__": 106,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 84,
+              "__unattributed__": 36,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/insertion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.38333333333333336,
+              "f1": 0.5542168674698795,
+              "support": 120,
+              "tp": 46,
+              "fp": 0,
+              "fn": 74
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.08333333333333333,
+              "f1": 0.15384615384615385,
+              "support": 120,
+              "tp": 10,
+              "fp": 0,
+              "fn": 110
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7666666666666667,
+              "f1": 0.8679245283018868,
+              "support": 120,
+              "tp": 92,
+              "fp": 0,
+              "fn": 28
+            }
+          },
+          "macro_f1": 0.5253291832059733,
+          "accuracy": 0.4111111111111111,
+          "coverage": 0.4111111111111111,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 212
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 46,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 74,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 10,
+              "ministral3-8b": 0,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 92,
+              "__unattributed__": 28,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/deletion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.325,
+              "f1": 0.49056603773584906,
+              "support": 120,
+              "tp": 39,
+              "fp": 0,
+              "fn": 81
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.09166666666666666,
+              "f1": 0.16793893129770993,
+              "support": 120,
+              "tp": 11,
+              "fp": 0,
+              "fn": 109
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7333333333333333,
+              "f1": 0.8461538461538461,
+              "support": 120,
+              "tp": 88,
+              "fp": 0,
+              "fn": 32
+            }
+          },
+          "macro_f1": 0.5015529383958017,
+          "accuracy": 0.38333333333333336,
+          "coverage": 0.38333333333333336,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 222
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 39,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 81,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 11,
+              "ministral3-8b": 0,
+              "__unattributed__": 109,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 88,
+              "__unattributed__": 32,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/deletion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.24166666666666667,
+              "f1": 0.38926174496644295,
+              "support": 120,
+              "tp": 29,
+              "fp": 0,
+              "fn": 91
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.075,
+              "f1": 0.13953488372093023,
+              "support": 120,
+              "tp": 9,
+              "fp": 0,
+              "fn": 111
+            },
+            "ministral3-8b": {
+              "precision": 0.9868421052631579,
+              "recall": 0.625,
+              "f1": 0.7653061224489796,
+              "support": 120,
+              "tp": 75,
+              "fp": 1,
+              "fn": 45
+            }
+          },
+          "macro_f1": 0.4313675837121176,
+          "accuracy": 0.3138888888888889,
+          "coverage": 0.31666666666666665,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 246
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 29,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 91,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 9,
+              "ministral3-8b": 1,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 75,
+              "__unattributed__": 45,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/deletion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.14166666666666666,
+              "f1": 0.24817518248175183,
+              "support": 120,
+              "tp": 17,
+              "fp": 0,
+              "fn": 103
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.475,
+              "f1": 0.6440677966101694,
+              "support": 120,
+              "tp": 57,
+              "fp": 0,
+              "fn": 63
+            }
+          },
+          "macro_f1": 0.33908099303064043,
+          "accuracy": 0.22777777777777777,
+          "coverage": 0.22777777777777777,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 278
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 17,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 103,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 8,
+              "ministral3-8b": 0,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 57,
+              "__unattributed__": 63,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/deletion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.09166666666666666,
+              "f1": 0.16793893129770993,
+              "support": 120,
+              "tp": 11,
+              "fp": 0,
+              "fn": 109
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "ministral3-8b": {
+              "precision": 0.96875,
+              "recall": 0.25833333333333336,
+              "f1": 0.40789473684210525,
+              "support": 120,
+              "tp": 31,
+              "fp": 1,
+              "fn": 89
+            }
+          },
+          "macro_f1": 0.1974541979198833,
+          "accuracy": 0.11944444444444445,
+          "coverage": 0.12222222222222222,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 316
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 11,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 109,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 1,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 31,
+              "__unattributed__": 89,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/deletion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "ministral3-8b": {
+              "precision": 0.9473684210526315,
+              "recall": 0.15,
+              "f1": 0.2589928057553957,
+              "support": 120,
+              "tp": 18,
+              "fp": 1,
+              "fn": 102
+            }
+          },
+          "macro_f1": 0.10276953887371067,
+          "accuracy": 0.058333333333333334,
+          "coverage": 0.06111111111111111,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 338
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 2,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 1,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 18,
+              "__unattributed__": 102,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/3/substitution/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.9830508474576272,
+              "recall": 0.48333333333333334,
+              "f1": 0.6480446927374302,
+              "support": 120,
+              "tp": 58,
+              "fp": 1,
+              "fn": 62
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.9285714285714286,
+              "recall": 0.10833333333333334,
+              "f1": 0.19402985074626866,
+              "support": 120,
+              "tp": 13,
+              "fp": 1,
+              "fn": 107
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7416666666666667,
+              "f1": 0.8516746411483254,
+              "support": 120,
+              "tp": 89,
+              "fp": 0,
+              "fn": 31
+            }
+          },
+          "macro_f1": 0.5645830615440081,
+          "accuracy": 0.4444444444444444,
+          "coverage": 0.45,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 197,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 58,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "__unattributed__": 61,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 13,
+              "ministral3-8b": 0,
+              "__unattributed__": 105,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 89,
+              "__unattributed__": 31,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 1
+      }
+    ],
+    "prefix/3/substitution/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.2833333333333333,
+              "f1": 0.44155844155844154,
+              "support": 120,
+              "tp": 34,
+              "fp": 0,
+              "fn": 86
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.058333333333333334,
+              "f1": 0.11023622047244094,
+              "support": 120,
+              "tp": 7,
+              "fp": 0,
+              "fn": 113
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.625,
+              "f1": 0.7692307692307693,
+              "support": 120,
+              "tp": 75,
+              "fp": 0,
+              "fn": 45
+            }
+          },
+          "macro_f1": 0.4403418104205506,
+          "accuracy": 0.32222222222222224,
+          "coverage": 0.32222222222222224,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 243,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 34,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 86,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 7,
+              "ministral3-8b": 0,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 75,
+              "__unattributed__": 45,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 1
+      }
+    ],
+    "prefix/3/substitution/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.13333333333333333,
+              "f1": 0.23529411764705882,
+              "support": 120,
+              "tp": 16,
+              "fp": 0,
+              "fn": 104
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.03333333333333333,
+              "f1": 0.06451612903225806,
+              "support": 120,
+              "tp": 4,
+              "fp": 0,
+              "fn": 116
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.4666666666666667,
+              "f1": 0.6363636363636364,
+              "support": 120,
+              "tp": 56,
+              "fp": 0,
+              "fn": 64
+            }
+          },
+          "macro_f1": 0.31205796101431776,
+          "accuracy": 0.2111111111111111,
+          "coverage": 0.2111111111111111,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 281,
+            "__insufficient_evidence__": 3
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 16,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 104,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 4,
+              "ministral3-8b": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 3
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 56,
+              "__unattributed__": 64,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 3
+      }
+    ],
+    "prefix/3/substitution/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.3,
+              "f1": 0.46153846153846156,
+              "support": 120,
+              "tp": 36,
+              "fp": 0,
+              "fn": 84
+            }
+          },
+          "macro_f1": 0.2071794871794872,
+          "accuracy": 0.12777777777777777,
+          "coverage": 0.12777777777777777,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 310,
+            "__insufficient_evidence__": 3,
+            "__ambiguous__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 5,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 5,
+              "ministral3-8b": 0,
+              "__unattributed__": 112,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 3
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 36,
+              "__unattributed__": 83,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 3
+      }
+    ],
+    "prefix/3/substitution/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 0.75,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.008333333333333333,
+              "f1": 0.01652892561983471,
+              "support": 120,
+              "tp": 1,
+              "fp": 0,
+              "fn": 119
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.025,
+              "f1": 0.04878048780487805,
+              "support": 120,
+              "tp": 3,
+              "fp": 0,
+              "fn": 117
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.15833333333333333,
+              "f1": 0.2733812949640288,
+              "support": 120,
+              "tp": 19,
+              "fp": 0,
+              "fn": 101
+            }
+          },
+          "macro_f1": 0.11289690279624719,
+          "accuracy": 0.06388888888888888,
+          "coverage": 0.06388888888888888,
+          "num_samples": 360,
+          "rejections": {
+            "__unattributed__": 333,
+            "__insufficient_evidence__": 4
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "__unattributed__": 119,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 3,
+              "ministral3-8b": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 4
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 19,
+              "__unattributed__": 101,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 4
+      }
+    ],
+    "prefix/5/insertion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.5333333333333333,
+              "f1": 0.6956521739130435,
+              "support": 120,
+              "tp": 64,
+              "fp": 0,
+              "fn": 56
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.15833333333333333,
+              "f1": 0.2733812949640288,
+              "support": 120,
+              "tp": 19,
+              "fp": 0,
+              "fn": 101
+            },
+            "ministral3-8b": {
+              "precision": 0.9782608695652174,
+              "recall": 0.75,
+              "f1": 0.8490566037735849,
+              "support": 120,
+              "tp": 90,
+              "fp": 2,
+              "fn": 30
+            },
+            "glm4-9b": {
+              "precision": 0.967741935483871,
+              "recall": 0.25,
+              "f1": 0.3973509933774834,
+              "support": 120,
+              "tp": 30,
+              "fp": 1,
+              "fn": 90
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.7333333333333333,
+              "f1": 0.8461538461538461,
+              "support": 120,
+              "tp": 88,
+              "fp": 0,
+              "fn": 32
+            }
+          },
+          "macro_f1": 0.6123189824363974,
+          "accuracy": 0.485,
+          "coverage": 0.49,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 304,
+            "__ambiguous__": 1,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 64,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 1,
+              "phi4-mini": 0,
+              "__unattributed__": 54,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 19,
+              "ministral3-8b": 2,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 99,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 90,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 30,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 30,
+              "phi4-mini": 0,
+              "__unattributed__": 89,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 88,
+              "__unattributed__": 32,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/insertion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.48333333333333334,
+              "f1": 0.651685393258427,
+              "support": 120,
+              "tp": 58,
+              "fp": 0,
+              "fn": 62
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.9444444444444444,
+              "recall": 0.14166666666666666,
+              "f1": 0.2463768115942029,
+              "support": 120,
+              "tp": 17,
+              "fp": 1,
+              "fn": 103
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.725,
+              "f1": 0.8405797101449275,
+              "support": 120,
+              "tp": 87,
+              "fp": 0,
+              "fn": 33
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.21666666666666667,
+              "f1": 0.3561643835616438,
+              "support": 120,
+              "tp": 26,
+              "fp": 0,
+              "fn": 94
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.7,
+              "f1": 0.8235294117647058,
+              "support": 120,
+              "tp": 84,
+              "fp": 0,
+              "fn": 36
+            }
+          },
+          "macro_f1": 0.5836671420647814,
+          "accuracy": 0.4533333333333333,
+          "coverage": 0.455,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 326,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 58,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 61,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 17,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 103,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 87,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 33,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 26,
+              "phi4-mini": 0,
+              "__unattributed__": 93,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 84,
+              "__unattributed__": 36,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/insertion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.5,
+              "f1": 0.6666666666666666,
+              "support": 120,
+              "tp": 60,
+              "fp": 0,
+              "fn": 60
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.13333333333333333,
+              "f1": 0.23529411764705882,
+              "support": 120,
+              "tp": 16,
+              "fp": 0,
+              "fn": 104
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7333333333333333,
+              "f1": 0.8461538461538461,
+              "support": 120,
+              "tp": 88,
+              "fp": 0,
+              "fn": 32
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.175,
+              "f1": 0.2978723404255319,
+              "support": 120,
+              "tp": 21,
+              "fp": 0,
+              "fn": 99
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.5916666666666667,
+              "f1": 0.743455497382199,
+              "support": 120,
+              "tp": 71,
+              "fp": 0,
+              "fn": 49
+            }
+          },
+          "macro_f1": 0.5578884936550604,
+          "accuracy": 0.4266666666666667,
+          "coverage": 0.4266666666666667,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 343,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 60,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 60,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 16,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 104,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 88,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 32,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 21,
+              "phi4-mini": 0,
+              "__unattributed__": 98,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 71,
+              "__unattributed__": 49,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/insertion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.4083333333333333,
+              "f1": 0.5798816568047337,
+              "support": 120,
+              "tp": 49,
+              "fp": 0,
+              "fn": 71
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.13333333333333333,
+              "f1": 0.23529411764705882,
+              "support": 120,
+              "tp": 16,
+              "fp": 0,
+              "fn": 104
+            },
+            "ministral3-8b": {
+              "precision": 0.9878048780487805,
+              "recall": 0.675,
+              "f1": 0.801980198019802,
+              "support": 120,
+              "tp": 81,
+              "fp": 1,
+              "fn": 39
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.16666666666666666,
+              "f1": 0.2857142857142857,
+              "support": 120,
+              "tp": 20,
+              "fp": 0,
+              "fn": 100
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.6083333333333333,
+              "f1": 0.7564766839378239,
+              "support": 120,
+              "tp": 73,
+              "fp": 0,
+              "fn": 47
+            }
+          },
+          "macro_f1": 0.5318693884247409,
+          "accuracy": 0.3983333333333333,
+          "coverage": 0.4,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 359,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 49,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 71,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 16,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 104,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 81,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 39,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 1,
+              "glm4-9b": 20,
+              "phi4-mini": 0,
+              "__unattributed__": 98,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 73,
+              "__unattributed__": 47,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/insertion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.4,
+              "f1": 0.5714285714285714,
+              "support": 120,
+              "tp": 48,
+              "fp": 0,
+              "fn": 72
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.13333333333333333,
+              "f1": 0.23529411764705882,
+              "support": 120,
+              "tp": 16,
+              "fp": 0,
+              "fn": 104
+            },
+            "ministral3-8b": {
+              "precision": 0.9879518072289156,
+              "recall": 0.6833333333333333,
+              "f1": 0.8078817733990148,
+              "support": 120,
+              "tp": 82,
+              "fp": 1,
+              "fn": 38
+            },
+            "glm4-9b": {
+              "precision": 0.95,
+              "recall": 0.15833333333333333,
+              "f1": 0.2714285714285714,
+              "support": 120,
+              "tp": 19,
+              "fp": 1,
+              "fn": 101
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.6916666666666667,
+              "f1": 0.8177339901477833,
+              "support": 120,
+              "tp": 83,
+              "fp": 0,
+              "fn": 37
+            }
+          },
+          "macro_f1": 0.5407534048101998,
+          "accuracy": 0.41333333333333333,
+          "coverage": 0.4166666666666667,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 348,
+            "__ambiguous__": 1,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 48,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 72,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 16,
+              "ministral3-8b": 0,
+              "glm4-9b": 1,
+              "phi4-mini": 0,
+              "__unattributed__": 103,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 82,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 37,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 1,
+              "glm4-9b": 19,
+              "phi4-mini": 0,
+              "__unattributed__": 99,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 83,
+              "__unattributed__": 37,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/deletion/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.975,
+              "recall": 0.325,
+              "f1": 0.4875,
+              "support": 120,
+              "tp": 39,
+              "fp": 1,
+              "fn": 81
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.7333333333333333,
+              "f1": 0.8461538461538461,
+              "support": 120,
+              "tp": 88,
+              "fp": 0,
+              "fn": 32
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.15833333333333333,
+              "f1": 0.2733812949640288,
+              "support": 120,
+              "tp": 19,
+              "fp": 0,
+              "fn": 101
+            },
+            "phi4-mini": {
+              "precision": 0.9859154929577465,
+              "recall": 0.5833333333333334,
+              "f1": 0.7329842931937173,
+              "support": 120,
+              "tp": 70,
+              "fp": 1,
+              "fn": 50
+            }
+          },
+          "macro_f1": 0.5097949316384378,
+          "accuracy": 0.38333333333333336,
+          "coverage": 0.38666666666666666,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 366,
+            "__ambiguous__": 1,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 39,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 81,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 14,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 105,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 88,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 31,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 19,
+              "phi4-mini": 0,
+              "__unattributed__": 100,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 70,
+              "__unattributed__": 49,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/deletion/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.26666666666666666,
+              "f1": 0.42105263157894735,
+              "support": 120,
+              "tp": 32,
+              "fp": 0,
+              "fn": 88
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.08333333333333333,
+              "f1": 0.15384615384615385,
+              "support": 120,
+              "tp": 10,
+              "fp": 0,
+              "fn": 110
+            },
+            "ministral3-8b": {
+              "precision": 0.9864864864864865,
+              "recall": 0.6083333333333333,
+              "f1": 0.7525773195876289,
+              "support": 120,
+              "tp": 73,
+              "fp": 1,
+              "fn": 47
+            },
+            "glm4-9b": {
+              "precision": 0.9166666666666666,
+              "recall": 0.09166666666666666,
+              "f1": 0.16666666666666666,
+              "support": 120,
+              "tp": 11,
+              "fp": 1,
+              "fn": 109
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.43333333333333335,
+              "f1": 0.6046511627906976,
+              "support": 120,
+              "tp": 52,
+              "fp": 0,
+              "fn": 68
+            }
+          },
+          "macro_f1": 0.41975878689401885,
+          "accuracy": 0.2966666666666667,
+          "coverage": 0.3,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 419,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 32,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 1,
+              "phi4-mini": 0,
+              "__unattributed__": 87,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 10,
+              "ministral3-8b": 1,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 109,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 73,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 47,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 11,
+              "phi4-mini": 0,
+              "__unattributed__": 108,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 52,
+              "__unattributed__": 68,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/deletion/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.2,
+              "f1": 0.3333333333333333,
+              "support": 120,
+              "tp": 24,
+              "fp": 0,
+              "fn": 96
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.06666666666666667,
+              "f1": 0.125,
+              "support": 120,
+              "tp": 8,
+              "fp": 0,
+              "fn": 112
+            },
+            "ministral3-8b": {
+              "precision": 0.9836065573770492,
+              "recall": 0.5,
+              "f1": 0.6629834254143646,
+              "support": 120,
+              "tp": 60,
+              "fp": 1,
+              "fn": 60
+            },
+            "glm4-9b": {
+              "precision": 0.9,
+              "recall": 0.075,
+              "f1": 0.13846153846153847,
+              "support": 120,
+              "tp": 9,
+              "fp": 1,
+              "fn": 111
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.3416666666666667,
+              "f1": 0.5093167701863354,
+              "support": 120,
+              "tp": 41,
+              "fp": 0,
+              "fn": 79
+            }
+          },
+          "macro_f1": 0.3538190134791144,
+          "accuracy": 0.23666666666666666,
+          "coverage": 0.24,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 454,
+            "__ambiguous__": 1,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 24,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 96,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 8,
+              "ministral3-8b": 1,
+              "glm4-9b": 1,
+              "phi4-mini": 0,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 60,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 59,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 9,
+              "phi4-mini": 0,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 41,
+              "__unattributed__": 79,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/deletion/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.075,
+              "f1": 0.13953488372093023,
+              "support": 120,
+              "tp": 9,
+              "fp": 0,
+              "fn": 111
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "ministral3-8b": {
+              "precision": 0.9705882352941176,
+              "recall": 0.275,
+              "f1": 0.42857142857142855,
+              "support": 120,
+              "tp": 33,
+              "fp": 1,
+              "fn": 87
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.041666666666666664,
+              "f1": 0.08,
+              "support": 120,
+              "tp": 5,
+              "fp": 0,
+              "fn": 115
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.175,
+              "f1": 0.2978723404255319,
+              "support": 120,
+              "tp": 21,
+              "fp": 0,
+              "fn": 99
+            }
+          },
+          "macro_f1": 0.19575310759275846,
+          "accuracy": 0.11666666666666667,
+          "coverage": 0.11833333333333333,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 528,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 9,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 111,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 2,
+              "ministral3-8b": 1,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 33,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 87,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 5,
+              "phi4-mini": 0,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 21,
+              "__unattributed__": 99,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/deletion/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "ministral3-8b": {
+              "precision": 0.92,
+              "recall": 0.19166666666666668,
+              "f1": 0.31724137931034485,
+              "support": 120,
+              "tp": 23,
+              "fp": 2,
+              "fn": 97
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.016666666666666666,
+              "f1": 0.03278688524590164,
+              "support": 120,
+              "tp": 2,
+              "fp": 0,
+              "fn": 118
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "f1": 0.09523809523809523,
+              "support": 120,
+              "tp": 6,
+              "fp": 0,
+              "fn": 114
+            }
+          },
+          "macro_f1": 0.10216802605722901,
+          "accuracy": 0.058333333333333334,
+          "coverage": 0.06166666666666667,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 562,
+            "__insufficient_evidence__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 2,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 118,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 2,
+              "ministral3-8b": 2,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 116,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 23,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 97,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 2,
+              "phi4-mini": 0,
+              "__unattributed__": 117,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 6,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 0
+      }
+    ],
+    "prefix/5/substitution/0.1": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.9803921568627451,
+              "recall": 0.4166666666666667,
+              "f1": 0.5847953216374269,
+              "support": 120,
+              "tp": 50,
+              "fp": 1,
+              "fn": 70
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.15,
+              "f1": 0.2608695652173913,
+              "support": 120,
+              "tp": 18,
+              "fp": 0,
+              "fn": 102
+            },
+            "ministral3-8b": {
+              "precision": 0.9882352941176471,
+              "recall": 0.7,
+              "f1": 0.8195121951219512,
+              "support": 120,
+              "tp": 84,
+              "fp": 1,
+              "fn": 36
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.175,
+              "f1": 0.2978723404255319,
+              "support": 120,
+              "tp": 21,
+              "fp": 0,
+              "fn": 99
+            },
+            "phi4-mini": {
+              "precision": 0.9846153846153847,
+              "recall": 0.5333333333333333,
+              "f1": 0.6918918918918919,
+              "support": 120,
+              "tp": 64,
+              "fp": 1,
+              "fn": 56
+            }
+          },
+          "macro_f1": 0.5309882628588387,
+          "accuracy": 0.395,
+          "coverage": 0.4,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 355,
+            "__ambiguous__": 3,
+            "__insufficient_evidence__": 2
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 50,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 69,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 18,
+              "ministral3-8b": 1,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 98,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 84,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 36,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 21,
+              "phi4-mini": 0,
+              "__unattributed__": 98,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 64,
+              "__unattributed__": 54,
+              "__ambiguous__": 2,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 1
+      }
+    ],
+    "prefix/5/substitution/0.2": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.9736842105263158,
+              "recall": 0.30833333333333335,
+              "f1": 0.46835443037974683,
+              "support": 120,
+              "tp": 37,
+              "fp": 1,
+              "fn": 83
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.8333333333333334,
+              "recall": 0.08333333333333333,
+              "f1": 0.15151515151515152,
+              "support": 120,
+              "tp": 10,
+              "fp": 2,
+              "fn": 110
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.55,
+              "f1": 0.7096774193548387,
+              "support": 120,
+              "tp": 66,
+              "fp": 0,
+              "fn": 54
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.4083333333333333,
+              "f1": 0.5798816568047337,
+              "support": 120,
+              "tp": 49,
+              "fp": 0,
+              "fn": 71
+            }
+          },
+          "macro_f1": 0.42367677638701357,
+          "accuracy": 0.29333333333333333,
+          "coverage": 0.29833333333333334,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 415,
+            "__insufficient_evidence__": 2,
+            "__ambiguous__": 4
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 37,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 82,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 10,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 109,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 66,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 50,
+              "__ambiguous__": 3,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 14,
+              "phi4-mini": 0,
+              "__unattributed__": 105,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 49,
+              "__unattributed__": 69,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 1
+      }
+    ],
+    "prefix/5/substitution/0.3": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.19166666666666668,
+              "f1": 0.32167832167832167,
+              "support": 120,
+              "tp": 23,
+              "fp": 0,
+              "fn": 97
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.05,
+              "f1": 0.09523809523809523,
+              "support": 120,
+              "tp": 6,
+              "fp": 0,
+              "fn": 114
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.44166666666666665,
+              "f1": 0.6127167630057804,
+              "support": 120,
+              "tp": 53,
+              "fp": 0,
+              "fn": 67
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.11666666666666667,
+              "f1": 0.208955223880597,
+              "support": 120,
+              "tp": 14,
+              "fp": 0,
+              "fn": 106
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.26666666666666666,
+              "f1": 0.42105263157894735,
+              "support": 120,
+              "tp": 32,
+              "fp": 0,
+              "fn": 88
+            }
+          },
+          "macro_f1": 0.33192820707634835,
+          "accuracy": 0.21333333333333335,
+          "coverage": 0.21333333333333335,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 467,
+            "__insufficient_evidence__": 4,
+            "__ambiguous__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 23,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 97,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 6,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 111,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 3
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 53,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 66,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 14,
+              "phi4-mini": 0,
+              "__unattributed__": 105,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 32,
+              "__unattributed__": 88,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 3
+      }
+    ],
+    "prefix/5/substitution/0.4": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 1.0,
+              "recall": 0.075,
+              "f1": 0.13953488372093023,
+              "support": 120,
+              "tp": 9,
+              "fp": 0,
+              "fn": 111
+            },
+            "minicpm4.1-8b": {
+              "precision": 1.0,
+              "recall": 0.03333333333333333,
+              "f1": 0.06451612903225806,
+              "support": 120,
+              "tp": 4,
+              "fp": 0,
+              "fn": 116
+            },
+            "ministral3-8b": {
+              "precision": 1.0,
+              "recall": 0.31666666666666665,
+              "f1": 0.4810126582278481,
+              "support": 120,
+              "tp": 38,
+              "fp": 0,
+              "fn": 82
+            },
+            "glm4-9b": {
+              "precision": 1.0,
+              "recall": 0.075,
+              "f1": 0.13953488372093023,
+              "support": 120,
+              "tp": 9,
+              "fp": 0,
+              "fn": 111
+            },
+            "phi4-mini": {
+              "precision": 1.0,
+              "recall": 0.14166666666666666,
+              "f1": 0.24817518248175183,
+              "support": 120,
+              "tp": 17,
+              "fp": 0,
+              "fn": 103
+            }
+          },
+          "macro_f1": 0.2145547474367437,
+          "accuracy": 0.12833333333333333,
+          "coverage": 0.12833333333333333,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 518,
+            "__insufficient_evidence__": 4,
+            "__ambiguous__": 1
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 9,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 111,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 4,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 113,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 3
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 38,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 81,
+              "__ambiguous__": 1,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 9,
+              "phi4-mini": 0,
+              "__unattributed__": 110,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 17,
+              "__unattributed__": 103,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 3
+      }
+    ],
+    "prefix/5/substitution/0.5": [
+      {
+        "seed": 2026,
+        "threshold": 0.5,
+        "test": {
+          "classes": {
+            "qwen3.5-9b": {
+              "precision": 0.8,
+              "recall": 0.03333333333333333,
+              "f1": 0.064,
+              "support": 120,
+              "tp": 4,
+              "fp": 1,
+              "fn": 116
+            },
+            "minicpm4.1-8b": {
+              "precision": 0.8,
+              "recall": 0.03333333333333333,
+              "f1": 0.064,
+              "support": 120,
+              "tp": 4,
+              "fp": 1,
+              "fn": 116
+            },
+            "ministral3-8b": {
+              "precision": 0.9473684210526315,
+              "recall": 0.15,
+              "f1": 0.2589928057553957,
+              "support": 120,
+              "tp": 18,
+              "fp": 1,
+              "fn": 102
+            },
+            "glm4-9b": {
+              "precision": 0.75,
+              "recall": 0.025,
+              "f1": 0.04838709677419355,
+              "support": 120,
+              "tp": 3,
+              "fp": 1,
+              "fn": 117
+            },
+            "phi4-mini": {
+              "precision": 0.9230769230769231,
+              "recall": 0.1,
+              "f1": 0.18045112781954886,
+              "support": 120,
+              "tp": 12,
+              "fp": 1,
+              "fn": 108
+            }
+          },
+          "macro_f1": 0.12316620606982762,
+          "accuracy": 0.06833333333333333,
+          "coverage": 0.07666666666666666,
+          "num_samples": 600,
+          "rejections": {
+            "__unattributed__": 549,
+            "__insufficient_evidence__": 5
+          },
+          "confusion_matrix": {
+            "qwen3.5-9b": {
+              "qwen3.5-9b": 4,
+              "minicpm4.1-8b": 1,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 0,
+              "__unattributed__": 115,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "minicpm4.1-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 4,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 1,
+              "__unattributed__": 111,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 4
+            },
+            "ministral3-8b": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 18,
+              "glm4-9b": 1,
+              "phi4-mini": 0,
+              "__unattributed__": 101,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            },
+            "glm4-9b": {
+              "qwen3.5-9b": 1,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 1,
+              "glm4-9b": 3,
+              "phi4-mini": 0,
+              "__unattributed__": 114,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 1
+            },
+            "phi4-mini": {
+              "qwen3.5-9b": 0,
+              "minicpm4.1-8b": 0,
+              "ministral3-8b": 0,
+              "glm4-9b": 0,
+              "phi4-mini": 12,
+              "__unattributed__": 108,
+              "__ambiguous__": 0,
+              "__insufficient_evidence__": 0
+            }
+          }
+        },
+        "attack_failures": 4
+      }
+    ]
+  }
+}

@@ -33,6 +33,10 @@
 *_STATUS.json
 *.part
 *.tmp
+# Thesis corpora and generation caches are regenerated from recorded sources.
+/thesis_ch5_2026/data/
+/thesis_ch5_2026/runs/
+/thesis_ch5_2026/.runtime/
 # Original source backups remain available locally for the migration audit
 /migration/original_source/
 # Historical top-level machine status files

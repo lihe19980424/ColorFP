@@ -1,0 +1,22 @@
+{
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:27:36) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-125-generic-x86_64-with-glibc2.35",
+  "packages": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.56.1",
+    "tokenizers": "0.22.1",
+    "huggingface-hub": "0.36.0",
+    "mistral-common": "1.13.1",
+    "sentencepiece": "0.2.0",
+    "numpy": "2.0.1",
+    "scipy": "1.14.1",
+    "scikit-learn": "1.5.2",
+    "nltk": "3.9.1",
+    "pyarrow": "18.1.0",
+    "accelerate": "1.1.1",
+    "safetensors": "0.8.0",
+    "matplotlib": "3.9.2",
+    "torchvision": "0.21.0+cu124",
+    "torchaudio": "2.6.0+cu124"
+  }
+}

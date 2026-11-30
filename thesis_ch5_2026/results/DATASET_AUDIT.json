@@ -1,0 +1,271 @@
+{
+  "protocol": "authentic-questions-and-explicit-tasks",
+  "original_input": true,
+  "human_prefix_used": false,
+  "source_identities": {
+    "ELI5": {
+      "path": "/home/lihe/dataset/POGER_prompt_sources/eli5_hc3/reddit_eli5.jsonl",
+      "sha256": "448cebaf7fdf27560daf6cc87cc1464be4988cf8110c0ec40c40b21c2c0193db",
+      "repo": "Hello-SimpleAI/HC3",
+      "revision": "4d0ff18143b5a7e1b1e79beb540c04549d1e59d3"
+    },
+    "Quora": {
+      "path": "/home/lihe/dataset/POGER_prompt_sources/quora/Quora-QuAD.jsonl",
+      "sha256": "1a56583136a87a6d7243e8be71d26fe826292b7c12694c91b51be87c574b4c57",
+      "repo": "toughdata/quora-question-answer-dataset",
+      "revision": "359cbfa702e23902bd5efd769370e016702056a1"
+    },
+    "IELTS": {
+      "sha256": "e1acfc5562abdaaa8e558a6aeda9fa0eb8ac1c5bfbdc64afa933b20bef92917c",
+      "path": "/home/lihe/dataset/POGER_prompt_sources/ielts_prompt/ielts_essay_evaluation_human_feedback.csv",
+      "repo": "chillies/IELTS_essay_human_feedback",
+      "revision": "6dafdca5338a88ef93c9aa710ede5f68312c3ae5"
+    },
+    "XSum": {
+      "path": "/home/lihe/dataset/XSum/data",
+      "repo": "EdinburghNLP/xsum",
+      "revision": "existing local official split parquet; full local file checksums recorded",
+      "files": {
+        "train-00000-of-00001.parquet": "0bba72d330f2a35ba20321444e54724e487b49f2eab6b26625b5f282d1c797c9",
+        "validation-00000-of-00001.parquet": "b7fc808c2dd3d1340349481aeef489e6eb8c22ff5739d8bce6d0f99e5ef8044d",
+        "test-00000-of-00001.parquet": "224e9dbc6fed987759c1954603b43cb280b8d475d78893779130aa707d967ed7"
+      }
+    }
+  },
+  "raw_counts": {
+    "ELI5:raw": 17112,
+    "Quora:raw": 56402,
+    "IELTS:raw": 1762,
+    "XSum:raw:train": 204045,
+    "XSum:raw:val": 11332,
+    "XSum:raw:test": 11334
+  },
+  "eligible_unique_candidates": {
+    "ELI5": 13225,
+    "Quora": 2738,
+    "IELTS": 763,
+    "XSum": 17854
+  },
+  "selection_seed": 2026,
+  "duplicate_policy": "Canonical question/article groups are disjoint across every split and source.",
+  "skipped_duplicate_candidates": [],
+  "human_selection": "Longest source-labeled human answer within 80-400 words for QA/IELTS; source journalist summary for XSum. No ChatGPT answer or chosen/rejected feedback is used.",
+  "input_policy": "Authentic question or full 150-650-word news article. Task instructions are explicitly constructed and preserved.",
+  "source_limitations": [
+    "IELTS source provides essay/prompt columns and human-feedback metadata. Student authorship follows source labels, not a new independent authorship determination.",
+    "XSum summaries are shorter than many QA/IELTS references. Negative-control lengths and insufficient evidence are reported explicitly.",
+    "This is a newly constructed thesis benchmark, not the POGER published 1326-group sample."
+  ],
+  "retained": {
+    "train": {
+      "groups": 840,
+      "sources": {
+        "ELI5": 210,
+        "Quora": 210,
+        "IELTS": 210,
+        "XSum": 210
+      },
+      "domains": {
+        "QA": 420,
+        "Writing": 420
+      },
+      "human_reference_word_range": [
+        10,
+        400
+      ]
+    },
+    "val": {
+      "groups": 240,
+      "sources": {
+        "ELI5": 60,
+        "Quora": 60,
+        "IELTS": 60,
+        "XSum": 60
+      },
+      "domains": {
+        "QA": 120,
+        "Writing": 120
+      },
+      "human_reference_word_range": [
+        14,
+        397
+      ]
+    },
+    "test": {
+      "groups": 120,
+      "sources": {
+        "ELI5": 30,
+        "Quora": 30,
+        "IELTS": 30,
+        "XSum": 30
+      },
+      "domains": {
+        "QA": 60,
+        "Writing": 60
+      },
+      "human_reference_word_range": [
+        12,
+        394
+      ]
+    }
+  },
+  "groups_sha256": {
+    "train": "59fe369e1f4f6ecd607056f074a94d68dfbc909694890dd3ba587db630461680",
+    "val": "4b34185ff578d59cfdfe7c054a70a0d83a000f3f47439c5c6814b359cf307e71",
+    "test": "9a83794ef0ef7edc3977decc3f721d0ccf884a59b939d94bada15904b1969bf1"
+  },
+  "codebooks": {
+    "1": {
+      "qwen3.5-9b": "00000010",
+      "minicpm4.1-8b": "00001000",
+      "ministral3-8b": "00000001",
+      "glm4-9b": "00100000",
+      "phi4-mini": "00000100"
+    },
+    "7": {
+      "qwen3.5-9b": "11111101",
+      "minicpm4.1-8b": "11110111",
+      "ministral3-8b": "11111110",
+      "glm4-9b": "11011111",
+      "phi4-mini": "11111011"
+    },
+    "2": {
+      "qwen3.5-9b": "10100000",
+      "minicpm4.1-8b": "00010100",
+      "ministral3-8b": "01000001",
+      "glm4-9b": "00001010",
+      "phi4-mini": "10000100"
+    },
+    "6": {
+      "qwen3.5-9b": "01011111",
+      "minicpm4.1-8b": "11101011",
+      "ministral3-8b": "10111110",
+      "glm4-9b": "11110101",
+      "phi4-mini": "01111011"
+    },
+    "3": {
+      "qwen3.5-9b": "01100010",
+      "minicpm4.1-8b": "10000101",
+      "ministral3-8b": "00111000",
+      "glm4-9b": "10010010",
+      "phi4-mini": "01001001"
+    },
+    "5": {
+      "qwen3.5-9b": "10011101",
+      "minicpm4.1-8b": "01111010",
+      "ministral3-8b": "11000111",
+      "glm4-9b": "01101101",
+      "phi4-mini": "10110110"
+    },
+    "4": {
+      "qwen3.5-9b": "11001001",
+      "minicpm4.1-8b": "00110110",
+      "ministral3-8b": "11100100",
+      "glm4-9b": "00011011",
+      "phi4-mini": "01000111"
+    }
+  },
+  "codebook_quality": {
+    "1": [
+      2,
+      20,
+      -5
+    ],
+    "7": [
+      2,
+      20,
+      -155
+    ],
+    "2": [
+      2,
+      36,
+      -14
+    ],
+    "6": [
+      2,
+      36,
+      -114
+    ],
+    "3": [
+      4,
+      46,
+      -29
+    ],
+    "5": [
+      4,
+      46,
+      -79
+    ],
+    "4": [
+      4,
+      48,
+      -52
+    ]
+  },
+  "ablation_groups": {
+    "val": [
+      "ELI5:val:0018",
+      "ELI5:val:0001",
+      "ELI5:val:0039",
+      "ELI5:val:0059",
+      "ELI5:val:0009",
+      "Quora:val:0048",
+      "Quora:val:0047",
+      "Quora:val:0056",
+      "Quora:val:0012",
+      "Quora:val:0043",
+      "IELTS:val:0020",
+      "IELTS:val:0010",
+      "IELTS:val:0018",
+      "IELTS:val:0015",
+      "IELTS:val:0040",
+      "XSum:val:0019",
+      "XSum:val:0006",
+      "XSum:val:0031",
+      "XSum:val:0034",
+      "XSum:val:0012"
+    ],
+    "test": [
+      "ELI5:test:0026",
+      "ELI5:test:0019",
+      "ELI5:test:0011",
+      "ELI5:test:0000",
+      "ELI5:test:0002",
+      "ELI5:test:0016",
+      "ELI5:test:0013",
+      "ELI5:test:0022",
+      "ELI5:test:0015",
+      "ELI5:test:0018",
+      "Quora:test:0013",
+      "Quora:test:0008",
+      "Quora:test:0004",
+      "Quora:test:0018",
+      "Quora:test:0012",
+      "Quora:test:0005",
+      "Quora:test:0019",
+      "Quora:test:0001",
+      "Quora:test:0026",
+      "Quora:test:0028",
+      "IELTS:test:0029",
+      "IELTS:test:0018",
+      "IELTS:test:0026",
+      "IELTS:test:0004",
+      "IELTS:test:0023",
+      "IELTS:test:0000",
+      "IELTS:test:0006",
+      "IELTS:test:0024",
+      "IELTS:test:0012",
+      "IELTS:test:0028",
+      "XSum:test:0009",
+      "XSum:test:0010",
+      "XSum:test:0018",
+      "XSum:test:0002",
+      "XSum:test:0007",
+      "XSum:test:0000",
+      "XSum:test:0021",
+      "XSum:test:0026",
+      "XSum:test:0022",
+      "XSum:test:0003"
+    ]
+  }
+}

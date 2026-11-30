@@ -1,0 +1,17 @@
+% Generated from recorded thesis experiment outputs only.
+\begin{table}[htbp]
+\centering
+\caption{Measured CPU attribution latency.}
+\begin{tabular}{lccccc}
+\hline
+Method & Classes & Mean (ms) & Median (ms) & P95 (ms) & Texts/s \\
+\hline
+ColorFP(fixed) & 3 & 2.17 & 2.15 & 2.43 & 461.76 \\
+ColorFP(fixed) & 5 & 3.25 & 3.31 & 3.59 & 307.81 \\
+ColorFP(prefix) & 3 & 1557.39 & 1552.35 & 1765.10 & 0.64 \\
+ColorFP(prefix) & 5 & 2473.60 & 2582.40 & 3001.27 & 0.40 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize Single CPU thread, all candidate tokenizers included, one timed pass per selected text after warmup. Partition construction at initialization is excluded and reported separately. Measurements describe this implementation on this server.}
+\end{table}

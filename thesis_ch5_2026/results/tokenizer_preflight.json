@@ -1,0 +1,254 @@
+{
+  "protocol_sha256": "d91d2d26f7cef466b58a736f83220de9db6d35fa591e52afad49dcd7d8904fdb",
+  "data_manifest_sha256": "a57a1419a0e06bf5e92f72e0ee9d7639c994c3688353b9f5827698a6b32be21f",
+  "torch": "2.6.0+cu124",
+  "transformers": "5.24.0",
+  "groups": 1200,
+  "models": {
+    "qwen3.5-9b": {
+      "model": "qwen3.5-9b",
+      "tokenizer_class": "Qwen3_5Tokenizer",
+      "tokenizer_size": 248077,
+      "text_vocab_size": 248320,
+      "special_ids": 17,
+      "partition": {
+        "version": "colorfp-fixed-v1",
+        "partition_id": "fb557c6e6c313692b75ea2dfb03c6795579441dc24680fbb2c7deadd9dc63f5f",
+        "tokenizer_id": "a27e49f9bcda03f777ad62ab0f0e91eb678fabdb71648e206d76331769aacf71",
+        "torch_version": "2.6.0+cu124",
+        "num_bits": 8,
+        "vocab_size": 248320,
+        "eligible_vocab_size": 248060,
+        "color_sizes": [
+          124030,
+          15504,
+          15504,
+          15504,
+          15504,
+          15504,
+          15504,
+          15503,
+          15503
+        ],
+        "gamma": [
+          0.06250100782068854,
+          0.06250100782068854,
+          0.06250100782068854,
+          0.06250100782068854,
+          0.06250100782068854,
+          0.06250100782068854,
+          0.06249697653793437,
+          0.06249697653793437
+        ]
+      },
+      "prompt_template_sample": "<|im_start|>user\nRespond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.\n\nResearch on text provenance requires careful experiments.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "thinking_enabled": false,
+      "max_prompt_tokens": 1080,
+      "min_prompt_tokens": 60,
+      "max_prompt_tokens_by_source": {
+        "ELI5": 123,
+        "Quora": 113,
+        "IELTS": 176,
+        "XSum": 1080
+      },
+      "checked_groups": 1200,
+      "task_and_reference_tokenization_sha256": "d095f32cacd4b5e84fa3d59bcb9e92a016c65208f297bd2b798288b6a3571143"
+    },
+    "minicpm4.1-8b": {
+      "model": "minicpm4.1-8b",
+      "tokenizer_class": "LlamaTokenizer",
+      "tokenizer_size": 73448,
+      "text_vocab_size": 73448,
+      "special_ids": 10,
+      "partition": {
+        "version": "colorfp-fixed-v1",
+        "partition_id": "c2b3f3ef449cdacbfee1b155d19e3eb4600c0c9d61bc17047563a4e215921fcc",
+        "tokenizer_id": "f9e88c852a64c8d1c8f1fce1ac59c9eeeebabbf3b37e5b49ecad893ba0522d4b",
+        "torch_version": "2.6.0+cu124",
+        "num_bits": 8,
+        "vocab_size": 73448,
+        "eligible_vocab_size": 73438,
+        "color_sizes": [
+          36719,
+          4590,
+          4590,
+          4590,
+          4590,
+          4590,
+          4590,
+          4590,
+          4589
+        ],
+        "gamma": [
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.0625017021160707,
+          0.06248808518750511
+        ]
+      },
+      "prompt_template_sample": "<|im_start|> user\nRespond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.\n\nResearch on text provenance requires careful experiments.<|im_end|> \n<|im_start|> assistant\n<think>\n\n</think>\n",
+      "thinking_enabled": false,
+      "max_prompt_tokens": 1180,
+      "min_prompt_tokens": 69,
+      "max_prompt_tokens_by_source": {
+        "ELI5": 138,
+        "Quora": 126,
+        "IELTS": 199,
+        "XSum": 1180
+      },
+      "checked_groups": 1200,
+      "task_and_reference_tokenization_sha256": "74e2cc96f6a605b494b13a26276c90e1571ac28e36cc9e3936f7cd745b68b13a"
+    },
+    "ministral3-8b": {
+      "model": "ministral3-8b",
+      "tokenizer_class": "MistralCommonBackend",
+      "tokenizer_size": 131072,
+      "text_vocab_size": 131072,
+      "special_ids": 1000,
+      "partition": {
+        "version": "colorfp-fixed-v1",
+        "partition_id": "a224528ecbeee6125bb01db1db44353f6b1001792c790299472700f5af7c597a",
+        "tokenizer_id": "842afd8c78bd463e602b51c0bc44727c797d3dd563897e24720610da7d69a549",
+        "torch_version": "2.6.0+cu124",
+        "num_bits": 8,
+        "vocab_size": 131072,
+        "eligible_vocab_size": 128637,
+        "color_sizes": [
+          64318,
+          8040,
+          8040,
+          8040,
+          8040,
+          8040,
+          8040,
+          8040,
+          8039
+        ],
+        "gamma": [
+          0.06250145758996245,
+          0.06250145758996245,
+          0.06250145758996245,
+          0.06250145758996245,
+          0.06250145758996245,
+          0.06250145758996245,
+          0.06250145758996245,
+          0.06249368377682937
+        ]
+      },
+      "prompt_template_sample": "<s>[INST]Respond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.\n\nResearch on text provenance requires careful experiments.[/INST]",
+      "thinking_enabled": false,
+      "max_prompt_tokens": 996,
+      "min_prompt_tokens": 50,
+      "max_prompt_tokens_by_source": {
+        "ELI5": 115,
+        "Quora": 107,
+        "IELTS": 177,
+        "XSum": 996
+      },
+      "checked_groups": 1200,
+      "task_and_reference_tokenization_sha256": "32d087ef77fd65dbdb0f74fa06e5d2e9e63a79820c32d1d6f3ebd4cc6a753590"
+    },
+    "glm4-9b": {
+      "model": "glm4-9b",
+      "tokenizer_class": "TokenizersBackend",
+      "tokenizer_size": 151343,
+      "text_vocab_size": 151552,
+      "special_ids": 14,
+      "partition": {
+        "version": "colorfp-fixed-v1",
+        "partition_id": "cb7fa66738a8208cfa6497d6cc4edb313dca5ebcb32e2a07aaf01c7333efef39",
+        "tokenizer_id": "f900be561bd71949780e0bdafaad81ecc513f3e81c617506d3dabad0b0f22e18",
+        "torch_version": "2.6.0+cu124",
+        "num_bits": 8,
+        "vocab_size": 151552,
+        "eligible_vocab_size": 151329,
+        "color_sizes": [
+          75664,
+          9459,
+          9458,
+          9458,
+          9458,
+          9458,
+          9458,
+          9458,
+          9458
+        ],
+        "gamma": [
+          0.06250619511131376,
+          0.062499586992579084,
+          0.062499586992579084,
+          0.062499586992579084,
+          0.062499586992579084,
+          0.062499586992579084,
+          0.062499586992579084,
+          0.062499586992579084
+        ]
+      },
+      "prompt_template_sample": "[gMASK]<sop><|user|>\nRespond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.\n\nResearch on text provenance requires careful experiments.<|assistant|>",
+      "thinking_enabled": false,
+      "max_prompt_tokens": 1020,
+      "min_prompt_tokens": 47,
+      "max_prompt_tokens_by_source": {
+        "ELI5": 106,
+        "Quora": 100,
+        "IELTS": 165,
+        "XSum": 1020
+      },
+      "checked_groups": 1200,
+      "task_and_reference_tokenization_sha256": "23dc05b4b07b25fa0fdff9f8bb620c775289c63a638d8d207581068a45f6ae93"
+    },
+    "phi4-mini": {
+      "model": "phi4-mini",
+      "tokenizer_class": "TokenizersBackend",
+      "tokenizer_size": 200029,
+      "text_vocab_size": 200064,
+      "special_ids": 1,
+      "partition": {
+        "version": "colorfp-fixed-v1",
+        "partition_id": "d70377a3243142082302ddd70bd68ed1da681ac01745fd8eb99dca7e9c0c084a",
+        "tokenizer_id": "6e22d381aeac485468468897daeec48b17511bc4c1abd4f0754445ac9fa796b3",
+        "torch_version": "2.6.0+cu124",
+        "num_bits": 8,
+        "vocab_size": 200064,
+        "eligible_vocab_size": 200028,
+        "color_sizes": [
+          100014,
+          12502,
+          12502,
+          12502,
+          12502,
+          12502,
+          12502,
+          12501,
+          12501
+        ],
+        "gamma": [
+          0.0625012498250245,
+          0.0625012498250245,
+          0.0625012498250245,
+          0.0625012498250245,
+          0.0625012498250245,
+          0.0625012498250245,
+          0.06249625052492651,
+          0.06249625052492651
+        ]
+      },
+      "prompt_template_sample": "<|user|>Respond in English. Output only the requested final text, without repeating the input or mentioning your model identity. Aim for approximately 150 to 200 words.\n\nResearch on text provenance requires careful experiments.<|end|><|assistant|>",
+      "thinking_enabled": false,
+      "max_prompt_tokens": 983,
+      "min_prompt_tokens": 45,
+      "max_prompt_tokens_by_source": {
+        "ELI5": 104,
+        "Quora": 96,
+        "IELTS": 159,
+        "XSum": 983
+      },
+      "checked_groups": 1200,
+      "task_and_reference_tokenization_sha256": "9889f293d52fecd9adfce63f03afd4c53a8a1a757c4c84b46a95d0c3a195bcdb"
+    }
+  }
+}

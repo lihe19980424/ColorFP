@@ -1,0 +1,21 @@
+% Generated from recorded thesis experiment outputs only.
+\begin{table}[htbp]
+\centering
+\caption{Domain transfer with source-domain calibration only.}
+\begin{tabular}{lccccc}
+\hline
+Method & Classes & Direction & Target ID & OOD & Relative change (\%) \\
+\hline
+ColorFP(fixed) & 3 & QA2W & 9.58 $\pm$ 2.90 & 10.49 $\pm$ 0.35 & 17.23 $\pm$ 38.97 \\
+ColorFP(fixed) & 3 & W2QA & 24.66 $\pm$ 2.76 & 22.29 $\pm$ 5.51 & -10.39 $\pm$ 13.57 \\
+ColorFP(fixed) & 5 & QA2W & 18.67 $\pm$ 1.40 & 17.27 $\pm$ 2.46 & -7.10 $\pm$ 15.21 \\
+ColorFP(fixed) & 5 & W2QA & 27.89 $\pm$ 2.24 & 26.84 $\pm$ 3.02 & -3.70 $\pm$ 8.64 \\
+ColorFP(prefix) & 3 & QA2W & 59.47 $\pm$ 2.68 & 59.17 $\pm$ 3.29 & -0.27 $\pm$ 8.75 \\
+ColorFP(prefix) & 3 & W2QA & 63.55 $\pm$ 0.79 & 63.51 $\pm$ 0.66 & -0.05 $\pm$ 1.56 \\
+ColorFP(prefix) & 5 & QA2W & 58.51 $\pm$ 1.91 & 58.49 $\pm$ 1.88 & -0.05 $\pm$ 0.08 \\
+ColorFP(prefix) & 5 & W2QA & 63.19 $\pm$ 1.24 & 63.27 $\pm$ 1.27 & 0.13 $\pm$ 0.22 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize Target ID calibrates on target validation inputs; OOD calibrates only on source validation inputs. Both use identical target test texts. This is a new thesis benchmark.}
+\end{table}

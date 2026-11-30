@@ -1,0 +1,21 @@
+% Generated from recorded thesis experiment outputs only.
+\begin{table}[htbp]
+\centering
+\caption{Local DNA-GPT on the new modern-model corpus.}
+\begin{tabular}{lccc}
+\hline
+Method & Corpus & Classes & Macro-F1 (\%) \\
+\hline
+DNA-GPT Black & plain & 3 & 34.38 $\pm$ 1.96 \\
+DNA-GPT White & plain & 3 & 30.85 $\pm$ 1.03 \\
+DNA-GPT Black & plain & 5 & 22.26 $\pm$ 1.83 \\
+DNA-GPT White & plain & 5 & 20.63 $\pm$ 1.05 \\
+DNA-GPT Black & fixed & 3 & 34.44 $\pm$ 1.09 \\
+DNA-GPT White & fixed & 3 & 33.19 $\pm$ 0.49 \\
+DNA-GPT Black & fixed & 5 & 25.58 $\pm$ 0.57 \\
+DNA-GPT White & fixed & 5 & 26.21 $\pm$ 0.58 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize $K=3$ local regenerations per candidate. Fixed-corpus candidates use their registered fingerprints. Targets masked by the vocabulary use a likelihood floor of $10^{-12}$.}
+\end{table}

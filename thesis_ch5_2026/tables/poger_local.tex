@@ -1,0 +1,33 @@
+% Generated from recorded thesis experiment outputs only.
+\begin{table}[htbp]
+\centering
+\caption{POGER-local with fresh features on modern-model texts.}
+\begin{tabular}{lcccc}
+\hline
+Method & Corpus & Classes & Scenario & Macro-F1 (\%) \\
+\hline
+POGER-local & plain & 3 & in\_distribution & 89.34 $\pm$ 1.51 \\
+POGER-local & plain & 3 & QA\_ID & 94.25 $\pm$ 0.32 \\
+POGER-local & plain & 3 & Writing\_ID & 84.47 $\pm$ 2.54 \\
+POGER-local & plain & 3 & QA2W & 80.51 $\pm$ 1.56 \\
+POGER-local & plain & 3 & W2QA & 84.84 $\pm$ 2.74 \\
+POGER-local & plain & 5 & in\_distribution & 75.90 $\pm$ 3.74 \\
+POGER-local & plain & 5 & QA\_ID & 80.74 $\pm$ 1.00 \\
+POGER-local & plain & 5 & Writing\_ID & 64.92 $\pm$ 2.58 \\
+POGER-local & plain & 5 & QA2W & 63.09 $\pm$ 0.88 \\
+POGER-local & plain & 5 & W2QA & 71.39 $\pm$ 3.25 \\
+POGER-local & fixed & 3 & in\_distribution & 92.61 $\pm$ 0.79 \\
+POGER-local & fixed & 3 & QA\_ID & 95.76 $\pm$ 1.13 \\
+POGER-local & fixed & 3 & Writing\_ID & 90.02 $\pm$ 1.02 \\
+POGER-local & fixed & 3 & QA2W & 86.47 $\pm$ 3.21 \\
+POGER-local & fixed & 3 & W2QA & 92.75 $\pm$ 1.92 \\
+POGER-local & fixed & 5 & in\_distribution & 85.61 $\pm$ 1.16 \\
+POGER-local & fixed & 5 & QA\_ID & 89.89 $\pm$ 0.82 \\
+POGER-local & fixed & 5 & Writing\_ID & 76.05 $\pm$ 4.00 \\
+POGER-local & fixed & 5 & QA2W & 76.13 $\pm$ 1.83 \\
+POGER-local & fixed & 5 & W2QA & 82.83 $\pm$ 1.02 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize This is an explicit white-box adaptation: native local likelihoods replace API resampling estimates. It is reported separately from the historical POGER reproduction.}
+\end{table}

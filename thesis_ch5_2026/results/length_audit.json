@@ -1,0 +1,114 @@
+{
+  "plain/ELI5": {
+    "n": 450,
+    "mean_words": 178.50444444444443,
+    "min_words": 17,
+    "max_words": 233,
+    "hit_max_new_tokens": 224
+  },
+  "plain/Quora": {
+    "n": 450,
+    "mean_words": 166.21555555555557,
+    "min_words": 11,
+    "max_words": 224,
+    "hit_max_new_tokens": 192
+  },
+  "plain/IELTS": {
+    "n": 450,
+    "mean_words": 192.80444444444444,
+    "min_words": 21,
+    "max_words": 229,
+    "hit_max_new_tokens": 260
+  },
+  "plain/XSum": {
+    "n": 450,
+    "mean_words": 159.66666666666666,
+    "min_words": 10,
+    "max_words": 225,
+    "hit_max_new_tokens": 180
+  },
+  "fixed/ELI5": {
+    "n": 450,
+    "mean_words": 176.80666666666667,
+    "min_words": 4,
+    "max_words": 234,
+    "hit_max_new_tokens": 231
+  },
+  "fixed/Quora": {
+    "n": 450,
+    "mean_words": 169.02444444444444,
+    "min_words": 7,
+    "max_words": 227,
+    "hit_max_new_tokens": 213
+  },
+  "fixed/IELTS": {
+    "n": 450,
+    "mean_words": 189.82444444444445,
+    "min_words": 4,
+    "max_words": 242,
+    "hit_max_new_tokens": 263
+  },
+  "fixed/XSum": {
+    "n": 450,
+    "mean_words": 158.32888888888888,
+    "min_words": 5,
+    "max_words": 223,
+    "hit_max_new_tokens": 202
+  },
+  "prefix/ELI5": {
+    "n": 450,
+    "mean_words": 181.30444444444444,
+    "min_words": 13,
+    "max_words": 237,
+    "hit_max_new_tokens": 213
+  },
+  "prefix/Quora": {
+    "n": 450,
+    "mean_words": 169.86888888888888,
+    "min_words": 3,
+    "max_words": 223,
+    "hit_max_new_tokens": 223
+  },
+  "prefix/IELTS": {
+    "n": 450,
+    "mean_words": 194.48444444444445,
+    "min_words": 86,
+    "max_words": 232,
+    "hit_max_new_tokens": 282
+  },
+  "prefix/XSum": {
+    "n": 450,
+    "mean_words": 159.23777777777778,
+    "min_words": 1,
+    "max_words": 221,
+    "hit_max_new_tokens": 201
+  },
+  "human/ELI5": {
+    "n": 30,
+    "mean_words": 206.83333333333334,
+    "min_words": 81,
+    "max_words": 374,
+    "hit_max_new_tokens": 0
+  },
+  "human/Quora": {
+    "n": 30,
+    "mean_words": 226.96666666666667,
+    "min_words": 80,
+    "max_words": 386,
+    "hit_max_new_tokens": 0
+  },
+  "human/IELTS": {
+    "n": 30,
+    "mean_words": 286.23333333333335,
+    "min_words": 87,
+    "max_words": 394,
+    "hit_max_new_tokens": 0
+  },
+  "human/XSum": {
+    "n": 30,
+    "mean_words": 21.433333333333334,
+    "min_words": 12,
+    "max_words": 35,
+    "hit_max_new_tokens": 0
+  }
+}

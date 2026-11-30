@@ -1,0 +1,45 @@
+% Generated from recorded thesis experiment outputs only.
+\begin{table}[htbp]
+\centering
+\caption{Supervised domain transfer on matched target-domain test texts.}
+\begin{tabular}{lcccccc}
+\hline
+Method & Corpus & Classes & Direction & Target ID & OOD & Relative change (\%) \\
+\hline
+Sniffer & plain & 3 & QA2W & 68.96 $\pm$ 3.77 & 63.31 $\pm$ 3.34 & -8.18 $\pm$ 2.06 \\
+Sniffer & plain & 3 & W2QA & 77.64 $\pm$ 5.74 & 71.42 $\pm$ 2.22 & -7.76 $\pm$ 5.39 \\
+Sniffer & plain & 5 & QA2W & 56.47 $\pm$ 2.35 & 45.26 $\pm$ 1.12 & -19.80 $\pm$ 2.35 \\
+Sniffer & plain & 5 & W2QA & 61.78 $\pm$ 1.07 & 51.43 $\pm$ 2.66 & -16.70 $\pm$ 5.60 \\
+Sniffer & fixed & 3 & QA2W & 74.43 $\pm$ 3.66 & 72.50 $\pm$ 1.47 & -2.49 $\pm$ 3.00 \\
+Sniffer & fixed & 3 & W2QA & 84.63 $\pm$ 1.18 & 75.52 $\pm$ 1.40 & -10.74 $\pm$ 2.85 \\
+Sniffer & fixed & 5 & QA2W & 59.72 $\pm$ 1.00 & 53.40 $\pm$ 6.30 & -10.68 $\pm$ 9.02 \\
+Sniffer & fixed & 5 & W2QA & 64.71 $\pm$ 0.81 & 57.93 $\pm$ 3.35 & -10.51 $\pm$ 4.32 \\
+T5-Sentinel & plain & 3 & QA2W & 81.76 $\pm$ 4.97 & 65.31 $\pm$ 3.50 & -20.09 $\pm$ 1.40 \\
+T5-Sentinel & plain & 3 & W2QA & 83.29 $\pm$ 4.49 & 77.63 $\pm$ 0.86 & -6.61 $\pm$ 5.39 \\
+T5-Sentinel & plain & 5 & QA2W & 57.56 $\pm$ 1.88 & 49.38 $\pm$ 1.77 & -14.10 $\pm$ 5.39 \\
+T5-Sentinel & plain & 5 & W2QA & 64.98 $\pm$ 1.20 & 54.78 $\pm$ 5.81 & -15.77 $\pm$ 7.34 \\
+T5-Sentinel & fixed & 3 & QA2W & 88.43 $\pm$ 1.22 & 72.18 $\pm$ 1.12 & -18.36 $\pm$ 2.23 \\
+T5-Sentinel & fixed & 3 & W2QA & 92.19 $\pm$ 2.25 & 83.05 $\pm$ 2.32 & -9.86 $\pm$ 4.01 \\
+T5-Sentinel & fixed & 5 & QA2W & 72.59 $\pm$ 1.64 & 60.20 $\pm$ 6.17 & -17.17 $\pm$ 6.66 \\
+T5-Sentinel & fixed & 5 & W2QA & 80.96 $\pm$ 0.56 & 62.84 $\pm$ 0.51 & -22.37 $\pm$ 0.86 \\
+SeqXGPT & plain & 3 & QA2W & 77.47 $\pm$ 3.92 & 70.94 $\pm$ 2.08 & -8.34 $\pm$ 3.32 \\
+SeqXGPT & plain & 3 & W2QA & 86.71 $\pm$ 2.19 & 87.77 $\pm$ 1.93 & 1.31 $\pm$ 4.85 \\
+SeqXGPT & plain & 5 & QA2W & 55.46 $\pm$ 2.71 & 46.51 $\pm$ 1.86 & -16.08 $\pm$ 2.87 \\
+SeqXGPT & plain & 5 & W2QA & 62.32 $\pm$ 1.09 & 59.51 $\pm$ 2.99 & -4.49 $\pm$ 4.94 \\
+SeqXGPT & fixed & 3 & QA2W & 82.43 $\pm$ 2.14 & 78.72 $\pm$ 0.79 & -4.46 $\pm$ 2.60 \\
+SeqXGPT & fixed & 3 & W2QA & 93.07 $\pm$ 0.69 & 89.79 $\pm$ 0.29 & -3.52 $\pm$ 1.02 \\
+SeqXGPT & fixed & 5 & QA2W & 58.64 $\pm$ 0.68 & 50.61 $\pm$ 1.07 & -13.68 $\pm$ 2.04 \\
+SeqXGPT & fixed & 5 & W2QA & 66.23 $\pm$ 1.32 & 64.18 $\pm$ 4.19 & -3.14 $\pm$ 4.87 \\
+POGER-local & plain & 3 & QA2W & 84.47 $\pm$ 2.54 & 80.51 $\pm$ 1.56 & -4.64 $\pm$ 2.96 \\
+POGER-local & plain & 3 & W2QA & 94.25 $\pm$ 0.32 & 84.84 $\pm$ 2.74 & -9.98 $\pm$ 3.06 \\
+POGER-local & plain & 5 & QA2W & 64.92 $\pm$ 2.58 & 63.09 $\pm$ 0.88 & -2.75 $\pm$ 2.55 \\
+POGER-local & plain & 5 & W2QA & 80.74 $\pm$ 1.00 & 71.39 $\pm$ 3.25 & -11.55 $\pm$ 4.70 \\
+POGER-local & fixed & 3 & QA2W & 90.02 $\pm$ 1.02 & 86.47 $\pm$ 3.21 & -3.97 $\pm$ 2.50 \\
+POGER-local & fixed & 3 & W2QA & 95.76 $\pm$ 1.13 & 92.75 $\pm$ 1.92 & -3.14 $\pm$ 2.57 \\
+POGER-local & fixed & 5 & QA2W & 76.05 $\pm$ 4.00 & 76.13 $\pm$ 1.83 & 0.21 $\pm$ 2.88 \\
+POGER-local & fixed & 5 & W2QA & 89.89 $\pm$ 0.82 & 82.83 $\pm$ 1.02 & -7.85 $\pm$ 1.38 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize Target ID trains and selects within the target domain. OOD trains and selects only in the source domain. Test texts are identical for each pair.}
+\end{table}

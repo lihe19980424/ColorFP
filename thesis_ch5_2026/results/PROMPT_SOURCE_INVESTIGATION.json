@@ -1,0 +1,76 @@
+{
+  "ielts": {
+    "source": {
+      "repo": "karanzrk/ielts",
+      "revision": "a9b41ba547aaad5566ce99b6c63593f6052a9336",
+      "file": "ielts_num.csv",
+      "bytes": 2209159,
+      "sha256": "245f05efee700d40ec238dc622f0ebb17b48e9f5ab7acb2f03c40716b2a3e303"
+    },
+    "rows": 1435,
+    "fields": [
+      "label",
+      "text"
+    ]
+  },
+  "bbc": {
+    "source": {
+      "repo": "SetFit/bbc-news",
+      "revision": "9c31f7087a8c225be8b4c420d70216ef1f121eb0",
+      "file": "bbc-text.csv",
+      "bytes": 5057493,
+      "sha256": "fdaee0f7451cd8db2709d00e992886fe1c387ee332b8c7b7c1554ed3d3e3382e"
+    },
+    "rows": 2225,
+    "fields": [
+      "category",
+      "text"
+    ]
+  },
+  "ielts_prompt": {
+    "source": {
+      "repo": "chillies/IELTS_essay_human_feedback",
+      "revision": "6dafdca5338a88ef93c9aa710ede5f68312c3ae5",
+      "file": "ielts_essay_evaluation_human_feedback.csv",
+      "bytes": 13769854,
+      "sha256": "e1acfc5562abdaaa8e558a6aeda9fa0eb8ac1c5bfbdc64afa933b20bef92917c"
+    },
+    "rows": 1762,
+    "fields": [
+      "prompt",
+      "essay",
+      "chosen",
+      "rejected"
+    ]
+  },
+  "eli5_hc3": {
+    "source": {
+      "repo": "Hello-SimpleAI/HC3",
+      "revision": "4d0ff18143b5a7e1b1e79beb540c04549d1e59d3",
+      "file": "reddit_eli5.jsonl",
+      "bytes": 55448695,
+      "sha256": "448cebaf7fdf27560daf6cc87cc1464be4988cf8110c0ec40c40b21c2c0193db"
+    },
+    "rows": 17112,
+    "fields": [
+      "question",
+      "human_answers",
+      "chatgpt_answers",
+      "index"
+    ]
+  },
+  "quora": {
+    "source": {
+      "repo": "toughdata/quora-question-answer-dataset",
+      "revision": "359cbfa702e23902bd5efd769370e016702056a1",
+      "file": "Quora-QuAD.jsonl",
+      "bytes": 60943629,
+      "sha256": "1a56583136a87a6d7243e8be71d26fe826292b7c12694c91b51be87c574b4c57"
+    },
+    "rows": 56402,
+    "fields": [
+      "question",
+      "answer"
+    ]
+  }
+}

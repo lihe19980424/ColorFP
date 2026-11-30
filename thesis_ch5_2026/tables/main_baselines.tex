@@ -1,0 +1,29 @@
+% Generated from recorded thesis experiment outputs only.
+\begin{table}[htbp]
+\centering
+\caption{Supervised attribution baselines on the new corpus.}
+\begin{tabular}{lccc}
+\hline
+Method & Corpus & Classes & Macro-F1 (\%) \\
+\hline
+Sniffer & plain & 3 & 77.03 $\pm$ 1.69 \\
+Sniffer & plain & 5 & 58.68 $\pm$ 1.29 \\
+Sniffer & fixed & 3 & 85.15 $\pm$ 1.59 \\
+Sniffer & fixed & 5 & 63.69 $\pm$ 1.08 \\
+T5-Sentinel & plain & 3 & 94.32 $\pm$ 1.17 \\
+T5-Sentinel & plain & 5 & 75.64 $\pm$ 1.30 \\
+T5-Sentinel & fixed & 3 & 96.95 $\pm$ 1.39 \\
+T5-Sentinel & fixed & 5 & 85.96 $\pm$ 0.51 \\
+SeqXGPT & plain & 3 & 82.74 $\pm$ 1.77 \\
+SeqXGPT & plain & 5 & 57.67 $\pm$ 0.68 \\
+SeqXGPT & fixed & 3 & 87.84 $\pm$ 0.97 \\
+SeqXGPT & fixed & 5 & 61.99 $\pm$ 2.25 \\
+POGER-local & plain & 3 & 89.34 $\pm$ 1.51 \\
+POGER-local & plain & 5 & 75.90 $\pm$ 3.74 \\
+POGER-local & fixed & 3 & 92.61 $\pm$ 0.79 \\
+POGER-local & fixed & 5 & 85.61 $\pm$ 1.16 \\
+\hline
+\end{tabular}
+\par\smallskip
+{\footnotesize Each classifier is trained afresh on disjoint training prompt groups. Plain and fixed corpora are reported separately. POGER-local is a declared white-box adaptation.}
+\end{table}

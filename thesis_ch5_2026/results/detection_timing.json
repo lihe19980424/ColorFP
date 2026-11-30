@@ -1,0 +1,67 @@
+{
+  "device": "CPU",
+  "threads": 1,
+  "processor": "x86_64",
+  "machine": "x86_64",
+  "torch": "2.6.0+cu124",
+  "includes": [
+    "tokenization",
+    "partition lookup/construction",
+    "counts",
+    "Z scores",
+    "fingerprint recovery",
+    "all candidate matching"
+  ],
+  "excludes": [
+    "disk IO",
+    "one-time detector initialization"
+  ],
+  "cache_policy": "native bounded partition cache; sequential steady-state workload",
+  "complexity": "fixed: O(M*T) time, O(sum(V_m)) persistent memory; prefix: O(sum_m(T_m*V_m)) worst-case time on cache misses for this explicit-permutation implementation; bounded O(cache_size*sum(V_m)) memory",
+  "results": [
+    {
+      "variant": "fixed",
+      "classes": 3,
+      "n_texts": 12,
+      "repeats": 1,
+      "mean_ms": 2.1656312164850533,
+      "median_ms": 2.1461169235408306,
+      "p95_ms": 2.426015678793192,
+      "texts_per_second": 461.75913626838957,
+      "five_detector_initialization_seconds": 1.759338305797428
+    },
+    {
+      "variant": "fixed",
+      "classes": 5,
+      "n_texts": 20,
+      "repeats": 1,
+      "mean_ms": 3.248768940102309,
+      "median_ms": 3.3123610774055123,
+      "p95_ms": 3.5929691395722334,
+      "texts_per_second": 307.8089019062428,
+      "five_detector_initialization_seconds": 1.759338305797428
+    },
+    {
+      "variant": "prefix",
+      "classes": 3,
+      "n_texts": 12,
+      "repeats": 1,
+      "mean_ms": 1557.391414923283,
+      "median_ms": 1552.3497563553974,
+      "p95_ms": 1765.0985354324803,
+      "texts_per_second": 0.6420993402286476,
+      "five_detector_initialization_seconds": 1.6337646879255772
+    },
+    {
+      "variant": "prefix",
+      "classes": 5,
+      "n_texts": 20,
+      "repeats": 1,
+      "mean_ms": 2473.597782384604,
+      "median_ms": 2582.3986175237224,
+      "p95_ms": 3001.2690188712445,
+      "texts_per_second": 0.404269443933596,
+      "five_detector_initialization_seconds": 1.6337646879255772
+    }
+  ]
+}
