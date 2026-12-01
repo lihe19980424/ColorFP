@@ -29,6 +29,7 @@ def resource_path(value):
     prefixes += [(legacy_home + '/dataset', resource_root('data')),
                  (legacy_home + '/models', resource_root('models')),
                  (legacy_home + '/MarkLLM/Model_Provenance', ROOT),
+                 (legacy_home + '/Model_Provenance', ROOT),
                  (legacy_home + '/MarkLLM', ROOT)]
     for prefix, root in prefixes:
         if value == prefix or value.startswith(prefix + '/'):

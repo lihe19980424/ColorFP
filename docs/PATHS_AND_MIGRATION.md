@@ -1,6 +1,6 @@
 # 路径与迁移记录
 
-项目已从 `/home/lihe/MarkLLM/Model_Provenance` 移至 `/home/lihe/Model_Provenance`。根目录通过源码位置自动识别。历史路径由解析器兼容，历史 manifest 按原字节保存。
+项目最初位于 `/home/lihe/MarkLLM/Model_Provenance`，独立迁移后曾使用 `/home/lihe/Model_Provenance`，现位于 `/home/lihe/ColorFP`。根目录通过源码位置自动识别。历史路径由解析器兼容，历史 manifest 按原字节保存。
 
 项目根目录由 `provenance/paths.py` 根据自身位置确定，移动仓库后无需修改源码。命令默认在项目根目录执行。
 

@@ -1,6 +1,6 @@
-# Model Provenance — ColorFP Reproduction
+# ColorFP
 
-本机项目目录为 `/home/lihe/Model_Provenance`。
+本机项目目录为 `/home/lihe/ColorFP`。
 
 ColorFP 的多模型溯源复现项目，包含 ColorFP(fixed)、ColorFP(prefix)、恒重编码消融，以及 Sniffer、T5-Sentinel、SeqXGPT、DNA-GPT、POGER 的本地复现代码与结果。代码从 MarkLLM 中提取，保留所需的接口依赖，可以在此目录独立运行。
 
@@ -9,7 +9,7 @@ ColorFP 的多模型溯源复现项目，包含 ColorFP(fixed)、ColorFP(prefix)
 ## 目录
 
 ```text
-Model_Provenance/
+ColorFP/
 ├── watermark/                  ColorFP 核心与接口工厂
 │   ├── colorfp/                fixed、跨 tokenizer 归因
 │   └── colorfp_prefix/         prefix、flexible
@@ -36,7 +36,8 @@ Model_Provenance/
 已验证环境为 Python 3.12、PyTorch 2.5.1+cu124、Transformers 4.51.3，生成实验使用 A800。所有已执行实验均使用本地模型。
 
 ```bash
-cd Model_Provenance
+git clone https://github.com/lihe19980424/ColorFP.git
+cd ColorFP
 python -m pip install -r requirements.txt
 cp paths.example.json paths.local.json
 ```

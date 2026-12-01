@@ -41,6 +41,8 @@ class PortabilityTests(unittest.TestCase):
                          str(paths.ROOT/'paper/samplepaper.tex'))
         self.assertEqual(paths.resource_path(legacy+'/MarkLLM/Model_Provenance/config/ColorFP.json'),
                          str(paths.ROOT/'config/ColorFP.json'))
+        self.assertEqual(paths.resource_path(legacy+'/Model_Provenance/config/ColorFP.json'),
+                         str(paths.ROOT/'config/ColorFP.json'))
         self.assertEqual(paths.resource_path('${REPO_ROOT}/config/ColorFP.json'),
                          str(paths.ROOT/'config/ColorFP.json'))
 
